@@ -1,0 +1,37 @@
+### The Parable of the Lost Sheep
+
+15 Then all the tax collectors and the sinners drew near to Him to hear Him. <p><sup>2</sup> And the Pharisees and scribes complained, saying, “This Man receives sinners and eats with them.” <p><sup>3</sup> So He spoke this parable to them, saying:<p><sup>4</sup> “What man of you, having a hundred sheep, if he loses one of them, does not leave the ninety-nine in the wilderness, and go after the one which is lost until he finds it? <p><sup>5</sup> And when he has found _it,_ he lays _it_ on his shoulders, rejoicing. <p><sup>6</sup> And when he comes home, he calls together _his_ friends and neighbors, saying to them, ‘Rejoice with me, for I have found my sheep which was lost!’ <p><sup>7</sup> I say to you that likewise there will be more joy in heaven over one sinner who repents than over ninety-nine just persons who need no repentance.
+
+### The Parable of the Lost Coin
+
+<p><sup>8</sup> “Or what woman, having ten silver coins, if she loses one coin, does not light a lamp, sweep the house, and search carefully until she finds _it?_ <p><sup>9</sup> And when she has found _it,_ she calls _her_ friends and neighbors together, saying, ‘Rejoice with me, for I have found the piece which I lost!’ <p><sup>10</sup> Likewise, I say to you, there is joy in the presence of the angels of God over one sinner who repents.”
+
+### The Parable of the Lost Son
+
+<p><sup>11</sup> Then He said: “A certain man had two sons. <p><sup>12</sup> And the younger of them said to _his_ father, ‘Father, give me the portion of goods that falls _to me._’ So he divided to them _his_ livelihood. <p><sup>13</sup> And not many days after, the younger son gathered all together, journeyed to a far country, and there wasted his possessions with prodigal living. <p><sup>14</sup> But when he had spent all, there arose a severe famine in that land, and he began to be in want. <p><sup>15</sup> Then he went and joined himself to a citizen of that country, and he sent him into his fields to feed swine. <p><sup>16</sup> And he would gladly have filled his stomach with the pods that the swine ate, and no one gave him _anything._<p><sup>17</sup> “But when he came to himself, he said, ‘How many of my father’s hired servants have bread enough and to spare, and I perish with hunger! <p><sup>18</sup> I will arise and go to my father, and will say to him, “Father, I have sinned against heaven and before you, <p><sup>19</sup> and I am no longer worthy to be called your son. Make me like one of your hired servants.” ’<p><sup>20</sup> “And he arose and came to his father. But when he was still a great way off, his father saw him and had compassion, and ran and fell on his neck and kissed him. <p><sup>21</sup> And the son said to him, ‘Father, I have sinned against heaven and in your sight, and am no longer worthy to be called your son.’<p><sup>22</sup> “But the father said to his servants, ‘Bring out the best robe and put _it_ on him, and put a ring on his hand and sandals on _his_ feet. <p><sup>23</sup> And bring the fatted calf here and kill _it,_ and let us eat and be merry; <p><sup>24</sup> for this my son was dead and is alive again; he was lost and is found.’ And they began to be merry.<p><sup>25</sup> “Now his older son was in the field. And as he came and drew near to the house, he heard music and dancing. <p><sup>26</sup> So he called one of the servants and asked what these things meant. <p><sup>27</sup> And he said to him, ‘Your brother has come, and because he has received him safe and sound, your father has killed the fatted calf.’<p><sup>28</sup> “But he was angry and would not go in. Therefore his father came out and pleaded with him. <p><sup>29</sup> So he answered and said to _his_ father, ‘Lo, these many years I have been serving you; I never transgressed your commandment at any time; and yet you never gave me a young goat, that I might make merry with my friends. <p><sup>30</sup> But as soon as this son of yours came, who has devoured your livelihood with harlots, you killed the fatted calf for him.’<p><sup>31</sup> “And he said to him, ‘Son, you are always with me, and all that I have is yours. <p><sup>32</sup> It was right that we should make merry and be glad, for your brother was dead and is alive again, and was lost and is found.’ ”
+
+#### Footnotes
+
+1.  [Luke 15:2](#en-NKJV-25591 "Go to Luke 15:2") _welcomes_
+2.  [Luke 15:7](#en-NKJV-25596 "Go to Luke 15:7") _upright_
+3.  [Luke 15:8](#en-NKJV-25597 "Go to Luke 15:8") Gr. _drachma,_ a valuable coin often worn in a ten-piece garland by married women
+4.  [Luke 15:13](#en-NKJV-25602 "Go to Luke 15:13") _wasteful_
+5.  [Luke 15:16](#en-NKJV-25605 "Go to Luke 15:16") _carob pods_
+6.  [Luke 15:22](#en-NKJV-25611 "Go to Luke 15:22") NU _Quickly bring_
+
+#### Cross references
+
+1.  [Luke 15:1](#en-NKJV-25590 "Go to Luke 15:1") : [Matt. 18:10–14](/passage/?search=Matthew%2018%3A10-Matthew%2018%3A14&version=NKJV)
+2.  [Luke 15:1](#en-NKJV-25590 "Go to Luke 15:1") : [\[Matt. 9:10–13\]](/passage/?search=Matthew%209%3A10-Matthew%209%3A13&version=NKJV)
+3.  [Luke 15:2](#en-NKJV-25591 "Go to Luke 15:2") : [Acts 11:3; Gal. 2:12](/passage/?search=Acts%2011%3A3%2CGalatians%202%3A12&version=NKJV)
+4.  [Luke 15:4](#en-NKJV-25593 "Go to Luke 15:4") : [Matt. 18:12–14; 1 Pet. 2:25](/passage/?search=Matthew%2018%3A12-Matthew%2018%3A14%2C1%20Peter%202%3A25&version=NKJV)
+5.  [Luke 15:6](#en-NKJV-25595 "Go to Luke 15:6") : [\[Rom. 12:15\]](/passage/?search=Romans%2012%3A15&version=NKJV)
+6.  [Luke 15:6](#en-NKJV-25595 "Go to Luke 15:6") : [\[Luke 19:10; 1 Pet. 2:10, 25\]](/passage/?search=Luke%2019%3A10%2C1%20Peter%202%3A10%2C1%20Peter%202%3A25&version=NKJV)
+7.  [Luke 15:7](#en-NKJV-25596 "Go to Luke 15:7") : [\[Luke 5:32\]](/passage/?search=Luke%205%3A32&version=NKJV)
+8.  [Luke 15:7](#en-NKJV-25596 "Go to Luke 15:7") : [\[Mark 2:17\]](/passage/?search=Mark%202%3A17&version=NKJV)
+9.  [Luke 15:12](#en-NKJV-25601 "Go to Luke 15:12") : [Mark 12:44](/passage/?search=Mark%2012%3A44&version=NKJV)
+10.  [Luke 15:18](#en-NKJV-25607 "Go to Luke 15:18") : [Ex. 9:27; 10:16; Num. 22:34; Josh. 7:20; 1 Sam. 15:24, 30; 26:21; 2 Sam. 12:13; 24:10, 17; Ps. 51:4; Matt. 27:4](/passage/?search=Exodus%209%3A27%2CExodus%2010%3A16%2CNumbers%2022%3A34%2CJoshua%207%3A20%2C1%20Samuel%2015%3A24%2C1%20Samuel%2015%3A30%2C1%20Samuel%2026%3A21%2C2%20Samuel%2012%3A13%2C2%20Samuel%2024%3A10%2C2%20Samuel%2024%3A17%2CPsalm%2051%3A4%2CMatthew%2027%3A4&version=NKJV)
+11.  [Luke 15:20](#en-NKJV-25609 "Go to Luke 15:20") : [\[Jer. 3:12\]; Matt. 9:36; \[Acts 2:39; Eph. 2:13, 17\]](/passage/?search=Jeremiah%203%3A12%2CMatthew%209%3A36%2CActs%202%3A39%2CEphesians%202%3A13%2CEphesians%202%3A17&version=NKJV)
+12.  [Luke 15:21](#en-NKJV-25610 "Go to Luke 15:21") : [Ps. 51:4](/passage/?search=Psalm%2051%3A4&version=NKJV)
+13.  [Luke 15:24](#en-NKJV-25613 "Go to Luke 15:24") : [Matt. 8:22; Luke 9:60; 15:32; Rom. 11:15; \[Eph. 2:1, 5; 5:14; Col. 2:13; 1 Tim. 5:6\]](/passage/?search=Matthew%208%3A22%2CLuke%209%3A60%2CLuke%2015%3A32%2CRomans%2011%3A15%2CEphesians%202%3A1%2CEphesians%202%3A5%2CEphesians%205%3A14%2CColossians%202%3A13%2C1%20Timothy%205%3A6&version=NKJV)
+14.  [Luke 15:32](#en-NKJV-25621 "Go to Luke 15:32") : [Luke 15:24](/passage/?search=Luke%2015%3A24&version=NKJV)

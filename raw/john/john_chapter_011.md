@@ -1,0 +1,71 @@
+### The Death of Lazarus
+
+11 Now a certain _man_ was sick, Lazarus of Bethany, the town of Mary and her sister Martha. <p><sup>2</sup> It was _that_ Mary who anointed the Lord with fragrant oil and wiped His feet with her hair, whose brother Lazarus was sick. <p><sup>3</sup> Therefore the sisters sent to Him, saying, “Lord, behold, he whom You love is sick.”<p><sup>4</sup> When Jesus heard _that,_ He said, “This sickness is not unto death, but for the glory of God, that the Son of God may be glorified through it.”<p><sup>5</sup> Now Jesus loved Martha and her sister and Lazarus. <p><sup>6</sup> So, when He heard that he was sick, He stayed two more days in the place where He was. <p><sup>7</sup> Then after this He said to _the_ disciples, “Let us go to Judea again.”<p><sup>8</sup> _The_ disciples said to Him, “Rabbi, lately the Jews sought to stone You, and are You going there again?”<p><sup>9</sup> Jesus answered, “Are there not twelve hours in the day? If anyone walks in the day, he does not stumble, because he sees the light of this world. <p><sup>10</sup> But if one walks in the night, he stumbles, because the light is not in him.” <p><sup>11</sup> These things He said, and after that He said to them, “Our friend Lazarus sleeps, but I go that I may wake him up.”<p><sup>12</sup> Then His disciples said, “Lord, if he sleeps he will get well.” <p><sup>13</sup> However, Jesus spoke of his death, but they thought that He was speaking about taking rest in sleep.<p><sup>14</sup> Then Jesus said to them plainly, “Lazarus is dead. <p><sup>15</sup> And I am glad for your sakes that I was not there, that you may believe. Nevertheless let us go to him.”<p><sup>16</sup> Then Thomas, who is called the Twin, said to his fellow disciples, “Let us also go, that we may die with Him.”
+
+### I Am the Resurrection and the Life
+
+<p><sup>17</sup> So when Jesus came, He found that he had already been in the tomb four days. <p><sup>18</sup> Now Bethany was near Jerusalem, about two miles away. <p><sup>19</sup> And many of the Jews had joined the women around Martha and Mary, to comfort them concerning their brother.<p><sup>20</sup> Then Martha, as soon as she heard that Jesus was coming, went and met Him, but Mary was sitting in the house. <p><sup>21</sup> Now Martha said to Jesus, “Lord, if You had been here, my brother would not have died. <p><sup>22</sup> But even now I know that whatever You ask of God, God will give You.”<p><sup>23</sup> Jesus said to her, “Your brother will rise again.”<p><sup>24</sup> Martha said to Him, “I know that he will rise again in the resurrection at the last day.”<p><sup>25</sup> Jesus said to her, “I am the resurrection and the life. He who believes in Me, though he may die, he shall live. <p><sup>26</sup> And whoever lives and believes in Me shall never die. Do you believe this?”<p><sup>27</sup> She said to Him, “Yes, Lord, I believe that You are the Christ, the Son of God, who is to come into the world.”
+
+### Jesus and Death, the Last Enemy
+
+<p><sup>28</sup> And when she had said these things, she went her way and secretly called Mary her sister, saying, “The Teacher has come and is calling for you.” <p><sup>29</sup> As soon as she heard _that,_ she arose quickly and came to Him. <p><sup>30</sup> Now Jesus had not yet come into the town, but was in the place where Martha met Him. <p><sup>31</sup> Then the Jews who were with her in the house, and comforting her, when they saw that Mary rose up quickly and went out, followed her, saying, “She is going to the tomb to weep there.”<p><sup>32</sup> Then, when Mary came where Jesus was, and saw Him, she fell down at His feet, saying to Him, “Lord, if You had been here, my brother would not have died.”<p><sup>33</sup> Therefore, when Jesus saw her weeping, and the Jews who came with her weeping, He groaned in the spirit and was troubled. <p><sup>34</sup> And He said, “Where have you laid him?”They said to Him, “Lord, come and see.”<p><sup>35</sup> Jesus wept. <p><sup>36</sup> Then the Jews said, “See how He loved him!”<p><sup>37</sup> And some of them said, “Could not this Man, who opened the eyes of the blind, also have kept this man from dying?”
+
+### Lazarus Raised from the Dead
+
+<p><sup>38</sup> Then Jesus, again groaning in Himself, came to the tomb. It was a cave, and a stone lay against it. <p><sup>39</sup> Jesus said, “Take away the stone.”Martha, the sister of him who was dead, said to Him, “Lord, by this time there is a stench, for he has been _dead_ four days.”<p><sup>40</sup> Jesus said to her, “Did I not say to you that if you would believe you would see the glory of God?” <p><sup>41</sup> Then they took away the stone _from the place_ where the dead man was lying. And Jesus lifted up _His_ eyes and said, “Father, I thank You that You have heard Me. <p><sup>42</sup> And I know that You always hear Me, but because of the people who are standing by I said _this,_ that they may believe that You sent Me.” <p><sup>43</sup> Now when He had said these things, He cried with a loud voice, “Lazarus, come forth!” <p><sup>44</sup> And he who had died came out bound hand and foot with graveclothes, and his face was wrapped with a cloth. Jesus said to them, “Loose him, and let him go.”
+
+### The Plot to Kill Jesus
+
+<p><sup>45</sup> Then many of the Jews who had come to Mary, and had seen the things Jesus did, believed in Him. <p><sup>46</sup> But some of them went away to the Pharisees and told them the things Jesus did. <p><sup>47</sup> Then the chief priests and the Pharisees gathered a council and said, “What shall we do? For this Man works many signs. <p><sup>48</sup> If we let Him alone like this, everyone will believe in Him, and the Romans will come and take away both our place and nation.”<p><sup>49</sup> And one of them, Caiaphas, being high priest that year, said to them, “You know nothing at all, <p><sup>50</sup> nor do you consider that it is expedient for us that one man should die for the people, and not that the whole nation should perish.” <p><sup>51</sup> Now this he did not say on his own _authority;_ but being high priest that year he prophesied that Jesus would die for the nation, <p><sup>52</sup> and not for that nation only, but also that He would gather together in one the children of God who were scattered abroad.<p><sup>53</sup> Then, from that day on, they plotted to put Him to death. <p><sup>54</sup> Therefore Jesus no longer walked openly among the Jews, but went from there into the country near the wilderness, to a city called Ephraim, and there remained with His disciples.<p><sup>55</sup> And the Passover of the Jews was near, and many went from the country up to Jerusalem before the Passover, to purify themselves. <p><sup>56</sup> Then they sought Jesus, and spoke among themselves as they stood in the temple, “What do you think—that He will not come to the feast?” <p><sup>57</sup> Now both the chief priests and the Pharisees had given a command, that if anyone knew where He was, he should report _it,_ that they might seize Him.
+
+#### Footnotes
+
+1.  [John 11:18](#en-NKJV-26542 "Go to John 11:18") Lit. _15 stadia_
+2.  [John 11:30](#en-NKJV-26554 "Go to John 11:30") NU _was still_
+3.  [John 11:31](#en-NKJV-26555 "Go to John 11:31") NU _supposing that she was going_
+4.  [John 11:41](#en-NKJV-26565 "Go to John 11:41") NU omits _from the place where the dead man was lying_
+5.  [John 11:50](#en-NKJV-26574 "Go to John 11:50") NU _you_
+
+#### Cross references
+
+1.  [John 11:1](#en-NKJV-26525 "Go to John 11:1") : [Luke 10:38, 39; John 11:5, 19](/passage/?search=Luke%2010%3A38%2CLuke%2010%3A39%2CJohn%2011%3A5%2CJohn%2011%3A19&version=NKJV)
+2.  [John 11:2](#en-NKJV-26526 "Go to John 11:2") : [Matt. 26:7](/passage/?search=Matthew%2026%3A7&version=NKJV)
+3.  [John 11:6](#en-NKJV-26530 "Go to John 11:6") : [John 10:40](/passage/?search=John%2010%3A40&version=NKJV)
+4.  [John 11:8](#en-NKJV-26532 "Go to John 11:8") : [John 8:59; 10:31](/passage/?search=John%208%3A59%2CJohn%2010%3A31&version=NKJV)
+5.  [John 11:9](#en-NKJV-26533 "Go to John 11:9") : [Luke 13:33; John 9:4; 12:35](/passage/?search=Luke%2013%3A33%2CJohn%209%3A4%2CJohn%2012%3A35&version=NKJV)
+6.  [John 11:9](#en-NKJV-26533 "Go to John 11:9") : [Is. 9:2](/passage/?search=Isaiah%209%3A2&version=NKJV)
+7.  [John 11:10](#en-NKJV-26534 "Go to John 11:10") : [John 12:35](/passage/?search=John%2012%3A35&version=NKJV)
+8.  [John 11:11](#en-NKJV-26535 "Go to John 11:11") : [Deut. 31:16; \[Dan. 12:2\]; Matt. 9:24; Acts 7:60; \[1 Cor. 15:18, 51\]](/passage/?search=Deuteronomy%2031%3A16%2CDaniel%2012%3A2%2CMatthew%209%3A24%2CActs%207%3A60%2C1%20Corinthians%2015%3A18%2C1%20Corinthians%2015%3A51&version=NKJV)
+9.  [John 11:16](#en-NKJV-26540 "Go to John 11:16") : [Matt. 10:3; Mark 3:18; Luke 6:15; John 14:5; 20:26–28; Acts 1:13](/passage/?search=Matthew%2010%3A3%2CMark%203%3A18%2CLuke%206%3A15%2CJohn%2014%3A5%2CJohn%2020%3A26-John%2020%3A28%2CActs%201%3A13&version=NKJV)
+10.  [John 11:22](#en-NKJV-26546 "Go to John 11:22") : [\[John 9:31; 11:41\]](/passage/?search=John%209%3A31%2CJohn%2011%3A41&version=NKJV)
+11.  [John 11:24](#en-NKJV-26548 "Go to John 11:24") : [\[Luke 14:14; John 5:29\]](/passage/?search=Luke%2014%3A14%2CJohn%205%3A29&version=NKJV)
+12.  [John 11:25](#en-NKJV-26549 "Go to John 11:25") : [John 5:21; 6:39, 40, 44; \[Rev. 1:18\]](/passage/?search=John%205%3A21%2CJohn%206%3A39%2CJohn%206%3A40%2CJohn%206%3A44%2CRevelation%201%3A18&version=NKJV)
+13.  [John 11:25](#en-NKJV-26549 "Go to John 11:25") : [John 3:16, 36; 1 John 5:10](/passage/?search=John%203%3A16%2CJohn%203%3A36%2C1%20John%205%3A10&version=NKJV)
+14.  [John 11:25](#en-NKJV-26549 "Go to John 11:25") : [1 Cor. 15:22; \[Heb. 9:27\]](/passage/?search=1%20Corinthians%2015%3A22%2CHebrews%209%3A27&version=NKJV)
+15.  [John 11:27](#en-NKJV-26551 "Go to John 11:27") : [Matt. 16:16; Luke 2:11; John 4:42; 6:14, 69](/passage/?search=Matthew%2016%3A16%2CLuke%202%3A11%2CJohn%204%3A42%2CJohn%206%3A14%2CJohn%206%3A69&version=NKJV)
+16.  [John 11:31](#en-NKJV-26555 "Go to John 11:31") : [John 11:19, 33](/passage/?search=John%2011%3A19%2CJohn%2011%3A33&version=NKJV)
+17.  [John 11:32](#en-NKJV-26556 "Go to John 11:32") : [Mark 5:22; 7:25; Rev. 1:17](/passage/?search=Mark%205%3A22%2CMark%207%3A25%2CRevelation%201%3A17&version=NKJV)
+18.  [John 11:32](#en-NKJV-26556 "Go to John 11:32") : [John 11:21](/passage/?search=John%2011%3A21&version=NKJV)
+19.  [John 11:35](#en-NKJV-26559 "Go to John 11:35") : [Luke 19:41](/passage/?search=Luke%2019%3A41&version=NKJV)
+20.  [John 11:37](#en-NKJV-26561 "Go to John 11:37") : [John 9:6, 7](/passage/?search=John%209%3A6%2CJohn%209%3A7&version=NKJV)
+21.  [John 11:38](#en-NKJV-26562 "Go to John 11:38") : [Matt. 27:60, 66; Mark 15:46; Luke 24:2; John 20:1](/passage/?search=Matthew%2027%3A60%2CMatthew%2027%3A66%2CMark%2015%3A46%2CLuke%2024%3A2%2CJohn%2020%3A1&version=NKJV)
+22.  [John 11:40](#en-NKJV-26564 "Go to John 11:40") : [\[John 11:4, 23\]](/passage/?search=John%2011%3A4%2CJohn%2011%3A23&version=NKJV)
+23.  [John 11:42](#en-NKJV-26566 "Go to John 11:42") : [John 12:30; 17:21](/passage/?search=John%2012%3A30%2CJohn%2017%3A21&version=NKJV)
+24.  [John 11:44](#en-NKJV-26568 "Go to John 11:44") : [John 19:40](/passage/?search=John%2019%3A40&version=NKJV)
+25.  [John 11:44](#en-NKJV-26568 "Go to John 11:44") : [John 20:7](/passage/?search=John%2020%3A7&version=NKJV)
+26.  [John 11:45](#en-NKJV-26569 "Go to John 11:45") : [Matt. 26:1–5; Mark 14:1, 2; Luke 22:1, 2](/passage/?search=Matthew%2026%3A1-Matthew%2026%3A5%2CMark%2014%3A1%2CMark%2014%3A2%2CLuke%2022%3A1%2CLuke%2022%3A2&version=NKJV)
+27.  [John 11:45](#en-NKJV-26569 "Go to John 11:45") : [John 2:23; 10:42; 12:11, 18](/passage/?search=John%202%3A23%2CJohn%2010%3A42%2CJohn%2012%3A11%2CJohn%2012%3A18&version=NKJV)
+28.  [John 11:46](#en-NKJV-26570 "Go to John 11:46") : [John 5:15](/passage/?search=John%205%3A15&version=NKJV)
+29.  [John 11:47](#en-NKJV-26571 "Go to John 11:47") : [Ps. 2:2; Matt. 26:3; Mark 14:1; Luke 22:2](/passage/?search=Psalm%202%3A2%2CMatthew%2026%3A3%2CMark%2014%3A1%2CLuke%2022%3A2&version=NKJV)
+30.  [John 11:47](#en-NKJV-26571 "Go to John 11:47") : [John 12:19; Acts 4:16](/passage/?search=John%2012%3A19%2CActs%204%3A16&version=NKJV)
+31.  [John 11:49](#en-NKJV-26573 "Go to John 11:49") : [Matt. 26:3; Luke 3:2; John 18:14; Acts 4:6](/passage/?search=Matthew%2026%3A3%2CLuke%203%3A2%2CJohn%2018%3A14%2CActs%204%3A6&version=NKJV)
+32.  [John 11:50](#en-NKJV-26574 "Go to John 11:50") : [John 18:14](/passage/?search=John%2018%3A14&version=NKJV)
+33.  [John 11:52](#en-NKJV-26576 "Go to John 11:52") : [Is. 49:6; Acts 10:45; 11:18; 13:46; \[1 John 2:2\]](/passage/?search=Isaiah%2049%3A6%2CActs%2010%3A45%2CActs%2011%3A18%2CActs%2013%3A46%2C1%20John%202%3A2&version=NKJV)
+34.  [John 11:52](#en-NKJV-26576 "Go to John 11:52") : [Ps. 22:27; John 10:16; \[Eph. 2:14–17\]](/passage/?search=Psalm%2022%3A27%2CJohn%2010%3A16%2CEphesians%202%3A14-Ephesians%202%3A17&version=NKJV)
+35.  [John 11:53](#en-NKJV-26577 "Go to John 11:53") : [Matt. 26:4; Luke 6:11; 19:47; 22:2; John 5:16](/passage/?search=Matthew%2026%3A4%2CLuke%206%3A11%2CLuke%2019%3A47%2CLuke%2022%3A2%2CJohn%205%3A16&version=NKJV)
+36.  [John 11:54](#en-NKJV-26578 "Go to John 11:54") : [John 4:1, 3; 7:1](/passage/?search=John%204%3A1%2CJohn%204%3A3%2CJohn%207%3A1&version=NKJV)
+37.  [John 11:54](#en-NKJV-26578 "Go to John 11:54") : [2 Chr. 13:19](/passage/?search=2%20Chronicles%2013%3A19&version=NKJV)
+38.  [John 11:55](#en-NKJV-26579 "Go to John 11:55") : [Matt. 26:1; Mark 14:1; Luke 22:1; John 2:13; 5:1; 6:4](/passage/?search=Matthew%2026%3A1%2CMark%2014%3A1%2CLuke%2022%3A1%2CJohn%202%3A13%2CJohn%205%3A1%2CJohn%206%3A4&version=NKJV)
+39.  [John 11:55](#en-NKJV-26579 "Go to John 11:55") : [Num. 9:10, 13; 31:19, 20; 2 Chr. 30:17; Luke 2:22](/passage/?search=Numbers%209%3A10%2CNumbers%209%3A13%2CNumbers%2031%3A19%2CNumbers%2031%3A20%2C2%20Chronicles%2030%3A17%2CLuke%202%3A22&version=NKJV)
+40.  [John 11:56](#en-NKJV-26580 "Go to John 11:56") : [John 7:11](/passage/?search=John%207%3A11&version=NKJV)
+41.  [John 11:57](#en-NKJV-26581 "Go to John 11:57") : [Matt. 26:14–16](/passage/?search=Matthew%2026%3A14-Matthew%2026%3A16&version=NKJV)

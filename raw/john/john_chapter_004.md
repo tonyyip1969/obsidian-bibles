@@ -1,0 +1,67 @@
+### A Samaritan Woman Meets Her Messiah
+
+4 Therefore, when the Lord knew that the Pharisees had heard that Jesus made and baptized more disciples than John <p><sup>2</sup> (though Jesus Himself did not baptize, but His disciples), <p><sup>3</sup> He left Judea and departed again to Galilee. <p><sup>4</sup> But He needed to go through Samaria.<p><sup>5</sup> So He came to a city of Samaria which is called Sychar, near the plot of ground that Jacob gave to his son Joseph. <p><sup>6</sup> Now Jacob’s well was there. Jesus therefore, being wearied from _His_ journey, sat thus by the well. It was about the sixth hour.<p><sup>7</sup> A woman of Samaria came to draw water. Jesus said to her, “Give Me a drink.” <p><sup>8</sup> For His disciples had gone away into the city to buy food.<p><sup>9</sup> Then the woman of Samaria said to Him, “How is it that You, being a Jew, ask a drink from me, a Samaritan woman?” For Jews have no dealings with Samaritans.<p><sup>10</sup> Jesus answered and said to her, “If you knew the gift of God, and who it is who says to you, ‘Give Me a drink,’ you would have asked Him, and He would have given you living water.”<p><sup>11</sup> The woman said to Him, “Sir, You have nothing to draw with, and the well is deep. Where then do You get that living water? <p><sup>12</sup> Are You greater than our father Jacob, who gave us the well, and drank from it himself, as well as his sons and his livestock?”<p><sup>13</sup> Jesus answered and said to her, “Whoever drinks of this water will thirst again, <p><sup>14</sup> but whoever drinks of the water that I shall give him will never thirst. But the water that I shall give him will become in him a fountain of water springing up into everlasting life.”<p><sup>15</sup> The woman said to Him, “Sir, give me this water, that I may not thirst, nor come here to draw.”<p><sup>16</sup> Jesus said to her, “Go, call your husband, and come here.”<p><sup>17</sup> The woman answered and said, “I have no husband.”Jesus said to her, “You have well said, ‘I have no husband,’ <p><sup>18</sup> for you have had five husbands, and the one whom you now have is not your husband; in that you spoke truly.”<p><sup>19</sup> The woman said to Him, “Sir, I perceive that You are a prophet. <p><sup>20</sup> Our fathers worshiped on this mountain, and you _Jews_ say that in Jerusalem is the place where one ought to worship.”<p><sup>21</sup> Jesus said to her, “Woman, believe Me, the hour is coming when you will neither on this mountain, nor in Jerusalem, worship the Father. <p><sup>22</sup> You worship what you do not know; we know what we worship, for salvation is of the Jews. <p><sup>23</sup> But the hour is coming, and now is, when the true worshipers will worship the Father in spirit and truth; for the Father is seeking such to worship Him. <p><sup>24</sup> God _is_ Spirit, and those who worship Him must worship in spirit and truth.”<p><sup>25</sup> The woman said to Him, “I know that Messiah is coming” (who is called Christ). “When He comes, He will tell us all things.”<p><sup>26</sup> Jesus said to her, “I who speak to you am _He._”
+
+### The Whitened Harvest
+
+<p><sup>27</sup> And at this _point_ His disciples came, and they marveled that He talked with a woman; yet no one said, “What do You seek?” or, “Why are You talking with her?”<p><sup>28</sup> The woman then left her waterpot, went her way into the city, and said to the men, <p><sup>29</sup> “Come, see a Man who told me all things that I ever did. Could this be the Christ?” <p><sup>30</sup> Then they went out of the city and came to Him.<p><sup>31</sup> In the meantime His disciples urged Him, saying, “Rabbi, eat.”<p><sup>32</sup> But He said to them, “I have food to eat of which you do not know.”<p><sup>33</sup> Therefore the disciples said to one another, “Has anyone brought Him _anything_ to eat?”<p><sup>34</sup> Jesus said to them, “My food is to do the will of Him who sent Me, and to finish His work. <p><sup>35</sup> Do you not say, ‘There are still four months and _then_ comes the harvest’? Behold, I say to you, lift up your eyes and look at the fields, for they are already white for harvest! <p><sup>36</sup> And he who reaps receives wages, and gathers fruit for eternal life, that both he who sows and he who reaps may rejoice together. <p><sup>37</sup> For in this the saying is true: ‘One sows and another reaps.’ <p><sup>38</sup> I sent you to reap that for which you have not labored; others have labored, and you have entered into their labors.”
+
+### The Savior of the World
+
+<p><sup>39</sup> And many of the Samaritans of that city believed in Him because of the word of the woman who testified, “He told me all that I _ever_ did.” <p><sup>40</sup> So when the Samaritans had come to Him, they urged Him to stay with them; and He stayed there two days. <p><sup>41</sup> And many more believed because of His own word.<p><sup>42</sup> Then they said to the woman, “Now we believe, not because of what you said, for we ourselves have heard _Him_ and we know that this is indeed the Christ, the Savior of the world.”
+
+### Welcome at Galilee
+
+<p><sup>43</sup> Now after the two days He departed from there and went to Galilee. <p><sup>44</sup> For Jesus Himself testified that a prophet has no honor in his own country. <p><sup>45</sup> So when He came to Galilee, the Galileans received Him, having seen all the things He did in Jerusalem at the feast; for they also had gone to the feast.
+
+### A Nobleman’s Son Healed
+
+<p><sup>46</sup> So Jesus came again to Cana of Galilee where He had made the water wine. And there was a certain nobleman whose son was sick at Capernaum. <p><sup>47</sup> When he heard that Jesus had come out of Judea into Galilee, he went to Him and implored Him to come down and heal his son, for he was at the point of death. <p><sup>48</sup> Then Jesus said to him, “Unless you _people_ see signs and wonders, you will by no means believe.”<p><sup>49</sup> The nobleman said to Him, “Sir, come down before my child dies!”<p><sup>50</sup> Jesus said to him, “Go your way; your son lives.” So the man believed the word that Jesus spoke to him, and he went his way. <p><sup>51</sup> And as he was now going down, his servants met him and told _him,_ saying, “Your son lives!”<p><sup>52</sup> Then he inquired of them the hour when he got better. And they said to him, “Yesterday at the seventh hour the fever left him.” <p><sup>53</sup> So the father knew that _it was_ at the same hour in which Jesus said to him, “Your son lives.” And he himself believed, and his whole household.<p><sup>54</sup> This again _is_ the second sign Jesus did when He had come out of Judea into Galilee.
+
+#### Footnotes
+
+1.  [John 4:42](#en-NKJV-26199 "Go to John 4:42") NU omits _the Christ_
+2.  [John 4:46](#en-NKJV-26203 "Go to John 4:46") _royal official_
+
+#### Cross references
+
+1.  [John 4:1](#en-NKJV-26158 "Go to John 4:1") : [John 3:22, 26; 1 Cor. 1:17](/passage/?search=John%203%3A22%2CJohn%203%3A26%2C1%20Corinthians%201%3A17&version=NKJV)
+2.  [John 4:5](#en-NKJV-26162 "Go to John 4:5") : [Gen. 33:19; Josh. 24:32](/passage/?search=Genesis%2033%3A19%2CJoshua%2024%3A32&version=NKJV)
+3.  [John 4:5](#en-NKJV-26162 "Go to John 4:5") : [Gen. 48:22; Josh. 4:12](/passage/?search=Genesis%2048%3A22%2CJoshua%204%3A12&version=NKJV)
+4.  [John 4:9](#en-NKJV-26166 "Go to John 4:9") : [Acts 10:28](/passage/?search=Acts%2010%3A28&version=NKJV)
+5.  [John 4:9](#en-NKJV-26166 "Go to John 4:9") : [2 Kin. 17:24; Matt. 10:5, 6; Luke 9:52; 10:33; 17:16; John 8:48](/passage/?search=2%20Kings%2017%3A24%2CMatthew%2010%3A5%2CMatthew%2010%3A6%2CLuke%209%3A52%2CLuke%2010%3A33%2CLuke%2017%3A16%2CJohn%208%3A48&version=NKJV)
+6.  [John 4:10](#en-NKJV-26167 "Go to John 4:10") : [\[Rom. 5:15\]](/passage/?search=Romans%205%3A15&version=NKJV)
+7.  [John 4:10](#en-NKJV-26167 "Go to John 4:10") : [Is. 12:3; 44:3; Jer. 2:13; Zech. 13:1; 14:8; John 7:38](/passage/?search=Isaiah%2012%3A3%2CIsaiah%2044%3A3%2CJeremiah%202%3A13%2CZechariah%2013%3A1%2CZechariah%2014%3A8%2CJohn%207%3A38&version=NKJV)
+8.  [John 4:14](#en-NKJV-26171 "Go to John 4:14") : [\[John 6:35, 58\]](/passage/?search=John%206%3A35%2CJohn%206%3A58&version=NKJV)
+9.  [John 4:14](#en-NKJV-26171 "Go to John 4:14") : [John 7:37, 38](/passage/?search=John%207%3A37%2CJohn%207%3A38&version=NKJV)
+10.  [John 4:15](#en-NKJV-26172 "Go to John 4:15") : [John 6:34, 35; 17:2, 3; \[Rom. 6:23; 1 John 5:20\]](/passage/?search=John%206%3A34%2CJohn%206%3A35%2CJohn%2017%3A2%2CJohn%2017%3A3%2CRomans%206%3A23%2C1%20John%205%3A20&version=NKJV)
+11.  [John 4:19](#en-NKJV-26176 "Go to John 4:19") : [Matt. 21:11; Luke 7:16, 39; 24:19; John 6:14; 7:40; 9:17](/passage/?search=Matthew%2021%3A11%2CLuke%207%3A16%2CLuke%207%3A39%2CLuke%2024%3A19%2CJohn%206%3A14%2CJohn%207%3A40%2CJohn%209%3A17&version=NKJV)
+12.  [John 4:20](#en-NKJV-26177 "Go to John 4:20") : [Gen. 12:6–8; 33:18, 20; Judg. 9:7](/passage/?search=Genesis%2012%3A6-Genesis%2012%3A8%2CGenesis%2033%3A18%2CGenesis%2033%3A20%2CJudges%209%3A7&version=NKJV)
+13.  [John 4:20](#en-NKJV-26177 "Go to John 4:20") : [Deut. 12:5, 11; 1 Kin. 9:3; 2 Chr. 7:12; Ps. 122:1–9](/passage/?search=Deuteronomy%2012%3A5%2CDeuteronomy%2012%3A11%2C1%20Kings%209%3A3%2C2%20Chronicles%207%3A12%2CPsalm%20122&version=NKJV)
+14.  [John 4:21](#en-NKJV-26178 "Go to John 4:21") : [\[Mal. 1:11\]; 1 Tim. 2:8](/passage/?search=Malachi%201%3A11%2C1%20Timothy%202%3A8&version=NKJV)
+15.  [John 4:22](#en-NKJV-26179 "Go to John 4:22") : [\[2 Kin. 17:28–41\]](/passage/?search=2%20Kings%2017%3A28-2%20Kings%2017%3A41&version=NKJV)
+16.  [John 4:22](#en-NKJV-26179 "Go to John 4:22") : [\[Is. 2:3; Luke 24:47; Rom. 3:1; 9:4, 5\]](/passage/?search=Isaiah%202%3A3%2CLuke%2024%3A47%2CRomans%203%3A1%2CRomans%209%3A4%2CRomans%209%3A5&version=NKJV)
+17.  [John 4:23](#en-NKJV-26180 "Go to John 4:23") : [Matt. 18:20; \[Heb. 13:10–14\]](/passage/?search=Matthew%2018%3A20%2CHebrews%2013%3A10-Hebrews%2013%3A14&version=NKJV)
+18.  [John 4:23](#en-NKJV-26180 "Go to John 4:23") : [Phil. 3:3](/passage/?search=Philippians%203%3A3&version=NKJV)
+19.  [John 4:23](#en-NKJV-26180 "Go to John 4:23") : [\[John 1:17\]](/passage/?search=John%201%3A17&version=NKJV)
+20.  [John 4:24](#en-NKJV-26181 "Go to John 4:24") : [2 Cor. 3:17](/passage/?search=2%20Corinthians%203%3A17&version=NKJV)
+21.  [John 4:25](#en-NKJV-26182 "Go to John 4:25") : [Deut. 18:15](/passage/?search=Deuteronomy%2018%3A15&version=NKJV)
+22.  [John 4:25](#en-NKJV-26182 "Go to John 4:25") : [John 4:29, 39](/passage/?search=John%204%3A29%2CJohn%204%3A39&version=NKJV)
+23.  [John 4:26](#en-NKJV-26183 "Go to John 4:26") : [Dan. 9:25; Matt. 26:63, 64; Mark 14:61, 62](/passage/?search=Daniel%209%3A25%2CMatthew%2026%3A63%2CMatthew%2026%3A64%2CMark%2014%3A61%2CMark%2014%3A62&version=NKJV)
+24.  [John 4:29](#en-NKJV-26186 "Go to John 4:29") : [John 4:25](/passage/?search=John%204%3A25&version=NKJV)
+25.  [John 4:34](#en-NKJV-26191 "Go to John 4:34") : [Ps. 40:7, 8; Heb. 10:9](/passage/?search=Psalm%2040%3A7%2CPsalm%2040%3A8%2CHebrews%2010%3A9&version=NKJV)
+26.  [John 4:34](#en-NKJV-26191 "Go to John 4:34") : [Job 23:12; \[John 6:38; 17:4; 19:30\]](/passage/?search=Job%2023%3A12%2CJohn%206%3A38%2CJohn%2017%3A4%2CJohn%2019%3A30&version=NKJV)
+27.  [John 4:35](#en-NKJV-26192 "Go to John 4:35") : [Gen. 8:22](/passage/?search=Genesis%208%3A22&version=NKJV)
+28.  [John 4:35](#en-NKJV-26192 "Go to John 4:35") : [Matt. 9:37; Luke 10:2](/passage/?search=Matthew%209%3A37%2CLuke%2010%3A2&version=NKJV)
+29.  [John 4:36](#en-NKJV-26193 "Go to John 4:36") : [Dan. 12:3; Rom. 6:22](/passage/?search=Daniel%2012%3A3%2CRomans%206%3A22&version=NKJV)
+30.  [John 4:36](#en-NKJV-26193 "Go to John 4:36") : [1 Thess. 2:19](/passage/?search=1%20Thessalonians%202%3A19&version=NKJV)
+31.  [John 4:37](#en-NKJV-26194 "Go to John 4:37") : [1 Cor. 3:5–9](/passage/?search=1%20Corinthians%203%3A5-1%20Corinthians%203%3A9&version=NKJV)
+32.  [John 4:38](#en-NKJV-26195 "Go to John 4:38") : [Jer. 44:4; \[1 Pet. 1:12\]](/passage/?search=Jeremiah%2044%3A4%2C1%20Peter%201%3A12&version=NKJV)
+33.  [John 4:39](#en-NKJV-26196 "Go to John 4:39") : [John 4:29](/passage/?search=John%204%3A29&version=NKJV)
+34.  [John 4:41](#en-NKJV-26198 "Go to John 4:41") : [Luke 4:32; \[John 6:63\]](/passage/?search=Luke%204%3A32%2CJohn%206%3A63&version=NKJV)
+35.  [John 4:42](#en-NKJV-26199 "Go to John 4:42") : [John 17:8; 1 John 4:14](/passage/?search=John%2017%3A8%2C1%20John%204%3A14&version=NKJV)
+36.  [John 4:44](#en-NKJV-26201 "Go to John 4:44") : [Matt. 13:57; Mark 6:4; Luke 4:24](/passage/?search=Matthew%2013%3A57%2CMark%206%3A4%2CLuke%204%3A24&version=NKJV)
+37.  [John 4:45](#en-NKJV-26202 "Go to John 4:45") : [John 2:13, 23; 3:2](/passage/?search=John%202%3A13%2CJohn%202%3A23%2CJohn%203%3A2&version=NKJV)
+38.  [John 4:45](#en-NKJV-26202 "Go to John 4:45") : [Deut. 16:16](/passage/?search=Deuteronomy%2016%3A16&version=NKJV)
+39.  [John 4:46](#en-NKJV-26203 "Go to John 4:46") : [John 2:1, 11](/passage/?search=John%202%3A1%2CJohn%202%3A11&version=NKJV)
+40.  [John 4:48](#en-NKJV-26205 "Go to John 4:48") : [John 6:30; Rom. 15:19; 1 Cor. 1:22; 2 Cor. 12:12; \[2 Thess. 2:9\]; Heb. 2:4](/passage/?search=John%206%3A30%2CRomans%2015%3A19%2C1%20Corinthians%201%3A22%2C2%20Corinthians%2012%3A12%2C2%20Thessalonians%202%3A9%2CHebrews%202%3A4&version=NKJV)

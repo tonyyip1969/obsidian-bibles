@@ -1,0 +1,61 @@
+### The Parable of the Workers in the Vineyard
+
+20 “For the kingdom of heaven is like a landowner who went out early in the morning to hire laborers for his vineyard. <p><sup>2</sup> Now when he had agreed with the laborers for a denarius a day, he sent them into his vineyard. <p><sup>3</sup> And he went out about the third hour and saw others standing idle in the marketplace, <p><sup>4</sup> and said to them, ‘You also go into the vineyard, and whatever is right I will give you.’ So they went. <p><sup>5</sup> Again he went out about the sixth and the ninth hour, and did likewise. <p><sup>6</sup> And about the eleventh hour he went out and found others standing idle, and said to them, ‘Why have you been standing here idle all day?’ <p><sup>7</sup> They said to him, ‘Because no one hired us.’ He said to them, ‘You also go into the vineyard, and whatever is right you will receive.’<p><sup>8</sup> “So when evening had come, the owner of the vineyard said to his steward, ‘Call the laborers and give them _their_ wages, beginning with the last to the first.’ <p><sup>9</sup> And when those came who _were hired_ about the eleventh hour, they each received a denarius. <p><sup>10</sup> But when the first came, they supposed that they would receive more; and they likewise received each a denarius. <p><sup>11</sup> And when they had received _it,_ they complained against the landowner, <p><sup>12</sup> saying, ‘These last _men_ have worked _only_ one hour, and you made them equal to us who have borne the burden and the heat of the day.’ <p><sup>13</sup> But he answered one of them and said, ‘Friend, I am doing you no wrong. Did you not agree with me for a denarius? <p><sup>14</sup> Take _what is_ yours and go your way. I wish to give to this last man _the same_ as to you. <p><sup>15</sup> Is it not lawful for me to do what I wish with my own things? Or is your eye evil because I am good?’ <p><sup>16</sup> So the last will be first, and the first last. For many are called, but few chosen.”
+
+### Jesus a Third Time Predicts His Death and Resurrection
+
+<p><sup>17</sup> Now Jesus, going up to Jerusalem, took the twelve disciples aside on the road and said to them, <p><sup>18</sup> “Behold, we are going up to Jerusalem, and the Son of Man will be betrayed to the chief priests and to the scribes; and they will condemn Him to death, <p><sup>19</sup> and deliver Him to the Gentiles to mock and to scourge and to crucify. And the third day He will rise again.”
+
+### Greatness Is Serving
+
+<p><sup>20</sup> Then the mother of Zebedee’s sons came to Him with her sons, kneeling down and asking something from Him.<p><sup>21</sup> And He said to her, “What do you wish?”She said to Him, “Grant that these two sons of mine may sit, one on Your right hand and the other on the left, in Your kingdom.”<p><sup>22</sup> But Jesus answered and said, “You do not know what you ask. Are you able to drink the cup that I am about to drink, and be baptized with the baptism that I am baptized with?”They said to Him, “We are able.”<p><sup>23</sup> So He said to them, “You will indeed drink My cup, and be baptized with the baptism that I am baptized with; but to sit on My right hand and on My left is not Mine to give, but _it is for those_ for whom it is prepared by My Father.”<p><sup>24</sup> And when the ten heard _it,_ they were greatly displeased with the two brothers. <p><sup>25</sup> But Jesus called them to _Himself_ and said, “You know that the rulers of the Gentiles lord it over them, and those who are great exercise authority over them. <p><sup>26</sup> Yet it shall not be so among you; but whoever desires to become great among you, let him be your servant. <p><sup>27</sup> And whoever desires to be first among you, let him be your slave— <p><sup>28</sup> just as the Son of Man did not come to be served, but to serve, and to give His life a ransom for many.”
+
+### Two Blind Men Receive Their Sight
+
+<p><sup>29</sup> Now as they went out of Jericho, a great multitude followed Him. <p><sup>30</sup> And behold, two blind men sitting by the road, when they heard that Jesus was passing by, cried out, saying, “Have mercy on us, O Lord, Son of David!”<p><sup>31</sup> Then the multitude warned them that they should be quiet; but they cried out all the more, saying, “Have mercy on us, O Lord, Son of David!”<p><sup>32</sup> So Jesus stood still and called them, and said, “What do you want Me to do for you?”<p><sup>33</sup> They said to Him, “Lord, that our eyes may be opened.” <p><sup>34</sup> So Jesus had compassion and touched their eyes. And immediately their eyes received sight, and they followed Him.
+
+#### Footnotes
+
+1.  [Matthew 20:6](#en-NKJV-23799 "Go to Matthew 20:6") NU omits _idle_
+2.  [Matthew 20:7](#en-NKJV-23800 "Go to Matthew 20:7") NU omits the rest of v. [7](/passage/?search=Matt.20.7&version=NKJV).
+3.  [Matthew 20:11](#en-NKJV-23804 "Go to Matthew 20:11") _grumbled_
+4.  [Matthew 20:16](#en-NKJV-23809 "Go to Matthew 20:16") NU omits the rest of v. [16](/passage/?search=Matt.20.16&version=NKJV).
+5.  [Matthew 20:22](#en-NKJV-23815 "Go to Matthew 20:22") NU omits _and be baptized with the baptism that I am baptized with_
+6.  [Matthew 20:23](#en-NKJV-23816 "Go to Matthew 20:23") NU omits _and be baptized with the baptism that I am baptized with_
+
+#### Cross references
+
+1.  [Matthew 20:15](#en-NKJV-23808 "Go to Matthew 20:15") : [\[Rom. 9:20, 21\]](/passage/?search=Romans%209%3A20%2CRomans%209%3A21&version=NKJV)
+2.  [Matthew 20:15](#en-NKJV-23808 "Go to Matthew 20:15") : [Deut. 15:9; Prov. 23:6; \[Matt. 6:23\]; Mark 7:22](/passage/?search=Deuteronomy%2015%3A9%2CProverbs%2023%3A6%2CMatthew%206%3A23%2CMark%207%3A22&version=NKJV)
+3.  [Matthew 20:16](#en-NKJV-23809 "Go to Matthew 20:16") : [Matt. 19:30; Mark 10:31; Luke 13:30](/passage/?search=Matthew%2019%3A30%2CMark%2010%3A31%2CLuke%2013%3A30&version=NKJV)
+4.  [Matthew 20:16](#en-NKJV-23809 "Go to Matthew 20:16") : [Matt. 22:14](/passage/?search=Matthew%2022%3A14&version=NKJV)
+5.  [Matthew 20:17](#en-NKJV-23810 "Go to Matthew 20:17") : [Mark 10:32–34; Luke 18:31–34](/passage/?search=Mark%2010%3A32-Mark%2010%3A34%2CLuke%2018%3A31-Luke%2018%3A34&version=NKJV)
+6.  [Matthew 20:17](#en-NKJV-23810 "Go to Matthew 20:17") : [Matt. 20:17–19; Mark 10:32–34; Luke 18:31–33; John 12:12](/passage/?search=Matthew%2020%3A17-Matthew%2020%3A19%2CMark%2010%3A32-Mark%2010%3A34%2CLuke%2018%3A31-Luke%2018%3A33%2CJohn%2012%3A12&version=NKJV)
+7.  [Matthew 20:18](#en-NKJV-23811 "Go to Matthew 20:18") : [Matt. 16:21; 26:47–57; Mark 14:42, 64; John 18:5; 19:7](/passage/?search=Matthew%2016%3A21%2CMatthew%2026%3A47-Matthew%2026%3A57%2CMark%2014%3A42%2CMark%2014%3A64%2CJohn%2018%3A5%2CJohn%2019%3A7&version=NKJV)
+8.  [Matthew 20:19](#en-NKJV-23812 "Go to Matthew 20:19") : [Matt. 27:2; Mark 15:1, 16; Luke 23:1; John 18:28; Acts 3:13](/passage/?search=Matthew%2027%3A2%2CMark%2015%3A1%2CMark%2015%3A16%2CLuke%2023%3A1%2CJohn%2018%3A28%2CActs%203%3A13&version=NKJV)
+9.  [Matthew 20:19](#en-NKJV-23812 "Go to Matthew 20:19") : [Matt. 26:67, 68; 27:29, 41; Mark 15:20, 31](/passage/?search=Matthew%2026%3A67%2CMatthew%2026%3A68%2CMatthew%2027%3A29%2CMatthew%2027%3A41%2CMark%2015%3A20%2CMark%2015%3A31&version=NKJV)
+10.  [Matthew 20:19](#en-NKJV-23812 "Go to Matthew 20:19") : [Matt. 27:26; Mark 15:15; John 19:1](/passage/?search=Matthew%2027%3A26%2CMark%2015%3A15%2CJohn%2019%3A1&version=NKJV)
+11.  [Matthew 20:19](#en-NKJV-23812 "Go to Matthew 20:19") : [Matt. 27:35; Luke 23:33; Acts 3:13–15](/passage/?search=Matthew%2027%3A35%2CLuke%2023%3A33%2CActs%203%3A13-Acts%203%3A15&version=NKJV)
+12.  [Matthew 20:19](#en-NKJV-23812 "Go to Matthew 20:19") : [Matt. 28:5, 6; Mark 16:6, 9; Luke 24:5–8, 46; Acts 10:40; 1 Cor. 15:4](/passage/?search=Matthew%2028%3A5%2CMatthew%2028%3A6%2CMark%2016%3A6%2CMark%2016%3A9%2CLuke%2024%3A5-Luke%2024%3A8%2CLuke%2024%3A46%2CActs%2010%3A40%2C1%20Corinthians%2015%3A4&version=NKJV)
+13.  [Matthew 20:20](#en-NKJV-23813 "Go to Matthew 20:20") : [Mark 10:35–45](/passage/?search=Mark%2010%3A35-Mark%2010%3A45&version=NKJV)
+14.  [Matthew 20:20](#en-NKJV-23813 "Go to Matthew 20:20") : [Mark 10:35–45](/passage/?search=Mark%2010%3A35-Mark%2010%3A45&version=NKJV)
+15.  [Matthew 20:20](#en-NKJV-23813 "Go to Matthew 20:20") : [Matt. 4:21; 10:2](/passage/?search=Matthew%204%3A21%2CMatthew%2010%3A2&version=NKJV)
+16.  [Matthew 20:21](#en-NKJV-23814 "Go to Matthew 20:21") : [\[Matt. 19:28\]](/passage/?search=Matthew%2019%3A28&version=NKJV)
+17.  [Matthew 20:22](#en-NKJV-23815 "Go to Matthew 20:22") : [Is. 51:17, 22; Jer. 49:12; Matt. 26:39, 42; Mark 14:36; Luke 22:42; John 18:11](/passage/?search=Isaiah%2051%3A17%2CIsaiah%2051%3A22%2CJeremiah%2049%3A12%2CMatthew%2026%3A39%2CMatthew%2026%3A42%2CMark%2014%3A36%2CLuke%2022%3A42%2CJohn%2018%3A11&version=NKJV)
+18.  [Matthew 20:22](#en-NKJV-23815 "Go to Matthew 20:22") : [Luke 12:50](/passage/?search=Luke%2012%3A50&version=NKJV)
+19.  [Matthew 20:23](#en-NKJV-23816 "Go to Matthew 20:23") : [\[Acts 12:2; Rom. 8:17; 2 Cor. 1:7; Rev. 1:9\]](/passage/?search=Acts%2012%3A2%2CRomans%208%3A17%2C2%20Corinthians%201%3A7%2CRevelation%201%3A9&version=NKJV)
+20.  [Matthew 20:24](#en-NKJV-23817 "Go to Matthew 20:24") : [Mark 10:41; Luke 22:24, 25](/passage/?search=Mark%2010%3A41%2CLuke%2022%3A24%2CLuke%2022%3A25&version=NKJV)
+21.  [Matthew 20:26](#en-NKJV-23819 "Go to Matthew 20:26") : [\[1 Pet. 5:3\]](/passage/?search=1%20Peter%205%3A3&version=NKJV)
+22.  [Matthew 20:26](#en-NKJV-23819 "Go to Matthew 20:26") : [Matt. 23:11; Mark 9:35; 10:43; Luke 22:26](/passage/?search=Matthew%2023%3A11%2CMark%209%3A35%2CMark%2010%3A43%2CLuke%2022%3A26&version=NKJV)
+23.  [Matthew 20:27](#en-NKJV-23820 "Go to Matthew 20:27") : [\[Matt. 18:4\]](/passage/?search=Matthew%2018%3A4&version=NKJV)
+24.  [Matthew 20:28](#en-NKJV-23821 "Go to Matthew 20:28") : [John 13:4](/passage/?search=John%2013%3A4&version=NKJV)
+25.  [Matthew 20:28](#en-NKJV-23821 "Go to Matthew 20:28") : [\[Matt. 26:28; John 13:13; 2 Cor. 8:9; Phil. 2:6, 7; 1 Tim. 2:5, 6; Titus 2:14; Heb. 9:28; Rev. 1:5\]](/passage/?search=Matthew%2026%3A28%2CJohn%2013%3A13%2C2%20Corinthians%208%3A9%2CPhilippians%202%3A6%2CPhilippians%202%3A7%2C1%20Timothy%202%3A5%2C1%20Timothy%202%3A6%2CTitus%202%3A14%2CHebrews%209%3A28%2CRevelation%201%3A5&version=NKJV)
+26.  [Matthew 20:28](#en-NKJV-23821 "Go to Matthew 20:28") : [Luke 22:27; John 13:14](/passage/?search=Luke%2022%3A27%2CJohn%2013%3A14&version=NKJV)
+27.  [Matthew 20:28](#en-NKJV-23821 "Go to Matthew 20:28") : [\[Is. 53:10, 11; Dan. 9:24, 26; John 11:51, 52; 1 Pet. 1:18, 19\]](/passage/?search=Isaiah%2053%3A10%2CIsaiah%2053%3A11%2CDaniel%209%3A24%2CDaniel%209%3A26%2CJohn%2011%3A51%2CJohn%2011%3A52%2C1%20Peter%201%3A18%2C1%20Peter%201%3A19&version=NKJV)
+28.  [Matthew 20:28](#en-NKJV-23821 "Go to Matthew 20:28") : [\[Rom. 5:15, 19; Heb. 9:28\]](/passage/?search=Romans%205%3A15%2CRomans%205%3A19%2CHebrews%209%3A28&version=NKJV)
+29.  [Matthew 20:29](#en-NKJV-23822 "Go to Matthew 20:29") : [Mark 10:46–52; Luke 18:35–43](/passage/?search=Mark%2010%3A46-Mark%2010%3A52%2CLuke%2018%3A35-Luke%2018%3A43&version=NKJV)
+30.  [Matthew 20:29](#en-NKJV-23822 "Go to Matthew 20:29") : [Mark 10:46–52; Luke 18:35–43](/passage/?search=Mark%2010%3A46-Mark%2010%3A52%2CLuke%2018%3A35-Luke%2018%3A43&version=NKJV)
+31.  [Matthew 20:30](#en-NKJV-23823 "Go to Matthew 20:30") : [Matt. 9:27](/passage/?search=Matthew%209%3A27&version=NKJV)
+32.  [Matthew 20:30](#en-NKJV-23823 "Go to Matthew 20:30") : [\[2 Sam. 7:14–17; Ps. 89:3–5, 19–37; Is. 11:10–12; Ezek. 37:21–25\]; Matt. 1:1; Luke 1:31, 32; \[Acts 15:14–17\]](/passage/?search=2%20Samuel%207%3A14-2%20Samuel%207%3A17%2CPsalm%2089%3A3-Psalm%2089%3A5%2CPsalm%2089%3A19-Psalm%2089%3A37%2CIsaiah%2011%3A10-Isaiah%2011%3A12%2CEzekiel%2037%3A21-Ezekiel%2037%3A25%2CMatthew%201%3A1%2CLuke%201%3A31%2CLuke%201%3A32%2CActs%2015%3A14-Acts%2015%3A17&version=NKJV)
+33.  [Matthew 20:31](#en-NKJV-23824 "Go to Matthew 20:31") : [Matt. 19:13](/passage/?search=Matthew%2019%3A13&version=NKJV)
+34.  [Matthew 20:34](#en-NKJV-23827 "Go to Matthew 20:34") : [Matt. 9:36; 14:14; 15:32; 18:27](/passage/?search=Matthew%209%3A36%2CMatthew%2014%3A14%2CMatthew%2015%3A32%2CMatthew%2018%3A27&version=NKJV)

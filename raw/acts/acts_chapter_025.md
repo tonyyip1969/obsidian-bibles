@@ -1,0 +1,39 @@
+### Paul Appeals to Caesar
+
+25 Now when Festus had come to the province, after three days he went up from Caesarea to Jerusalem. <p><sup>2</sup> Then the high priest and the chief men of the Jews informed him against Paul; and they petitioned him, <p><sup>3</sup> asking a favor against him, that he would summon him to Jerusalem—while _they_ lay in ambush along the road to kill him. <p><sup>4</sup> But Festus answered that Paul should be kept at Caesarea, and that he himself was going _there_ shortly. <p><sup>5</sup> “Therefore,” he said, “let those who have authority among you go down with _me_ and accuse this man, to see if there is any fault in him.”<p><sup>6</sup> And when he had remained among them more than ten days, he went down to Caesarea. And the next day, sitting on the judgment seat, he commanded Paul to be brought. <p><sup>7</sup> When he had come, the Jews who had come down from Jerusalem stood about and laid many serious complaints against Paul, which they could not prove, <p><sup>8</sup> while he answered for himself, “Neither against the law of the Jews, nor against the temple, nor against Caesar have I offended in anything at all.”<p><sup>9</sup> But Festus, wanting to do the Jews a favor, answered Paul and said, “Are you willing to go up to Jerusalem and there be judged before me concerning these things?”<p><sup>10</sup> So Paul said, “I stand at Caesar’s judgment seat, where I ought to be judged. To the Jews I have done no wrong, as you very well know. <p><sup>11</sup> For if I am an offender, or have committed anything deserving of death, I do not object to dying; but if there is nothing in these things of which these men accuse me, no one can deliver me to them. I appeal to Caesar.”<p><sup>12</sup> Then Festus, when he had conferred with the council, answered, “You have appealed to Caesar? To Caesar you shall go!”
+
+### Paul Before Agrippa
+
+<p><sup>13</sup> And after some days King Agrippa and Bernice came to Caesarea to greet Festus. <p><sup>14</sup> When they had been there many days, Festus laid Paul’s case before the king, saying: “There is a certain man left a prisoner by Felix, <p><sup>15</sup> about whom the chief priests and the elders of the Jews informed _me,_ when I was in Jerusalem, asking for a judgment against him. <p><sup>16</sup> To them I answered, ‘It is not the custom of the Romans to deliver any man to destruction before the accused meets the accusers face to face, and has opportunity to answer for himself concerning the charge against him.’ <p><sup>17</sup> Therefore when they had come together, without any delay, the next day I sat on the judgment seat and commanded the man to be brought in. <p><sup>18</sup> When the accusers stood up, they brought no accusation against him of such things as I supposed, <p><sup>19</sup> but had some questions against him about their own religion and about a certain Jesus, who had died, whom Paul affirmed to be alive. <p><sup>20</sup> And because I was uncertain of such questions, I asked whether he was willing to go to Jerusalem and there be judged concerning these matters. <p><sup>21</sup> But when Paul appealed to be reserved for the decision of Augustus, I commanded him to be kept till I could send him to Caesar.”<p><sup>22</sup> Then Agrippa said to Festus, “I also would like to hear the man myself.”“Tomorrow,” he said, “you shall hear him.”<p><sup>23</sup> So the next day, when Agrippa and Bernice had come with great pomp, and had entered the auditorium with the commanders and the prominent men of the city, at Festus’ command Paul was brought in. <p><sup>24</sup> And Festus said: “King Agrippa and all the men who are here present with us, you see this man about whom the whole assembly of the Jews petitioned me, both at Jerusalem and here, crying out that he was not fit to live any longer. <p><sup>25</sup> But when I found that he had committed nothing deserving of death, and that he himself had appealed to Augustus, I decided to send him. <p><sup>26</sup> I have nothing certain to write to my lord concerning him. Therefore I have brought him out before you, and especially before you, King Agrippa, so that after the examination has taken place I may have something to write. <p><sup>27</sup> For it seems to me unreasonable to send a prisoner and not to specify the charges against him.”
+
+#### Footnotes
+
+1.  [Acts 25:2](#en-NKJV-27799 "Go to Acts 25:2") NU _chief priests_
+2.  [Acts 25:16](#en-NKJV-27813 "Go to Acts 25:16") NU omits _to destruction,_ although it is implied
+3.  [Acts 25:18](#en-NKJV-27815 "Go to Acts 25:18") _suspected_
+4.  [Acts 25:23](#en-NKJV-27820 "Go to Acts 25:23") _pageantry_
+
+#### Cross references
+
+1.  [Acts 25:1](#en-NKJV-27798 "Go to Acts 25:1") : [Acts 8:40; 25:4, 6, 13](/passage/?search=Acts%208%3A40%2CActs%2025%3A4%2CActs%2025%3A6%2CActs%2025%3A13&version=NKJV)
+2.  [Acts 25:2](#en-NKJV-27799 "Go to Acts 25:2") : [Acts 24:1; 25:15](/passage/?search=Acts%2024%3A1%2CActs%2025%3A15&version=NKJV)
+3.  [Acts 25:3](#en-NKJV-27800 "Go to Acts 25:3") : [Acts 23:12, 15](/passage/?search=Acts%2023%3A12%2CActs%2023%3A15&version=NKJV)
+4.  [Acts 25:5](#en-NKJV-27802 "Go to Acts 25:5") : [Acts 18:14; 25:18](/passage/?search=Acts%2018%3A14%2CActs%2025%3A18&version=NKJV)
+5.  [Acts 25:7](#en-NKJV-27804 "Go to Acts 25:7") : [Mark 15:3; Luke 23:2, 10; Acts 24:5, 13](/passage/?search=Mark%2015%3A3%2CLuke%2023%3A2%2CLuke%2023%3A10%2CActs%2024%3A5%2CActs%2024%3A13&version=NKJV)
+6.  [Acts 25:8](#en-NKJV-27805 "Go to Acts 25:8") : [Acts 6:13; 24:12; 28:17](/passage/?search=Acts%206%3A13%2CActs%2024%3A12%2CActs%2028%3A17&version=NKJV)
+7.  [Acts 25:9](#en-NKJV-27806 "Go to Acts 25:9") : [Acts 12:2; 24:27](/passage/?search=Acts%2012%3A2%2CActs%2024%3A27&version=NKJV)
+8.  [Acts 25:9](#en-NKJV-27806 "Go to Acts 25:9") : [Acts 25:20](/passage/?search=Acts%2025%3A20&version=NKJV)
+9.  [Acts 25:11](#en-NKJV-27808 "Go to Acts 25:11") : [Acts 18:14; 23:29; 25:25; 26:31](/passage/?search=Acts%2018%3A14%2CActs%2023%3A29%2CActs%2025%3A25%2CActs%2026%3A31&version=NKJV)
+10.  [Acts 25:11](#en-NKJV-27808 "Go to Acts 25:11") : [Acts 26:32; 28:19](/passage/?search=Acts%2026%3A32%2CActs%2028%3A19&version=NKJV)
+11.  [Acts 25:14](#en-NKJV-27811 "Go to Acts 25:14") : [Acts 24:27](/passage/?search=Acts%2024%3A27&version=NKJV)
+12.  [Acts 25:15](#en-NKJV-27812 "Go to Acts 25:15") : [Acts 24:1; 25:2, 3](/passage/?search=Acts%2024%3A1%2CActs%2025%3A2%2CActs%2025%3A3&version=NKJV)
+13.  [Acts 25:16](#en-NKJV-27813 "Go to Acts 25:16") : [Acts 25:4, 5](/passage/?search=Acts%2025%3A4%2CActs%2025%3A5&version=NKJV)
+14.  [Acts 25:17](#en-NKJV-27814 "Go to Acts 25:17") : [Matt. 27:19; Acts 25:6, 10](/passage/?search=Matthew%2027%3A19%2CActs%2025%3A6%2CActs%2025%3A10&version=NKJV)
+15.  [Acts 25:19](#en-NKJV-27816 "Go to Acts 25:19") : [Acts 18:14, 15; 23:29](/passage/?search=Acts%2018%3A14%2CActs%2018%3A15%2CActs%2023%3A29&version=NKJV)
+16.  [Acts 25:21](#en-NKJV-27818 "Go to Acts 25:21") : [Acts 25:11, 12](/passage/?search=Acts%2025%3A11%2CActs%2025%3A12&version=NKJV)
+17.  [Acts 25:22](#en-NKJV-27819 "Go to Acts 25:22") : [Acts 9:15](/passage/?search=Acts%209%3A15&version=NKJV)
+18.  [Acts 25:23](#en-NKJV-27820 "Go to Acts 25:23") : [Acts 9:15](/passage/?search=Acts%209%3A15&version=NKJV)
+19.  [Acts 25:24](#en-NKJV-27821 "Go to Acts 25:24") : [Acts 25:2, 3, 7](/passage/?search=Acts%2025%3A2%2CActs%2025%3A3%2CActs%2025%3A7&version=NKJV)
+20.  [Acts 25:24](#en-NKJV-27821 "Go to Acts 25:24") : [Acts 21:36; 22:22](/passage/?search=Acts%2021%3A36%2CActs%2022%3A22&version=NKJV)
+21.  [Acts 25:25](#en-NKJV-27822 "Go to Acts 25:25") : [Acts 23:9, 29; 26:31](/passage/?search=Acts%2023%3A9%2CActs%2023%3A29%2CActs%2026%3A31&version=NKJV)
+22.  [Acts 25:25](#en-NKJV-27822 "Go to Acts 25:25") : [Acts 25:11, 12](/passage/?search=Acts%2025%3A11%2CActs%2025%3A12&version=NKJV)

@@ -1,0 +1,62 @@
+### Principles of Marriage
+
+7 Now concerning the things of which you wrote to me:_It is_ good for a man not to touch a woman. <p><sup>2</sup> Nevertheless, because of sexual immorality, let each man have his own wife, and let each woman have her own husband. <p><sup>3</sup> Let the husband render to his wife the affection due her, and likewise also the wife to her husband. <p><sup>4</sup> The wife does not have authority over her own body, but the husband _does._ And likewise the husband does not have authority over his own body, but the wife _does._ <p><sup>5</sup> Do not deprive one another except with consent for a time, that you may give yourselves to fasting and prayer; and come together again so that Satan does not tempt you because of your lack of self-control. <p><sup>6</sup> But I say this as a concession, not as a commandment. <p><sup>7</sup> For I wish that all men were even as I myself. But each one has his own gift from God, one in this manner and another in that.<p><sup>8</sup> But I say to the unmarried and to the widows: It is good for them if they remain even as I am; <p><sup>9</sup> but if they cannot exercise self-control, let them marry. For it is better to marry than to burn _with passion._
+
+### Keep Your Marriage Vows
+
+<p><sup>10</sup> Now to the married I command, _yet_ not I but the Lord: A wife is not to depart from _her_ husband. <p><sup>11</sup> But even if she does depart, let her remain unmarried or be reconciled to _her_ husband. And a husband is not to divorce _his_ wife.<p><sup>12</sup> But to the rest I, not the Lord, say: If any brother has a wife who does not believe, and she is willing to live with him, let him not divorce her. <p><sup>13</sup> And a woman who has a husband who does not believe, if he is willing to live with her, let her not divorce him. <p><sup>14</sup> For the unbelieving husband is sanctified by the wife, and the unbelieving wife is sanctified by the husband; otherwise your children would be unclean, but now they are holy. <p><sup>15</sup> But if the unbeliever departs, let him depart; a brother or a sister is not under bondage in such _cases._ But God has called us to peace. <p><sup>16</sup> For how do you know, O wife, whether you will save _your_ husband? Or how do you know, O husband, whether you will save _your_ wife?
+
+### Live as You Are Called
+
+<p><sup>17</sup> But as God has distributed to each one, as the Lord has called each one, so let him walk. And so I ordain in all the churches. <p><sup>18</sup> Was anyone called while circumcised? Let him not become uncircumcised. Was anyone called while uncircumcised? Let him not be circumcised. <p><sup>19</sup> Circumcision is nothing and uncircumcision is nothing, but keeping the commandments of God _is what matters._ <p><sup>20</sup> Let each one remain in the same calling in which he was called. <p><sup>21</sup> Were you called _while_ a slave? Do not be concerned about it; but if you can be made free, rather use _it._ <p><sup>22</sup> For he who is called in the Lord _while_ a slave is the Lord’s freedman. Likewise he who is called _while_ free is Christ’s slave. <p><sup>23</sup> You were bought at a price; do not become slaves of men. <p><sup>24</sup> Brethren, let each one remain with God in that _state_ in which he was called.
+
+### To the Unmarried and Widows
+
+<p><sup>25</sup> Now concerning virgins: I have no commandment from the Lord; yet I give judgment as one whom the Lord in His mercy has made trustworthy. <p><sup>26</sup> I suppose therefore that this is good because of the present distress—that _it is_ good for a man to remain as he is: <p><sup>27</sup> Are you bound to a wife? Do not seek to be loosed. Are you loosed from a wife? Do not seek a wife. <p><sup>28</sup> But even if you do marry, you have not sinned; and if a virgin marries, she has not sinned. Nevertheless such will have trouble in the flesh, but I would spare you.<p><sup>29</sup> But this I say, brethren, the time _is_ short, so that from now on even those who have wives should be as though they had none, <p><sup>30</sup> those who weep as though they did not weep, those who rejoice as though they did not rejoice, those who buy as though they did not possess, <p><sup>31</sup> and those who use this world as not misusing _it._ For the form of this world is passing away.<p><sup>32</sup> But I want you to be without care. He who is unmarried cares for the things of the Lord—how he may please the Lord. <p><sup>33</sup> But he who is married cares about the things of the world—how he may please _his_ wife. <p><sup>34</sup> There is a difference between a wife and a virgin. The unmarried woman cares about the things of the Lord, that she may be holy both in body and in spirit. But she who is married cares about the things of the world—how she may please _her_ husband. <p><sup>35</sup> And this I say for your own profit, not that I may put a leash on you, but for what is proper, and that you may serve the Lord without distraction.<p><sup>36</sup> But if any man thinks he is behaving improperly toward his virgin, if she is past the flower of youth, and thus it must be, let him do what he wishes. He does not sin; let them marry. <p><sup>37</sup> Nevertheless he who stands steadfast in his heart, having no necessity, but has power over his own will, and has so determined in his heart that he will keep his virgin, does well. <p><sup>38</sup> So then he who gives _her_ in marriage does well, but he who does not give _her_ in marriage does better.<p><sup>39</sup> A wife is bound by law as long as her husband lives; but if her husband dies, she is at liberty to be married to whom she wishes, only in the Lord. <p><sup>40</sup> But she is happier if she remains as she is, according to my judgment—and I think I also have the Spirit of God.
+
+#### Footnotes
+
+1.  [1 Corinthians 7:17](#en-NKJV-28505 "Go to 1 Corinthians 7:17") _direct_
+2.  [1 Corinthians 7:32](#en-NKJV-28520 "Go to 1 Corinthians 7:32") _concern_
+3.  [1 Corinthians 7:32](#en-NKJV-28520 "Go to 1 Corinthians 7:32") _is concerned about_
+4.  [1 Corinthians 7:36](#en-NKJV-28524 "Go to 1 Corinthians 7:36") Or _virgin daughter_
+5.  [1 Corinthians 7:37](#en-NKJV-28525 "Go to 1 Corinthians 7:37") Or _virgin daughter_
+6.  [1 Corinthians 7:38](#en-NKJV-28526 "Go to 1 Corinthians 7:38") NU _his own virgin_
+
+#### Cross references
+
+1.  [1 Corinthians 7:1](#en-NKJV-28489 "Go to 1 Corinthians 7:1") : [1 Cor. 7:8, 26](/passage/?search=1%20Corinthians%207%3A8%2C1%20Corinthians%207%3A26&version=NKJV)
+2.  [1 Corinthians 7:3](#en-NKJV-28491 "Go to 1 Corinthians 7:3") : [Ex. 21:10](/passage/?search=Exodus%2021%3A10&version=NKJV)
+3.  [1 Corinthians 7:5](#en-NKJV-28493 "Go to 1 Corinthians 7:5") : [Joel 2:16](/passage/?search=Joel%202%3A16&version=NKJV)
+4.  [1 Corinthians 7:5](#en-NKJV-28493 "Go to 1 Corinthians 7:5") : [1 Thess. 3:5](/passage/?search=1%20Thessalonians%203%3A5&version=NKJV)
+5.  [1 Corinthians 7:6](#en-NKJV-28494 "Go to 1 Corinthians 7:6") : [2 Cor. 8:8](/passage/?search=2%20Corinthians%208%3A8&version=NKJV)
+6.  [1 Corinthians 7:7](#en-NKJV-28495 "Go to 1 Corinthians 7:7") : [Acts 26:29](/passage/?search=Acts%2026%3A29&version=NKJV)
+7.  [1 Corinthians 7:8](#en-NKJV-28496 "Go to 1 Corinthians 7:8") : [1 Cor. 7:1, 26](/passage/?search=1%20Corinthians%207%3A1%2C1%20Corinthians%207%3A26&version=NKJV)
+8.  [1 Corinthians 7:9](#en-NKJV-28497 "Go to 1 Corinthians 7:9") : [1 Tim. 5:14](/passage/?search=1%20Timothy%205%3A14&version=NKJV)
+9.  [1 Corinthians 7:10](#en-NKJV-28498 "Go to 1 Corinthians 7:10") : [Mark 10:6–10](/passage/?search=Mark%2010%3A6-Mark%2010%3A10&version=NKJV)
+10.  [1 Corinthians 7:10](#en-NKJV-28498 "Go to 1 Corinthians 7:10") : [Mal. 2:14; \[Matt. 5:32\]](/passage/?search=Malachi%202%3A14%2CMatthew%205%3A32&version=NKJV)
+11.  [1 Corinthians 7:14](#en-NKJV-28502 "Go to 1 Corinthians 7:14") : [Ezra 9:2; Mal. 2:15](/passage/?search=Ezra%209%3A2%2CMalachi%202%3A15&version=NKJV)
+12.  [1 Corinthians 7:15](#en-NKJV-28503 "Go to 1 Corinthians 7:15") : [Rom. 12:18](/passage/?search=Romans%2012%3A18&version=NKJV)
+13.  [1 Corinthians 7:16](#en-NKJV-28504 "Go to 1 Corinthians 7:16") : [Rom. 11:14; 1 Pet. 3:1](/passage/?search=Romans%2011%3A14%2C1%20Peter%203%3A1&version=NKJV)
+14.  [1 Corinthians 7:17](#en-NKJV-28505 "Go to 1 Corinthians 7:17") : [1 Cor. 4:17](/passage/?search=1%20Corinthians%204%3A17&version=NKJV)
+15.  [1 Corinthians 7:18](#en-NKJV-28506 "Go to 1 Corinthians 7:18") : [Acts 15:1](/passage/?search=Acts%2015%3A1&version=NKJV)
+16.  [1 Corinthians 7:19](#en-NKJV-28507 "Go to 1 Corinthians 7:19") : [\[Rom. 2:27, 29; Gal. 3:28; 5:6; 6:15; Col. 3:11\]](/passage/?search=Romans%202%3A27%2CRomans%202%3A29%2CGalatians%203%3A28%2CGalatians%205%3A6%2CGalatians%206%3A15%2CColossians%203%3A11&version=NKJV)
+17.  [1 Corinthians 7:19](#en-NKJV-28507 "Go to 1 Corinthians 7:19") : [\[John 15:14\]](/passage/?search=John%2015%3A14&version=NKJV)
+18.  [1 Corinthians 7:22](#en-NKJV-28510 "Go to 1 Corinthians 7:22") : [\[John 8:36\]; Rom. 6:18; Philem. 16](/passage/?search=John%208%3A36%2CRomans%206%3A18%2CPhilemon%201%3A16&version=NKJV)
+19.  [1 Corinthians 7:22](#en-NKJV-28510 "Go to 1 Corinthians 7:22") : [\[1 Cor. 9:21; Gal. 5:13\]; Eph. 6:6; Col. 3:24; 1 Pet. 2:16](/passage/?search=1%20Corinthians%209%3A21%2CGalatians%205%3A13%2CEphesians%206%3A6%2CColossians%203%3A24%2C1%20Peter%202%3A16&version=NKJV)
+20.  [1 Corinthians 7:23](#en-NKJV-28511 "Go to 1 Corinthians 7:23") : [Lev. 25:42; 1 Cor. 6:20; 1 Pet. 1:18, 19; Rev. 5:9](/passage/?search=Leviticus%2025%3A42%2C1%20Corinthians%206%3A20%2C1%20Peter%201%3A18%2C1%20Peter%201%3A19%2CRevelation%205%3A9&version=NKJV)
+21.  [1 Corinthians 7:24](#en-NKJV-28512 "Go to 1 Corinthians 7:24") : [\[Eph. 6:5–8; Col. 3:22–24\]](/passage/?search=Ephesians%206%3A5-Ephesians%206%3A8%2CColossians%203%3A22-Colossians%203%3A24&version=NKJV)
+22.  [1 Corinthians 7:25](#en-NKJV-28513 "Go to 1 Corinthians 7:25") : [2 Cor. 8:8](/passage/?search=2%20Corinthians%208%3A8&version=NKJV)
+23.  [1 Corinthians 7:25](#en-NKJV-28513 "Go to 1 Corinthians 7:25") : [2 Cor. 4:1; 1 Tim. 1:13, 16](/passage/?search=2%20Corinthians%204%3A1%2C1%20Timothy%201%3A13%2C1%20Timothy%201%3A16&version=NKJV)
+24.  [1 Corinthians 7:25](#en-NKJV-28513 "Go to 1 Corinthians 7:25") : [1 Tim. 1:12](/passage/?search=1%20Timothy%201%3A12&version=NKJV)
+25.  [1 Corinthians 7:26](#en-NKJV-28514 "Go to 1 Corinthians 7:26") : [1 Cor. 7:1, 8](/passage/?search=1%20Corinthians%207%3A1%2C1%20Corinthians%207%3A8&version=NKJV)
+26.  [1 Corinthians 7:29](#en-NKJV-28517 "Go to 1 Corinthians 7:29") : [\[Rom. 13:11\]; 1 Cor. 7:31; 1 Pet. 4:7; \[2 Pet. 3:8, 9\]](/passage/?search=Romans%2013%3A11%2C1%20Corinthians%207%3A31%2C1%20Peter%204%3A7%2C2%20Peter%203%3A8%2C2%20Peter%203%3A9&version=NKJV)
+27.  [1 Corinthians 7:31](#en-NKJV-28519 "Go to 1 Corinthians 7:31") : [1 Cor. 9:18](/passage/?search=1%20Corinthians%209%3A18&version=NKJV)
+28.  [1 Corinthians 7:31](#en-NKJV-28519 "Go to 1 Corinthians 7:31") : [Ps. 39:6; 1 Cor. 7:29; James 1:10; 4:14; 1 Pet. 1:24; 4:7; \[1 John 2:17\]](/passage/?search=Psalm%2039%3A6%2C1%20Corinthians%207%3A29%2CJames%201%3A10%2CJames%204%3A14%2C1%20Peter%201%3A24%2C1%20Peter%204%3A7%2C1%20John%202%3A17&version=NKJV)
+29.  [1 Corinthians 7:32](#en-NKJV-28520 "Go to 1 Corinthians 7:32") : [1 Tim. 5:5](/passage/?search=1%20Timothy%205%3A5&version=NKJV)
+30.  [1 Corinthians 7:34](#en-NKJV-28522 "Go to 1 Corinthians 7:34") : [Luke 10:40](/passage/?search=Luke%2010%3A40&version=NKJV)
+31.  [1 Corinthians 7:38](#en-NKJV-28526 "Go to 1 Corinthians 7:38") : [Heb. 13:4](/passage/?search=Hebrews%2013%3A4&version=NKJV)
+32.  [1 Corinthians 7:39](#en-NKJV-28527 "Go to 1 Corinthians 7:39") : [Rom. 7:2](/passage/?search=Romans%207%3A2&version=NKJV)
+33.  [1 Corinthians 7:39](#en-NKJV-28527 "Go to 1 Corinthians 7:39") : [2 Cor. 6:14](/passage/?search=2%20Corinthians%206%3A14&version=NKJV)
+34.  [1 Corinthians 7:40](#en-NKJV-28528 "Go to 1 Corinthians 7:40") : [1 Cor. 7:6, 25](/passage/?search=1%20Corinthians%207%3A6%2C1%20Corinthians%207%3A25&version=NKJV)
+35.  [1 Corinthians 7:40](#en-NKJV-28528 "Go to 1 Corinthians 7:40") : [1 Thess. 4:8](/passage/?search=1%20Thessalonians%204%3A8&version=NKJV)
