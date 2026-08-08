@@ -1,0 +1,54 @@
+### Ceremonially Unclean Persons Isolated
+
+5 And the Lord spoke to Moses, saying: <p><sup>2</sup> “Command the children of Israel that they put out of the camp every leper, everyone who has a discharge, and whoever becomes defiled by a corpse. <p><sup>3</sup> You shall put out both male and female; you shall put them outside the camp, that they may not defile their camps in the midst of which I dwell.” <p><sup>4</sup> And the children of Israel did so, and put them outside the camp; as the Lord spoke to Moses, so the children of Israel did.
+
+### Confession and Restitution
+
+<p><sup>5</sup> Then the Lord spoke to Moses, saying, <p><sup>6</sup> “Speak to the children of Israel: ‘When a man or woman commits any sin that men commit in unfaithfulness against the Lord, and that person is guilty, <p><sup>7</sup> then he shall confess the sin which he has committed. He shall make restitution for his trespass in full, plus one-fifth of it, and give _it_ to the one he has wronged. <p><sup>8</sup> But if the man has no relative to whom restitution may be made for the wrong, the restitution for the wrong _must go_ to the Lord for the priest, in addition to the ram of the atonement with which atonement is made for him. <p><sup>9</sup> Every offering of all the holy things of the children of Israel, which they bring to the priest, shall be his. <p><sup>10</sup> And every man’s holy things shall be his; whatever any man gives the priest shall be his.’ ”
+
+### Concerning Unfaithful Wives
+
+<p><sup>11</sup> And the Lord spoke to Moses, saying, <p><sup>12</sup> “Speak to the children of Israel, and say to them: ‘If any man’s wife goes astray and behaves unfaithfully toward him, <p><sup>13</sup> and a man lies with her carnally, and it is hidden from the eyes of her husband, and it is concealed that she has defiled herself, and _there was_ no witness against her, nor was she caught— <p><sup>14</sup> if the spirit of jealousy comes upon him and he becomes jealous of his wife, who has defiled herself; or if the spirit of jealousy comes upon him and he becomes jealous of his wife, although she has not defiled herself— <p><sup>15</sup> then the man shall bring his wife to the priest. He shall bring the offering required for her, one-tenth of an ephah of barley meal; he shall pour no oil on it and put no frankincense on it, because it _is_ a grain offering of jealousy, an offering for remembering, for bringing iniquity to remembrance.<p><sup>16</sup> ‘And the priest shall bring her near, and set her before the Lord. <p><sup>17</sup> The priest shall take holy water in an earthen vessel, and take some of the dust that is on the floor of the tabernacle and put _it_ into the water. <p><sup>18</sup> Then the priest shall stand the woman before the Lord, uncover the woman’s head, and put the offering for remembering in her hands, which _is_ the grain offering of jealousy. And the priest shall have in his hand the bitter water that brings a curse. <p><sup>19</sup> And the priest shall put her under oath, and say to the woman, “If no man has lain with you, and if you have not gone astray to uncleanness _while_ under your husband’s _authority,_ be free from this bitter water that brings a curse. <p><sup>20</sup> But if you have gone astray _while_ under your husband’s _authority,_ and if you have defiled yourself and some man other than your husband has lain with you”— <p><sup>21</sup> then the priest shall put the woman under the oath of the curse, and he shall say to the woman—“the Lord make you a curse and an oath among your people, when the Lord makes your thigh rot and your belly swell; <p><sup>22</sup> and may this water that causes the curse go into your stomach, and make _your_ belly swell and _your_ thigh rot.”‘Then the woman shall say, “Amen, so be it.”<p><sup>23</sup> ‘Then the priest shall write these curses in a book, and he shall scrape _them_ off into the bitter water. <p><sup>24</sup> And he shall make the woman drink the bitter water that brings a curse, and the water that brings the curse shall enter her _to become_ bitter. <p><sup>25</sup> Then the priest shall take the grain offering of jealousy from the woman’s hand, shall wave the offering before the Lord, and bring it to the altar; <p><sup>26</sup> and the priest shall take a handful of the offering, as its memorial portion, burn _it_ on the altar, and afterward make the woman drink the water. <p><sup>27</sup> When he has made her drink the water, then it shall be, if she has defiled herself and behaved unfaithfully toward her husband, that the water that brings a curse will enter her _and become_ bitter, and her belly will swell, her thigh will rot, and the woman will become a curse among her people. <p><sup>28</sup> But if the woman has not defiled herself, and is clean, then she shall be free and may conceive children.<p><sup>29</sup> ‘This _is_ the law of jealousy, when a wife, _while_ under her husband’s _authority,_ goes astray and defiles herself, <p><sup>30</sup> or when the spirit of jealousy comes upon a man, and he becomes jealous of his wife; then he shall stand the woman before the Lord, and the priest shall execute all this law upon her. <p><sup>31</sup> Then the man shall be free from iniquity, but that woman shall bear her guilt.’ ”
+
+#### Footnotes
+
+1.  [Numbers 5:2](#en-NKJV-3795 "Go to Numbers 5:2") _by contact with_
+2.  [Numbers 5:8](#en-NKJV-3801 "Go to Numbers 5:8") _redeemer,_ Heb. _goel_
+3.  [Numbers 5:9](#en-NKJV-3802 "Go to Numbers 5:9") _heave offering_
+4.  [Numbers 5:10](#en-NKJV-3803 "Go to Numbers 5:10") _consecrated_
+5.  [Numbers 5:21](#en-NKJV-3814 "Go to Numbers 5:21") Lit. _fall away_
+6.  [Numbers 5:31](#en-NKJV-3824 "Go to Numbers 5:31") _guilt_
+7.  [Numbers 5:31](#en-NKJV-3824 "Go to Numbers 5:31") _iniquity_
+
+#### Cross references
+
+1.  [Numbers 5:1](#en-NKJV-3794 "Go to Numbers 5:1") : [cf. Lev. 15:1–33](/passage/?search=Leviticus%2015&version=NKJV)
+2.  [Numbers 5:2](#en-NKJV-3795 "Go to Numbers 5:2") : [Lev. 13:3, 8, 46; Num. 12:10, 14, 15](/passage/?search=Leviticus%2013%3A3%2CLeviticus%2013%3A8%2CLeviticus%2013%3A46%2CNumbers%2012%3A10%2CNumbers%2012%3A14%2CNumbers%2012%3A15&version=NKJV)
+3.  [Numbers 5:2](#en-NKJV-3795 "Go to Numbers 5:2") : [Lev. 15:2](/passage/?search=Leviticus%2015%3A2&version=NKJV)
+4.  [Numbers 5:2](#en-NKJV-3795 "Go to Numbers 5:2") : [Lev. 21:1; Num. 9:6, 10; 19:11, 13; 31:19](/passage/?search=Leviticus%2021%3A1%2CNumbers%209%3A6%2CNumbers%209%3A10%2CNumbers%2019%3A11%2CNumbers%2019%3A13%2CNumbers%2031%3A19&version=NKJV)
+5.  [Numbers 5:3](#en-NKJV-3796 "Go to Numbers 5:3") : [Lev. 26:11, 12; Num. 35:34; \[2 Cor. 6:16\]](/passage/?search=Leviticus%2026%3A11%2CLeviticus%2026%3A12%2CNumbers%2035%3A34%2C2%20Corinthians%206%3A16&version=NKJV)
+6.  [Numbers 5:5](#en-NKJV-3798 "Go to Numbers 5:5") : [Lev. 6:1–7](/passage/?search=Leviticus%206%3A1-Leviticus%206%3A7&version=NKJV)
+7.  [Numbers 5:6](#en-NKJV-3799 "Go to Numbers 5:6") : [Lev. 5:14—6:7](/passage/?search=Leviticus%205%3A14-Leviticus%206%3A7&version=NKJV)
+8.  [Numbers 5:7](#en-NKJV-3800 "Go to Numbers 5:7") : [Lev. 5:5; 26:40, 41; Josh. 7:19; Ps. 32:5; 1 John 1:9](/passage/?search=Leviticus%205%3A5%2CLeviticus%2026%3A40%2CLeviticus%2026%3A41%2CJoshua%207%3A19%2CPsalm%2032%3A5%2C1%20John%201%3A9&version=NKJV)
+9.  [Numbers 5:7](#en-NKJV-3800 "Go to Numbers 5:7") : [Lev. 6:4, 5](/passage/?search=Leviticus%206%3A4%2CLeviticus%206%3A5&version=NKJV)
+10.  [Numbers 5:8](#en-NKJV-3801 "Go to Numbers 5:8") : [Lev. 5:15; 6:6, 7; 7:7](/passage/?search=Leviticus%205%3A15%2CLeviticus%206%3A6%2CLeviticus%206%3A7%2CLeviticus%207%3A7&version=NKJV)
+11.  [Numbers 5:9](#en-NKJV-3802 "Go to Numbers 5:9") : [Ex. 29:28; Lev. 6:17, 18, 26; 7:6–14](/passage/?search=Exodus%2029%3A28%2CLeviticus%206%3A17%2CLeviticus%206%3A18%2CLeviticus%206%3A26%2CLeviticus%207%3A6-Leviticus%207%3A14&version=NKJV)
+12.  [Numbers 5:9](#en-NKJV-3802 "Go to Numbers 5:9") : [Lev. 7:32–34; 10:14, 15](/passage/?search=Leviticus%207%3A32-Leviticus%207%3A34%2CLeviticus%2010%3A14%2CLeviticus%2010%3A15&version=NKJV)
+13.  [Numbers 5:10](#en-NKJV-3803 "Go to Numbers 5:10") : [Lev. 10:13](/passage/?search=Leviticus%2010%3A13&version=NKJV)
+14.  [Numbers 5:13](#en-NKJV-3806 "Go to Numbers 5:13") : [Lev. 18:20; 20:10](/passage/?search=Leviticus%2018%3A20%2CLeviticus%2020%3A10&version=NKJV)
+15.  [Numbers 5:13](#en-NKJV-3806 "Go to Numbers 5:13") : [John 8:4](/passage/?search=John%208%3A4&version=NKJV)
+16.  [Numbers 5:14](#en-NKJV-3807 "Go to Numbers 5:14") : [Prov. 6:34; Song 8:6](/passage/?search=Proverbs%206%3A34%2CSong%20of%20Solomon%208%3A6&version=NKJV)
+17.  [Numbers 5:15](#en-NKJV-3808 "Go to Numbers 5:15") : [Lev. 5:11](/passage/?search=Leviticus%205%3A11&version=NKJV)
+18.  [Numbers 5:15](#en-NKJV-3808 "Go to Numbers 5:15") : [1 Kin. 17:18; Ezek. 29:16; Heb. 10:3](/passage/?search=1%20Kings%2017%3A18%2CEzekiel%2029%3A16%2CHebrews%2010%3A3&version=NKJV)
+19.  [Numbers 5:18](#en-NKJV-3811 "Go to Numbers 5:18") : [Heb. 13:4](/passage/?search=Hebrews%2013%3A4&version=NKJV)
+20.  [Numbers 5:21](#en-NKJV-3814 "Go to Numbers 5:21") : [Josh. 6:26; 1 Sam. 14:24; Neh. 10:29](/passage/?search=Joshua%206%3A26%2C1%20Samuel%2014%3A24%2CNehemiah%2010%3A29&version=NKJV)
+21.  [Numbers 5:21](#en-NKJV-3814 "Go to Numbers 5:21") : [Jer. 29:22](/passage/?search=Jeremiah%2029%3A22&version=NKJV)
+22.  [Numbers 5:22](#en-NKJV-3815 "Go to Numbers 5:22") : [Ps. 109:18](/passage/?search=Psalm%20109%3A18&version=NKJV)
+23.  [Numbers 5:22](#en-NKJV-3815 "Go to Numbers 5:22") : [Deut. 27:15–26](/passage/?search=Deuteronomy%2027%3A15-Deuteronomy%2027%3A26&version=NKJV)
+24.  [Numbers 5:25](#en-NKJV-3818 "Go to Numbers 5:25") : [Lev. 8:27](/passage/?search=Leviticus%208%3A27&version=NKJV)
+25.  [Numbers 5:25](#en-NKJV-3818 "Go to Numbers 5:25") : [Lev. 2:2, 9](/passage/?search=Leviticus%202%3A2%2CLeviticus%202%3A9&version=NKJV)
+26.  [Numbers 5:26](#en-NKJV-3819 "Go to Numbers 5:26") : [Lev. 2:2, 9](/passage/?search=Leviticus%202%3A2%2CLeviticus%202%3A9&version=NKJV)
+27.  [Numbers 5:27](#en-NKJV-3820 "Go to Numbers 5:27") : [Deut. 28:37; Is. 65:15; Jer. 24:9; 29:18, 22; 42:18](/passage/?search=Deuteronomy%2028%3A37%2CIsaiah%2065%3A15%2CJeremiah%2024%3A9%2CJeremiah%2029%3A18%2CJeremiah%2029%3A22%2CJeremiah%2042%3A18&version=NKJV)
+28.  [Numbers 5:27](#en-NKJV-3820 "Go to Numbers 5:27") : [Num. 5:21](/passage/?search=Numbers%205%3A21&version=NKJV)
+29.  [Numbers 5:29](#en-NKJV-3822 "Go to Numbers 5:29") : [Num. 5:19](/passage/?search=Numbers%205%3A19&version=NKJV)
+30.  [Numbers 5:31](#en-NKJV-3824 "Go to Numbers 5:31") : [Lev. 20:17, 19, 20](/passage/?search=Leviticus%2020%3A17%2CLeviticus%2020%3A19%2CLeviticus%2020%3A20&version=NKJV)

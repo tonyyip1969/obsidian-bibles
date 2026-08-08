@@ -1,0 +1,48 @@
+### The Ark Brought to Jerusalem
+
+6 Again David gathered all _the_ choice _men_ of Israel, thirty thousand. <p><sup>2</sup> And David arose and went with all the people who _were_ with him from Baale Judah to bring up from there the ark of God, whose name is called by the Name, the Lord of Hosts, who dwells _between_ the cherubim. <p><sup>3</sup> So they set the ark of God on a new cart, and brought it out of the house of Abinadab, which _was_ on the hill; and Uzzah and Ahio, the sons of Abinadab, drove the new cart. <p><sup>4</sup> And they brought it out of the house of Abinadab, which _was_ on the hill, accompanying the ark of God; and Ahio went before the ark. <p><sup>5</sup> Then David and all the house of Israel played _music_ before the Lord on all kinds of _instruments of_ fir wood, on harps, on stringed instruments, on tambourines, on sistrums, and on cymbals.<p><sup>6</sup> And when they came to Nachon’s threshing floor, Uzzah put out _his_ _hand_ to the ark of God and took hold of it, for the oxen stumbled. <p><sup>7</sup> Then the anger of the Lord was aroused against Uzzah, and God struck him there for _his_ error; and he died there by the ark of God. <p><sup>8</sup> And David became angry because of the Lord’s outbreak against Uzzah; and he called the name of the place Perez Uzzah to this day.<p><sup>9</sup> David was afraid of the Lord that day; and he said, “How can the ark of the Lord come to me?” <p><sup>10</sup> So David would not move the ark of the Lord with him into the City of David; but David took it aside into the house of Obed-Edom the Gittite. <p><sup>11</sup> The ark of the Lord remained in the house of Obed-Edom the Gittite three months. And the Lord blessed Obed-Edom and all his household.<p><sup>12</sup> Now it was told King David, saying, “The Lord has blessed the house of Obed-Edom and all that _belongs_ to him, because of the ark of God.” So David went and brought up the ark of God from the house of Obed-Edom to the City of David with gladness. <p><sup>13</sup> And so it was, when those bearing the ark of the Lord had gone six paces, that he sacrificed oxen and fatted sheep. <p><sup>14</sup> Then David danced before the Lord with all _his_ might; and David _was_ wearing a linen ephod. <p><sup>15</sup> So David and all the house of Israel brought up the ark of the Lord with shouting and with the sound of the trumpet.<p><sup>16</sup> Now as the ark of the Lord came into the City of David, Michal, Saul’s daughter, looked through a window and saw King David leaping and whirling before the Lord; and she despised him in her heart. <p><sup>17</sup> So they brought the ark of the Lord, and set it in its place in the midst of the tabernacle that David had erected for it. Then David offered burnt offerings and peace offerings before the Lord. <p><sup>18</sup> And when David had finished offering burnt offerings and peace offerings, he blessed the people in the name of the Lord of hosts. <p><sup>19</sup> Then he distributed among all the people, among the whole multitude of Israel, both the women and the men, to everyone a loaf of bread, a piece _of meat,_ and a cake of raisins. So all the people departed, everyone to his house.<p><sup>20</sup> Then David returned to bless his household. And Michal the daughter of Saul came out to meet David, and said, “How glorious was the king of Israel today, uncovering himself today in the eyes of the maids of his servants, as one of the base fellows shamelessly uncovers himself!”<p><sup>21</sup> So David said to Michal, “_It was_ before the Lord, who chose me instead of your father and all his house, to appoint me ruler over the people of the Lord, over Israel. Therefore I will play _music_ before the Lord. <p><sup>22</sup> And I will be even more undignified than this, and will be humble in my own sight. But as for the maidservants of whom you have spoken, by them I will be held in honor.”<p><sup>23</sup> Therefore Michal the daughter of Saul had no children to the day of her death.
+
+#### Footnotes
+
+1.  [2 Samuel 6:2](#en-NKJV-8160 "Go to 2 Samuel 6:2") _Baalah, Kirjath Jearim,_ [Josh. 15:9](/passage/?search=Josh.15.9&version=NKJV); [1 Chr. 13:6](/passage/?search=1Chr.13.6&version=NKJV)
+2.  [2 Samuel 6:2](#en-NKJV-8160 "Go to 2 Samuel 6:2") LXX, Tg., Vg. omit _by the Name;_ many Heb. mss., Syr. _there_
+3.  [2 Samuel 6:3](#en-NKJV-8161 "Go to 2 Samuel 6:3") LXX adds _with the ark_
+4.  [2 Samuel 6:6](#en-NKJV-8164 "Go to 2 Samuel 6:6") _held it_
+5.  [2 Samuel 6:7](#en-NKJV-8165 "Go to 2 Samuel 6:7") Or _irreverence_
+6.  [2 Samuel 6:8](#en-NKJV-8166 "Go to 2 Samuel 6:8") Lit. _Outburst Against Uzzah_
+7.  [2 Samuel 6:14](#en-NKJV-8172 "Go to 2 Samuel 6:14") _whirled about_
+8.  [2 Samuel 6:20](#en-NKJV-8178 "Go to 2 Samuel 6:20") _openly_
+
+#### Cross references
+
+1.  [2 Samuel 6:1](#en-NKJV-8159 "Go to 2 Samuel 6:1") : [1 Chr. 13:1–14; 15:25—16:3](/passage/?search=1%20Chronicles%2013%2C1%20Chronicles%2015%3A25-1%20Chronicles%2016%3A3&version=NKJV)
+2.  [2 Samuel 6:2](#en-NKJV-8160 "Go to 2 Samuel 6:2") : [1 Chr. 13:5, 6](/passage/?search=1%20Chronicles%2013%3A5%2C1%20Chronicles%2013%3A6&version=NKJV)
+3.  [2 Samuel 6:2](#en-NKJV-8160 "Go to 2 Samuel 6:2") : [Ex. 25:22; 1 Sam. 4:4; Ps. 80:1](/passage/?search=Exodus%2025%3A22%2C1%20Samuel%204%3A4%2CPsalm%2080%3A1&version=NKJV)
+4.  [2 Samuel 6:3](#en-NKJV-8161 "Go to 2 Samuel 6:3") : [1 Sam. 26:1](/passage/?search=1%20Samuel%2026%3A1&version=NKJV)
+5.  [2 Samuel 6:4](#en-NKJV-8162 "Go to 2 Samuel 6:4") : [1 Sam. 7:1; 1 Chr. 13:7](/passage/?search=1%20Samuel%207%3A1%2C1%20Chronicles%2013%3A7&version=NKJV)
+6.  [2 Samuel 6:5](#en-NKJV-8163 "Go to 2 Samuel 6:5") : [1 Sam. 18:6, 7](/passage/?search=1%20Samuel%2018%3A6%2C1%20Samuel%2018%3A7&version=NKJV)
+7.  [2 Samuel 6:6](#en-NKJV-8164 "Go to 2 Samuel 6:6") : [1 Chr. 13:9](/passage/?search=1%20Chronicles%2013%3A9&version=NKJV)
+8.  [2 Samuel 6:6](#en-NKJV-8164 "Go to 2 Samuel 6:6") : [Num. 4:15, 19, 20](/passage/?search=Numbers%204%3A15%2CNumbers%204%3A19%2CNumbers%204%3A20&version=NKJV)
+9.  [2 Samuel 6:9](#en-NKJV-8167 "Go to 2 Samuel 6:9") : [Deut. 9:19; Ps. 119:120; Luke 5:8](/passage/?search=Deuteronomy%209%3A19%2CPsalm%20119%3A120%2CLuke%205%3A8&version=NKJV)
+10.  [2 Samuel 6:10](#en-NKJV-8168 "Go to 2 Samuel 6:10") : [2 Sam. 5:7](/passage/?search=2%20Samuel%205%3A7&version=NKJV)
+11.  [2 Samuel 6:10](#en-NKJV-8168 "Go to 2 Samuel 6:10") : [1 Chr. 13:13; 26:4–8](/passage/?search=1%20Chronicles%2013%3A13%2C1%20Chronicles%2026%3A4-1%20Chronicles%2026%3A8&version=NKJV)
+12.  [2 Samuel 6:11](#en-NKJV-8169 "Go to 2 Samuel 6:11") : [1 Chr. 13:14](/passage/?search=1%20Chronicles%2013%3A14&version=NKJV)
+13.  [2 Samuel 6:11](#en-NKJV-8169 "Go to 2 Samuel 6:11") : [Gen. 30:27; 39:5](/passage/?search=Genesis%2030%3A27%2CGenesis%2039%3A5&version=NKJV)
+14.  [2 Samuel 6:12](#en-NKJV-8170 "Go to 2 Samuel 6:12") : [1 Chr. 15:25—16:3](/passage/?search=1%20Chronicles%2015%3A25-1%20Chronicles%2016%3A3&version=NKJV)
+15.  [2 Samuel 6:13](#en-NKJV-8171 "Go to 2 Samuel 6:13") : [Num. 4:15; Josh. 3:3; 1 Sam. 6:15; 2 Sam. 15:24; 1 Chr. 15:2, 15](/passage/?search=Numbers%204%3A15%2CJoshua%203%3A3%2C1%20Samuel%206%3A15%2C2%20Samuel%2015%3A24%2C1%20Chronicles%2015%3A2%2C1%20Chronicles%2015%3A15&version=NKJV)
+16.  [2 Samuel 6:13](#en-NKJV-8171 "Go to 2 Samuel 6:13") : [1 Kin. 8:5](/passage/?search=1%20Kings%208%3A5&version=NKJV)
+17.  [2 Samuel 6:14](#en-NKJV-8172 "Go to 2 Samuel 6:14") : [Ps. 30:11; 149:3](/passage/?search=Psalm%2030%3A11%2CPsalm%20149%3A3&version=NKJV)
+18.  [2 Samuel 6:14](#en-NKJV-8172 "Go to 2 Samuel 6:14") : [1 Sam. 2:18, 28](/passage/?search=1%20Samuel%202%3A18%2C1%20Samuel%202%3A28&version=NKJV)
+19.  [2 Samuel 6:15](#en-NKJV-8173 "Go to 2 Samuel 6:15") : [1 Chr. 15:28](/passage/?search=1%20Chronicles%2015%3A28&version=NKJV)
+20.  [2 Samuel 6:16](#en-NKJV-8174 "Go to 2 Samuel 6:16") : [2 Sam. 3:14](/passage/?search=2%20Samuel%203%3A14&version=NKJV)
+21.  [2 Samuel 6:17](#en-NKJV-8175 "Go to 2 Samuel 6:17") : [1 Chr. 16:1](/passage/?search=1%20Chronicles%2016%3A1&version=NKJV)
+22.  [2 Samuel 6:17](#en-NKJV-8175 "Go to 2 Samuel 6:17") : [1 Chr. 15:1; 2 Chr. 1:4](/passage/?search=1%20Chronicles%2015%3A1%2C2%20Chronicles%201%3A4&version=NKJV)
+23.  [2 Samuel 6:17](#en-NKJV-8175 "Go to 2 Samuel 6:17") : [1 Kin. 8:5, 62, 63](/passage/?search=1%20Kings%208%3A5%2C1%20Kings%208%3A62%2C1%20Kings%208%3A63&version=NKJV)
+24.  [2 Samuel 6:18](#en-NKJV-8176 "Go to 2 Samuel 6:18") : [1 Kin. 8:14, 15, 55](/passage/?search=1%20Kings%208%3A14%2C1%20Kings%208%3A15%2C1%20Kings%208%3A55&version=NKJV)
+25.  [2 Samuel 6:19](#en-NKJV-8177 "Go to 2 Samuel 6:19") : [1 Chr. 16:3](/passage/?search=1%20Chronicles%2016%3A3&version=NKJV)
+26.  [2 Samuel 6:20](#en-NKJV-8178 "Go to 2 Samuel 6:20") : [Ps. 30:title](/passage/?search=Psalm%2030%3A1&version=NKJV)
+27.  [2 Samuel 6:20](#en-NKJV-8178 "Go to 2 Samuel 6:20") : [2 Sam. 6:14, 16](/passage/?search=2%20Samuel%206%3A14%2C2%20Samuel%206%3A16&version=NKJV)
+28.  [2 Samuel 6:20](#en-NKJV-8178 "Go to 2 Samuel 6:20") : [Judg. 9:4](/passage/?search=Judges%209%3A4&version=NKJV)
+29.  [2 Samuel 6:21](#en-NKJV-8179 "Go to 2 Samuel 6:21") : [1 Sam. 13:14; 15:28](/passage/?search=1%20Samuel%2013%3A14%2C1%20Samuel%2015%3A28&version=NKJV)
+30.  [2 Samuel 6:21](#en-NKJV-8179 "Go to 2 Samuel 6:21") : [2 Kin. 11:17](/passage/?search=2%20Kings%2011%3A17&version=NKJV)
+31.  [2 Samuel 6:23](#en-NKJV-8181 "Go to 2 Samuel 6:23") : [1 Sam. 15:35; Is. 22:14](/passage/?search=1%20Samuel%2015%3A35%2CIsaiah%2022%3A14&version=NKJV)

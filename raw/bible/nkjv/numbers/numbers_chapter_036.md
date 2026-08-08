@@ -1,0 +1,22 @@
+### Marriage of Female Heirs
+
+36 Now the chief fathers of the families of the children of Gilead the son of Machir, the son of Manasseh, of the families of the sons of Joseph, came near and spoke before Moses and before the leaders, the chief fathers of the children of Israel. <p><sup>2</sup> And they said: “The Lord commanded my lord _Moses_ to give the land as an inheritance by lot to the children of Israel, and my lord was commanded by the Lord to give the inheritance of our brother Zelophehad to his daughters. <p><sup>3</sup> Now if they are married to any of the sons of the _other_ tribes of the children of Israel, then their inheritance will be taken from the inheritance of our fathers, and it will be added to the inheritance of the tribe into which they marry; so it will be taken from the lot of our inheritance. <p><sup>4</sup> And when the Jubilee of the children of Israel comes, then their inheritance will be added to the inheritance of the tribe into which they marry; so their inheritance will be taken away from the inheritance of the tribe of our fathers.”<p><sup>5</sup> Then Moses commanded the children of Israel according to the word of the Lord, saying: “What the tribe of the sons of Joseph speaks is right. <p><sup>6</sup> This _is_ what the Lord commands concerning the daughters of Zelophehad, saying, ‘Let them marry whom they think best, but they may marry only within the family of their father’s tribe.’ <p><sup>7</sup> So the inheritance of the children of Israel shall not change hands from tribe to tribe, for every one of the children of Israel shall keep the inheritance of the tribe of his fathers. <p><sup>8</sup> And every daughter who possesses an inheritance in any tribe of the children of Israel shall be the wife of one of the family of her father’s tribe, so that the children of Israel each may possess the inheritance of his fathers. <p><sup>9</sup> Thus no inheritance shall change hands from _one_ tribe to another, but every tribe of the children of Israel shall keep its own inheritance.”<p><sup>10</sup> Just as the Lord commanded Moses, so did the daughters of Zelophehad; <p><sup>11</sup> for Mahlah, Tirzah, Hoglah, Milcah, and Noah, the daughters of Zelophehad, were married to the sons of their father’s brothers. <p><sup>12</sup> They were married into the families of the children of Manasseh the son of Joseph, and their inheritance remained in the tribe of their father’s family.<p><sup>13</sup> These _are_ the commandments and the judgments which the Lord commanded the children of Israel by the hand of Moses in the plains of Moab by the Jordan, _across from_ Jericho.
+
+#### Footnotes
+
+1.  [Numbers 36:6](#en-NKJV-4886 "Go to Numbers 36:6") Lit. _be wives to_
+
+#### Cross references
+
+1.  [Numbers 36:1](#en-NKJV-4881 "Go to Numbers 36:1") : [Num. 26:29](/passage/?search=Numbers%2026%3A29&version=NKJV)
+2.  [Numbers 36:1](#en-NKJV-4881 "Go to Numbers 36:1") : [Num. 27:1–11](/passage/?search=Numbers%2027%3A1-Numbers%2027%3A11&version=NKJV)
+3.  [Numbers 36:2](#en-NKJV-4882 "Go to Numbers 36:2") : [Num. 26:55; 33:54; Josh. 17:4](/passage/?search=Numbers%2026%3A55%2CNumbers%2033%3A54%2CJoshua%2017%3A4&version=NKJV)
+4.  [Numbers 36:2](#en-NKJV-4882 "Go to Numbers 36:2") : [Num. 27:1, 5–7](/passage/?search=Numbers%2027%3A1%2CNumbers%2027%3A5-Numbers%2027%3A7&version=NKJV)
+5.  [Numbers 36:3](#en-NKJV-4883 "Go to Numbers 36:3") : [Num. 27:4](/passage/?search=Numbers%2027%3A4&version=NKJV)
+6.  [Numbers 36:4](#en-NKJV-4884 "Go to Numbers 36:4") : [Lev. 25:10](/passage/?search=Leviticus%2025%3A10&version=NKJV)
+7.  [Numbers 36:5](#en-NKJV-4885 "Go to Numbers 36:5") : [Num. 27:7](/passage/?search=Numbers%2027%3A7&version=NKJV)
+8.  [Numbers 36:6](#en-NKJV-4886 "Go to Numbers 36:6") : [Num. 36:11, 12](/passage/?search=Numbers%2036%3A11%2CNumbers%2036%3A12&version=NKJV)
+9.  [Numbers 36:7](#en-NKJV-4887 "Go to Numbers 36:7") : [1 Kin. 21:3](/passage/?search=1%20Kings%2021%3A3&version=NKJV)
+10.  [Numbers 36:8](#en-NKJV-4888 "Go to Numbers 36:8") : [1 Chr. 23:22](/passage/?search=1%20Chronicles%2023%3A22&version=NKJV)
+11.  [Numbers 36:11](#en-NKJV-4891 "Go to Numbers 36:11") : [Num. 26:33; 27:1](/passage/?search=Numbers%2026%3A33%2CNumbers%2027%3A1&version=NKJV)
+12.  [Numbers 36:13](#en-NKJV-4893 "Go to Numbers 36:13") : [Num. 26:3; 33:50](/passage/?search=Numbers%2026%3A3%2CNumbers%2033%3A50&version=NKJV)

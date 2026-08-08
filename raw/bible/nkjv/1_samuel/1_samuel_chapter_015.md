@@ -1,0 +1,65 @@
+### Saul Spares King Agag
+
+15 Samuel also said to Saul, “The Lord sent me to anoint you king over His people, over Israel. Now therefore, heed the voice of the words of the Lord. <p><sup>2</sup> Thus says the Lord of hosts: ‘I will punish Amalek _for_ what he did to Israel, how he ambushed him on the way when he came up from Egypt. <p><sup>3</sup> Now go and attack Amalek, and utterly destroy all that they have, and do not spare them. But kill both man and woman, infant and nursing child, ox and sheep, camel and donkey.’ ”<p><sup>4</sup> So Saul gathered the people together and numbered them in Telaim, two hundred thousand foot soldiers and ten thousand men of Judah. <p><sup>5</sup> And Saul came to a city of Amalek, and lay in wait in the valley.<p><sup>6</sup> Then Saul said to the Kenites, “Go, depart, get down from among the Amalekites, lest I destroy you with them. For you showed kindness to all the children of Israel when they came up out of Egypt.” So the Kenites departed from among the Amalekites. <p><sup>7</sup> And Saul attacked the Amalekites, from Havilah all the way to Shur, which is east of Egypt. <p><sup>8</sup> He also took Agag king of the Amalekites alive, and utterly destroyed all the people with the edge of the sword. <p><sup>9</sup> But Saul and the people spared Agag and the best of the sheep, the oxen, the fatlings, the lambs, and all _that was_ good, and were unwilling to utterly destroy them. But everything despised and worthless, that they utterly destroyed.
+
+### Saul Rejected as King
+
+<p><sup>10</sup> Now the word of the Lord came to Samuel, saying, <p><sup>11</sup> “I greatly regret that I have set up Saul _as_ king, for he has turned back from following Me, and has not performed My commandments.” And it grieved Samuel, and he cried out to the Lord all night. <p><sup>12</sup> So when Samuel rose early in the morning to meet Saul, it was told Samuel, saying, “Saul went to Carmel, and indeed, he set up a monument for himself; and he has gone on around, passed by, and gone down to Gilgal.” <p><sup>13</sup> Then Samuel went to Saul, and Saul said to him, “Blessed _are_ you of the Lord! I have performed the commandment of the Lord.”<p><sup>14</sup> But Samuel said, “What then _is_ this bleating of the sheep in my ears, and the lowing of the oxen which I hear?”<p><sup>15</sup> And Saul said, “They have brought them from the Amalekites; for the people spared the best of the sheep and the oxen, to sacrifice to the Lord your God; and the rest we have utterly destroyed.”<p><sup>16</sup> Then Samuel said to Saul, “Be quiet! And I will tell you what the Lord said to me last night.”And he said to him, “Speak on.”<p><sup>17</sup> So Samuel said, “When you _were_ little in your own eyes, _were_ you not head of the tribes of Israel? And did not the Lord anoint you king over Israel? <p><sup>18</sup> Now the Lord sent you on a mission, and said, ‘Go, and utterly destroy the sinners, the Amalekites, and fight against them until they are consumed.’ <p><sup>19</sup> Why then did you not obey the voice of the Lord? Why did you swoop down on the spoil, and do evil in the sight of the Lord?”<p><sup>20</sup> And Saul said to Samuel, “But I have obeyed the voice of the Lord, and gone on the mission on which the Lord sent me, and brought back Agag king of Amalek; I have utterly destroyed the Amalekites. <p><sup>21</sup> But the people took of the plunder, sheep and oxen, the best of the things which should have been utterly destroyed, to sacrifice to the Lord your God in Gilgal.”<p><sup>22</sup> So Samuel said:
+
+“Has the Lord _as great_ delight in burnt offerings and sacrifices,  
+As in obeying the voice of the Lord?  
+Behold, to obey is better than sacrifice,  
+_And_ to heed than the fat of rams.  
+<p><sup>23</sup> For rebellion _is as_ the sin of witchcraft,  
+And stubbornness _is as_ iniquity and idolatry.  
+Because you have rejected the word of the Lord,  
+He also has rejected you from _being_ king.”
+
+<p><sup>24</sup> Then Saul said to Samuel, “I have sinned, for I have transgressed the commandment of the Lord and your words, because I feared the people and obeyed their voice. <p><sup>25</sup> Now therefore, please pardon my sin, and return with me, that I may worship the Lord.”<p><sup>26</sup> But Samuel said to Saul, “I will not return with you, for you have rejected the word of the Lord, and the Lord has rejected you from being king over Israel.”<p><sup>27</sup> And as Samuel turned around to go away, _Saul_ seized the edge of his robe, and it tore. <p><sup>28</sup> So Samuel said to him, “The Lord has torn the kingdom of Israel from you today, and has given it to a neighbor of yours, _who is_ better than you. <p><sup>29</sup> And also the Strength of Israel will not lie nor relent. For He _is_ not a man, that He should relent.”<p><sup>30</sup> Then he said, “I have sinned; _yet_ honor me now, please, before the elders of my people and before Israel, and return with me, that I may worship the Lord your God.” <p><sup>31</sup> So Samuel turned back after Saul, and Saul worshiped the Lord.<p><sup>32</sup> Then Samuel said, “Bring Agag king of the Amalekites here to me.” So Agag came to him cautiously.And Agag said, “Surely the bitterness of death is past.”<p><sup>33</sup> But Samuel said, “As your sword has made women childless, so shall your mother be childless among women.” And Samuel hacked Agag in pieces before the Lord in Gilgal.<p><sup>34</sup> Then Samuel went to Ramah, and Saul went up to his house at Gibeah of Saul. <p><sup>35</sup> And Samuel went no more to see Saul until the day of his death. Nevertheless Samuel mourned for Saul, and the Lord regretted that He had made Saul king over Israel.
+
+#### Footnotes
+
+1.  [1 Samuel 15:3](#en-NKJV-7564 "Go to 1 Samuel 15:3") Lit. _strike_
+2.  [1 Samuel 15:18](#en-NKJV-7579 "Go to 1 Samuel 15:18") _exterminated_
+3.  [1 Samuel 15:19](#en-NKJV-7580 "Go to 1 Samuel 15:19") _plunder_
+4.  [1 Samuel 15:23](#en-NKJV-7584 "Go to 1 Samuel 15:23") _divination_
+
+#### Cross references
+
+1.  [1 Samuel 15:1](#en-NKJV-7562 "Go to 1 Samuel 15:1") : [1 Sam. 9:16; 10:1](/passage/?search=1%20Samuel%209%3A16%2C1%20Samuel%2010%3A1&version=NKJV)
+2.  [1 Samuel 15:2](#en-NKJV-7563 "Go to 1 Samuel 15:2") : [Ex. 17:8, 14; Num. 24:20; Deut. 25:17–19](/passage/?search=Exodus%2017%3A8%2CExodus%2017%3A14%2CNumbers%2024%3A20%2CDeuteronomy%2025%3A17-Deuteronomy%2025%3A19&version=NKJV)
+3.  [1 Samuel 15:3](#en-NKJV-7564 "Go to 1 Samuel 15:3") : [Deut. 25:19](/passage/?search=Deuteronomy%2025%3A19&version=NKJV)
+4.  [1 Samuel 15:3](#en-NKJV-7564 "Go to 1 Samuel 15:3") : [Lev. 27:28, 29; Num. 24:20; Deut. 20:16–18; Josh. 6:17–21](/passage/?search=Leviticus%2027%3A28%2CLeviticus%2027%3A29%2CNumbers%2024%3A20%2CDeuteronomy%2020%3A16-Deuteronomy%2020%3A18%2CJoshua%206%3A17-Joshua%206%3A21&version=NKJV)
+5.  [1 Samuel 15:6](#en-NKJV-7567 "Go to 1 Samuel 15:6") : [Num. 24:21; Judg. 1:16; 4:11–22; 1 Chr. 2:55](/passage/?search=Numbers%2024%3A21%2CJudges%201%3A16%2CJudges%204%3A11-Judges%204%3A22%2C1%20Chronicles%202%3A55&version=NKJV)
+6.  [1 Samuel 15:6](#en-NKJV-7567 "Go to 1 Samuel 15:6") : [Gen. 18:25; 19:12, 14; Rev. 18:4](/passage/?search=Genesis%2018%3A25%2CGenesis%2019%3A12%2CGenesis%2019%3A14%2CRevelation%2018%3A4&version=NKJV)
+7.  [1 Samuel 15:6](#en-NKJV-7567 "Go to 1 Samuel 15:6") : [Ex. 18:10, 19; Num. 10:29, 32](/passage/?search=Exodus%2018%3A10%2CExodus%2018%3A19%2CNumbers%2010%3A29%2CNumbers%2010%3A32&version=NKJV)
+8.  [1 Samuel 15:7](#en-NKJV-7568 "Go to 1 Samuel 15:7") : [1 Sam. 14:48](/passage/?search=1%20Samuel%2014%3A48&version=NKJV)
+9.  [1 Samuel 15:7](#en-NKJV-7568 "Go to 1 Samuel 15:7") : [Gen. 2:11; 25:17, 18](/passage/?search=Genesis%202%3A11%2CGenesis%2025%3A17%2CGenesis%2025%3A18&version=NKJV)
+10.  [1 Samuel 15:7](#en-NKJV-7568 "Go to 1 Samuel 15:7") : [Gen. 16:7; Ex. 15:22; 1 Sam. 27:8](/passage/?search=Genesis%2016%3A7%2CExodus%2015%3A22%2C1%20Samuel%2027%3A8&version=NKJV)
+11.  [1 Samuel 15:8](#en-NKJV-7569 "Go to 1 Samuel 15:8") : [1 Sam. 15:32, 33](/passage/?search=1%20Samuel%2015%3A32%2C1%20Samuel%2015%3A33&version=NKJV)
+12.  [1 Samuel 15:8](#en-NKJV-7569 "Go to 1 Samuel 15:8") : [1 Sam. 27:8, 9](/passage/?search=1%20Samuel%2027%3A8%2C1%20Samuel%2027%3A9&version=NKJV)
+13.  [1 Samuel 15:9](#en-NKJV-7570 "Go to 1 Samuel 15:9") : [1 Sam. 15:3, 15, 19](/passage/?search=1%20Samuel%2015%3A3%2C1%20Samuel%2015%3A15%2C1%20Samuel%2015%3A19&version=NKJV)
+14.  [1 Samuel 15:11](#en-NKJV-7572 "Go to 1 Samuel 15:11") : [Gen. 6:6, 7; 1 Sam. 15:35; 2 Sam. 24:16](/passage/?search=Genesis%206%3A6%2CGenesis%206%3A7%2C1%20Samuel%2015%3A35%2C2%20Samuel%2024%3A16&version=NKJV)
+15.  [1 Samuel 15:11](#en-NKJV-7572 "Go to 1 Samuel 15:11") : [Josh. 22:16; 1 Kin. 9:6](/passage/?search=Joshua%2022%3A16%2C1%20Kings%209%3A6&version=NKJV)
+16.  [1 Samuel 15:11](#en-NKJV-7572 "Go to 1 Samuel 15:11") : [1 Sam. 13:13; 15:3, 9](/passage/?search=1%20Samuel%2013%3A13%2C1%20Samuel%2015%3A3%2C1%20Samuel%2015%3A9&version=NKJV)
+17.  [1 Samuel 15:11](#en-NKJV-7572 "Go to 1 Samuel 15:11") : [1 Sam. 15:35; 16:1](/passage/?search=1%20Samuel%2015%3A35%2C1%20Samuel%2016%3A1&version=NKJV)
+18.  [1 Samuel 15:12](#en-NKJV-7573 "Go to 1 Samuel 15:12") : [Josh. 15:55; 1 Sam. 25:2](/passage/?search=Joshua%2015%3A55%2C1%20Samuel%2025%3A2&version=NKJV)
+19.  [1 Samuel 15:13](#en-NKJV-7574 "Go to 1 Samuel 15:13") : [Gen. 14:19; Judg. 17:2; Ruth 3:10; 2 Sam. 2:5](/passage/?search=Genesis%2014%3A19%2CJudges%2017%3A2%2CRuth%203%3A10%2C2%20Samuel%202%3A5&version=NKJV)
+20.  [1 Samuel 15:15](#en-NKJV-7576 "Go to 1 Samuel 15:15") : [\[Gen. 3:12, 13; Ex. 32:22, 23\]; 1 Sam. 15:9, 21; \[Prov. 28:13\]](/passage/?search=Genesis%203%3A12%2CGenesis%203%3A13%2CExodus%2032%3A22%2CExodus%2032%3A23%2C1%20Samuel%2015%3A9%2C1%20Samuel%2015%3A21%2CProverbs%2028%3A13&version=NKJV)
+21.  [1 Samuel 15:17](#en-NKJV-7578 "Go to 1 Samuel 15:17") : [1 Sam. 9:21; 10:22](/passage/?search=1%20Samuel%209%3A21%2C1%20Samuel%2010%3A22&version=NKJV)
+22.  [1 Samuel 15:20](#en-NKJV-7581 "Go to 1 Samuel 15:20") : [1 Sam. 15:13; \[Prov. 28:13\]](/passage/?search=1%20Samuel%2015%3A13%2CProverbs%2028%3A13&version=NKJV)
+23.  [1 Samuel 15:21](#en-NKJV-7582 "Go to 1 Samuel 15:21") : [1 Sam. 15:15](/passage/?search=1%20Samuel%2015%3A15&version=NKJV)
+24.  [1 Samuel 15:22](#en-NKJV-7583 "Go to 1 Samuel 15:22") : [Ps. 50:8, 9; 51:16, 17; \[Prov. 21:3; Is. 1:11–17; Jer. 7:22, 23; Mic. 6:6–8; Heb. 10:4–10\]](/passage/?search=Psalm%2050%3A8%2CPsalm%2050%3A9%2CPsalm%2051%3A16%2CPsalm%2051%3A17%2CProverbs%2021%3A3%2CIsaiah%201%3A11-Isaiah%201%3A17%2CJeremiah%207%3A22%2CJeremiah%207%3A23%2CMicah%206%3A6-Micah%206%3A8%2CHebrews%2010%3A4-Hebrews%2010%3A10&version=NKJV)
+25.  [1 Samuel 15:22](#en-NKJV-7583 "Go to 1 Samuel 15:22") : [\[Eccl. 5:1; Hos. 6:6; Matt. 5:24; 9:13; 12:7; Mark 12:33\]](/passage/?search=Ecclesiastes%205%3A1%2CHosea%206%3A6%2CMatthew%205%3A24%2CMatthew%209%3A13%2CMatthew%2012%3A7%2CMark%2012%3A33&version=NKJV)
+26.  [1 Samuel 15:23](#en-NKJV-7584 "Go to 1 Samuel 15:23") : [1 Sam. 13:14; 16:1](/passage/?search=1%20Samuel%2013%3A14%2C1%20Samuel%2016%3A1&version=NKJV)
+27.  [1 Samuel 15:24](#en-NKJV-7585 "Go to 1 Samuel 15:24") : [Num. 22:34; Josh. 7:20; 1 Sam. 26:21; 2 Sam. 12:13; Ps. 51:4](/passage/?search=Numbers%2022%3A34%2CJoshua%207%3A20%2C1%20Samuel%2026%3A21%2C2%20Samuel%2012%3A13%2CPsalm%2051%3A4&version=NKJV)
+28.  [1 Samuel 15:24](#en-NKJV-7585 "Go to 1 Samuel 15:24") : [\[Ex. 23:2; Prov. 29:25; Is. 51:12, 13\]](/passage/?search=Exodus%2023%3A2%2CProverbs%2029%3A25%2CIsaiah%2051%3A12%2CIsaiah%2051%3A13&version=NKJV)
+29.  [1 Samuel 15:26](#en-NKJV-7587 "Go to 1 Samuel 15:26") : [1 Sam. 2:30](/passage/?search=1%20Samuel%202%3A30&version=NKJV)
+30.  [1 Samuel 15:27](#en-NKJV-7588 "Go to 1 Samuel 15:27") : [1 Kin. 11:30, 31](/passage/?search=1%20Kings%2011%3A30%2C1%20Kings%2011%3A31&version=NKJV)
+31.  [1 Samuel 15:28](#en-NKJV-7589 "Go to 1 Samuel 15:28") : [1 Sam. 28:17, 18; 1 Kin. 11:31](/passage/?search=1%20Samuel%2028%3A17%2C1%20Samuel%2028%3A18%2C1%20Kings%2011%3A31&version=NKJV)
+32.  [1 Samuel 15:29](#en-NKJV-7590 "Go to 1 Samuel 15:29") : [Num. 23:19; Ezek. 24:14; 2 Tim. 2:13; Titus 1:2](/passage/?search=Numbers%2023%3A19%2CEzekiel%2024%3A14%2C2%20Timothy%202%3A13%2CTitus%201%3A2&version=NKJV)
+33.  [1 Samuel 15:30](#en-NKJV-7591 "Go to 1 Samuel 15:30") : [\[John 5:44; 12:43\]](/passage/?search=John%205%3A44%2CJohn%2012%3A43&version=NKJV)
+34.  [1 Samuel 15:33](#en-NKJV-7594 "Go to 1 Samuel 15:33") : [\[Gen. 9:6\]; Num. 14:45; Judg. 1:7; \[Matt. 7:2\]](/passage/?search=Genesis%209%3A6%2CNumbers%2014%3A45%2CJudges%201%3A7%2CMatthew%207%3A2&version=NKJV)
+35.  [1 Samuel 15:34](#en-NKJV-7595 "Go to 1 Samuel 15:34") : [1 Sam. 7:17](/passage/?search=1%20Samuel%207%3A17&version=NKJV)
+36.  [1 Samuel 15:34](#en-NKJV-7595 "Go to 1 Samuel 15:34") : [1 Sam. 11:4](/passage/?search=1%20Samuel%2011%3A4&version=NKJV)
+37.  [1 Samuel 15:35](#en-NKJV-7596 "Go to 1 Samuel 15:35") : [1 Sam. 19:24](/passage/?search=1%20Samuel%2019%3A24&version=NKJV)

@@ -1,0 +1,49 @@
+### The Responsibility of the Prophet
+
+3 Moreover He said to me, “Son of man, eat what you find; eat this scroll, and go, speak to the house of Israel.” <p><sup>2</sup> So I opened my mouth, and He caused me to eat that scroll.<p><sup>3</sup> And He said to me, “Son of man, feed your belly, and fill your stomach with this scroll that I give you.” So I ate, and it was in my mouth like honey in sweetness.<p><sup>4</sup> Then He said to me: “Son of man, go to the house of Israel and speak with My words to them. <p><sup>5</sup> For you _are_ not sent to a people of unfamiliar speech and of hard language, _but_ to the house of Israel, <p><sup>6</sup> not to many people of unfamiliar speech and of hard language, whose words you cannot understand. Surely, had I sent you to them, they would have listened to you. <p><sup>7</sup> But the house of Israel will not listen to you, because they will not listen to Me; for all the house of Israel _are_ impudent and hard-hearted. <p><sup>8</sup> Behold, I have made your face strong against their faces, and your forehead strong against their foreheads. <p><sup>9</sup> Like adamant stone, harder than flint, I have made your forehead; do not be afraid of them, nor be dismayed at their looks, though they _are_ a rebellious house.”<p><sup>10</sup> Moreover He said to me: “Son of man, receive into your heart all My words that I speak to you, and hear with your ears. <p><sup>11</sup> And go, get to the captives, to the children of your people, and speak to them and tell them, ‘Thus says the Lord God,’ whether they hear, or whether they refuse.”<p><sup>12</sup> Then the Spirit lifted me up, and I heard behind me a great thunderous voice: “Blessed _is_ the glory of the Lord from His place!” <p><sup>13</sup> _I_ also _heard_ the noise of the wings of the living creatures that touched one another, and the noise of the wheels beside them, and a great thunderous noise. <p><sup>14</sup> So the Spirit lifted me up and took me away, and I went in bitterness, in the heat of my spirit; but the hand of the Lord was strong upon me. <p><sup>15</sup> Then I came to the captives at Tel Abib, who dwelt by the River Chebar; and I sat where they sat, and remained there astonished among them seven days.
+
+### Ezekiel Is a Watchman
+
+<p><sup>16</sup> Now it came to pass at the end of seven days that the word of the Lord came to me, saying, <p><sup>17</sup> “Son of man, I have made you a watchman for the house of Israel; therefore hear a word from My mouth, and give them warning from Me: <p><sup>18</sup> When I say to the wicked, ‘You shall surely die,’ and you give him no warning, nor speak to warn the wicked from his wicked way, to save his life, that same wicked _man_ shall die in his iniquity; but his blood I will require at your hand. <p><sup>19</sup> Yet, if you warn the wicked, and he does not turn from his wickedness, nor from his wicked way, he shall die in his iniquity; but you have delivered your soul.<p><sup>20</sup> “Again, when a righteous _man_ turns from his righteousness and commits iniquity, and I lay a stumbling block before him, he shall die; because you did not give him warning, he shall die in his sin, and his righteousness which he has done shall not be remembered; but his blood I will require at your hand. <p><sup>21</sup> Nevertheless if you warn the righteous _man_ that the righteous should not sin, and he does not sin, he shall surely live because he took warning; also you will have delivered your soul.”<p><sup>22</sup> Then the hand of the Lord was upon me there, and He said to me, “Arise, go out into the plain, and there I shall talk with you.”<p><sup>23</sup> So I arose and went out into the plain, and behold, the glory of the Lord stood there, like the glory which I saw by the River Chebar; and I fell on my face. <p><sup>24</sup> Then the Spirit entered me and set me on my feet, and spoke with me and said to me: “Go, shut yourself inside your house. <p><sup>25</sup> And you, O son of man, surely they will put ropes on you and bind you with them, so that you cannot go out among them. <p><sup>26</sup> I will make your tongue cling to the roof of your mouth, so that you shall be mute and not be one to rebuke them, for they _are_ a rebellious house. <p><sup>27</sup> But when I speak with you, I will open your mouth, and you shall say to them, ‘Thus says the Lord God.’ He who hears, let him hear; and he who refuses, let him refuse; for they _are_ a rebellious house.
+
+#### Footnotes
+
+1.  [Ezekiel 3:7](#en-NKJV-20510 "Go to Ezekiel 3:7") Lit. _strong of forehead_
+2.  [Ezekiel 3:14](#en-NKJV-20517 "Go to Ezekiel 3:14") Or _anger_
+3.  [Ezekiel 3:26](#en-NKJV-20529 "Go to Ezekiel 3:26") Lit. _one who rebukes_
+
+#### Cross references
+
+1.  [Ezekiel 3:1](#en-NKJV-20504 "Go to Ezekiel 3:1") : [Ezek. 2:8, 9](/passage/?search=Ezekiel%202%3A8%2CEzekiel%202%3A9&version=NKJV)
+2.  [Ezekiel 3:3](#en-NKJV-20506 "Go to Ezekiel 3:3") : [Jer. 15:16; Rev. 10:9](/passage/?search=Jeremiah%2015%3A16%2CRevelation%2010%3A9&version=NKJV)
+3.  [Ezekiel 3:3](#en-NKJV-20506 "Go to Ezekiel 3:3") : [Ps. 19:10; 119:103](/passage/?search=Psalm%2019%3A10%2CPsalm%20119%3A103&version=NKJV)
+4.  [Ezekiel 3:6](#en-NKJV-20509 "Go to Ezekiel 3:6") : [Jon. 3:5–10; Matt. 11:21](/passage/?search=Jonah%203%3A5-Jonah%203%3A10%2CMatthew%2011%3A21&version=NKJV)
+5.  [Ezekiel 3:7](#en-NKJV-20510 "Go to Ezekiel 3:7") : [John 15:20, 21](/passage/?search=John%2015%3A20%2CJohn%2015%3A21&version=NKJV)
+6.  [Ezekiel 3:7](#en-NKJV-20510 "Go to Ezekiel 3:7") : [Ezek. 2:4](/passage/?search=Ezekiel%202%3A4&version=NKJV)
+7.  [Ezekiel 3:9](#en-NKJV-20512 "Go to Ezekiel 3:9") : [Is. 50:7; Jer. 1:18; Mic. 3:8](/passage/?search=Isaiah%2050%3A7%2CJeremiah%201%3A18%2CMicah%203%3A8&version=NKJV)
+8.  [Ezekiel 3:9](#en-NKJV-20512 "Go to Ezekiel 3:9") : [Jer. 1:8, 17; Ezek. 2:6](/passage/?search=Jeremiah%201%3A8%2CJeremiah%201%3A17%2CEzekiel%202%3A6&version=NKJV)
+9.  [Ezekiel 3:11](#en-NKJV-20514 "Go to Ezekiel 3:11") : [Ezek. 2:5, 7](/passage/?search=Ezekiel%202%3A5%2CEzekiel%202%3A7&version=NKJV)
+10.  [Ezekiel 3:12](#en-NKJV-20515 "Go to Ezekiel 3:12") : [1 Kin. 18:12; Ezek. 8:3; Acts 8:39](/passage/?search=1%20Kings%2018%3A12%2CEzekiel%208%3A3%2CActs%208%3A39&version=NKJV)
+11.  [Ezekiel 3:12](#en-NKJV-20515 "Go to Ezekiel 3:12") : [Ezek. 1:28; 8:4](/passage/?search=Ezekiel%201%3A28%2CEzekiel%208%3A4&version=NKJV)
+12.  [Ezekiel 3:13](#en-NKJV-20516 "Go to Ezekiel 3:13") : [Ezek. 1:24; 10:5](/passage/?search=Ezekiel%201%3A24%2CEzekiel%2010%3A5&version=NKJV)
+13.  [Ezekiel 3:14](#en-NKJV-20517 "Go to Ezekiel 3:14") : [2 Kin. 3:15; Ezek. 1:3; 8:1](/passage/?search=2%20Kings%203%3A15%2CEzekiel%201%3A3%2CEzekiel%208%3A1&version=NKJV)
+14.  [Ezekiel 3:15](#en-NKJV-20518 "Go to Ezekiel 3:15") : [Job 2:13; Ps. 137:1](/passage/?search=Job%202%3A13%2CPsalm%20137%3A1&version=NKJV)
+15.  [Ezekiel 3:16](#en-NKJV-20519 "Go to Ezekiel 3:16") : [Jer. 42:7](/passage/?search=Jeremiah%2042%3A7&version=NKJV)
+16.  [Ezekiel 3:17](#en-NKJV-20520 "Go to Ezekiel 3:17") : [Ezek. 33:7–9](/passage/?search=Ezekiel%2033%3A7-Ezekiel%2033%3A9&version=NKJV)
+17.  [Ezekiel 3:17](#en-NKJV-20520 "Go to Ezekiel 3:17") : [Is. 52:8; 56:10; Jer. 6:17](/passage/?search=Isaiah%2052%3A8%2CIsaiah%2056%3A10%2CJeremiah%206%3A17&version=NKJV)
+18.  [Ezekiel 3:17](#en-NKJV-20520 "Go to Ezekiel 3:17") : [\[Lev. 19:17; Prov. 14:25\]; Is. 58:1](/passage/?search=Leviticus%2019%3A17%2CProverbs%2014%3A25%2CIsaiah%2058%3A1&version=NKJV)
+19.  [Ezekiel 3:18](#en-NKJV-20521 "Go to Ezekiel 3:18") : [Ezek. 33:6; \[John 8:21, 24\]](/passage/?search=Ezekiel%2033%3A6%2CJohn%208%3A21%2CJohn%208%3A24&version=NKJV)
+20.  [Ezekiel 3:19](#en-NKJV-20522 "Go to Ezekiel 3:19") : [Is. 49:4, 5; Ezek. 14:14, 20; Acts 18:6; 20:26; 1 Tim. 4:16](/passage/?search=Isaiah%2049%3A4%2CIsaiah%2049%3A5%2CEzekiel%2014%3A14%2CEzekiel%2014%3A20%2CActs%2018%3A6%2CActs%2020%3A26%2C1%20Timothy%204%3A16&version=NKJV)
+21.  [Ezekiel 3:20](#en-NKJV-20523 "Go to Ezekiel 3:20") : [Ps. 125:5; Ezek. 18:24; 33:18; Zeph. 1:6](/passage/?search=Psalm%20125%3A5%2CEzekiel%2018%3A24%2CEzekiel%2033%3A18%2CZephaniah%201%3A6&version=NKJV)
+22.  [Ezekiel 3:22](#en-NKJV-20525 "Go to Ezekiel 3:22") : [Ezek. 1:3](/passage/?search=Ezekiel%201%3A3&version=NKJV)
+23.  [Ezekiel 3:22](#en-NKJV-20525 "Go to Ezekiel 3:22") : [Ezek. 8:4](/passage/?search=Ezekiel%208%3A4&version=NKJV)
+24.  [Ezekiel 3:23](#en-NKJV-20526 "Go to Ezekiel 3:23") : [Ezek. 1:28; Acts 7:55](/passage/?search=Ezekiel%201%3A28%2CActs%207%3A55&version=NKJV)
+25.  [Ezekiel 3:23](#en-NKJV-20526 "Go to Ezekiel 3:23") : [Ezek. 1:1](/passage/?search=Ezekiel%201%3A1&version=NKJV)
+26.  [Ezekiel 3:23](#en-NKJV-20526 "Go to Ezekiel 3:23") : [Ezek. 1:28](/passage/?search=Ezekiel%201%3A28&version=NKJV)
+27.  [Ezekiel 3:24](#en-NKJV-20527 "Go to Ezekiel 3:24") : [Ezek. 2:2](/passage/?search=Ezekiel%202%3A2&version=NKJV)
+28.  [Ezekiel 3:25](#en-NKJV-20528 "Go to Ezekiel 3:25") : [Ezek. 4:8](/passage/?search=Ezekiel%204%3A8&version=NKJV)
+29.  [Ezekiel 3:26](#en-NKJV-20529 "Go to Ezekiel 3:26") : [Ezek. 24:27; Luke 1:20, 22](/passage/?search=Ezekiel%2024%3A27%2CLuke%201%3A20%2CLuke%201%3A22&version=NKJV)
+30.  [Ezekiel 3:26](#en-NKJV-20529 "Go to Ezekiel 3:26") : [Hos. 4:17; Amos 8:11](/passage/?search=Hosea%204%3A17%2CAmos%208%3A11&version=NKJV)
+31.  [Ezekiel 3:26](#en-NKJV-20529 "Go to Ezekiel 3:26") : [Ezek. 2:5–7](/passage/?search=Ezekiel%202%3A5-Ezekiel%202%3A7&version=NKJV)
+32.  [Ezekiel 3:27](#en-NKJV-20530 "Go to Ezekiel 3:27") : [Ex. 4:11, 12; Ezek. 24:27; 33:22](/passage/?search=Exodus%204%3A11%2CExodus%204%3A12%2CEzekiel%2024%3A27%2CEzekiel%2033%3A22&version=NKJV)
+33.  [Ezekiel 3:27](#en-NKJV-20530 "Go to Ezekiel 3:27") : [Ezek. 3:11](/passage/?search=Ezekiel%203%3A11&version=NKJV)

@@ -1,0 +1,50 @@
+### Amaziah Reigns in Judah
+
+25 Amaziah _was_ twenty-five years old _when_ he became king, and he reigned twenty-nine years in Jerusalem. His mother’s name _was_ Jehoaddan of Jerusalem. <p><sup>2</sup> And he did _what was_ right in the sight of the Lord, but not with a loyal heart.<p><sup>3</sup> Now it happened, as soon as the kingdom was established for him, that he executed his servants who had murdered his father the king. <p><sup>4</sup> However he did not execute their children, but _did_ as _it is_ written in the Law in the Book of Moses, where the Lord commanded, saying, “The fathers shall not be put to death for their children, nor shall the children be put to death for their fathers; but a person shall die for his own sin.”
+
+### The War Against Edom
+
+<p><sup>5</sup> Moreover Amaziah gathered Judah together and set over them captains of thousands and captains of hundreds, according to _their_ fathers’ houses, throughout all Judah and Benjamin; and he numbered them from twenty years old and above, and found them to be three hundred thousand choice _men, able_ to go to war, who could handle spear and shield. <p><sup>6</sup> He also hired one hundred thousand mighty men of valor from Israel for one hundred talents of silver. <p><sup>7</sup> But a man of God came to him, saying, “O king, do not let the army of Israel go with you, for the Lord _is_ not with Israel—_not with_ any of the children of Ephraim. <p><sup>8</sup> But if you go, be gone! Be strong in battle! _Even so,_ God shall make you fall before the enemy; for God has power to help and to overthrow.”<p><sup>9</sup> Then Amaziah said to the man of God, “But what _shall we_ do about the hundred talents which I have given to the troops of Israel?”And the man of God answered, “The Lord is able to give you much more than this.” <p><sup>10</sup> So Amaziah discharged the troops that had come to him from Ephraim, to go back home. Therefore their anger was greatly aroused against Judah, and they returned home in great anger.<p><sup>11</sup> Then Amaziah strengthened himself, and leading his people, he went to the Valley of Salt and killed ten thousand of the people of Seir. <p><sup>12</sup> Also the children of Judah took captive ten thousand alive, brought them to the top of the rock, and cast them down from the top of the rock, so that they all were dashed in pieces.<p><sup>13</sup> But as for the soldiers of the army which Amaziah had discharged, so that they would not go with him to battle, they raided the cities of Judah from Samaria to Beth Horon, killed three thousand in them, and took much spoil.<p><sup>14</sup> Now it was so, after Amaziah came from the slaughter of the Edomites, that he brought the gods of the people of Seir, set them up _to be_ his gods, and bowed down before them and burned incense to them. <p><sup>15</sup> Therefore the anger of the Lord was aroused against Amaziah, and He sent him a prophet who said to him, “Why have you sought the gods of the people, which could not rescue their own people from your hand?”<p><sup>16</sup> So it was, as he talked with him, that _the king_ said to him, “Have we made you the king’s counselor? Cease! Why should you be killed?”Then the prophet ceased, and said, “I know that God has determined to destroy you, because you have done this and have not heeded my advice.”
+
+### Israel Defeats Judah
+
+<p><sup>17</sup> Now Amaziah king of Judah asked advice and sent to Joash the son of Jehoahaz, the son of Jehu, king of Israel, saying, “Come, let us face one another _in battle._”<p><sup>18</sup> And Joash king of Israel sent to Amaziah king of Judah, saying, “The thistle that _was_ in Lebanon sent to the cedar that was in Lebanon, saying, ‘Give your daughter to my son as wife’; and a wild beast that _was_ in Lebanon passed by and trampled the thistle. <p><sup>19</sup> Indeed you say that you have defeated the Edomites, and your heart is lifted up to boast. Stay at home now; why should you meddle with trouble, that you should fall—you and Judah with you?”<p><sup>20</sup> But Amaziah would not heed, for it _came_ from God, that He might give them into the hand _of their enemies,_ because they sought the gods of Edom. <p><sup>21</sup> So Joash king of Israel went out; and he and Amaziah king of Judah faced one another at Beth Shemesh, which _belongs_ to Judah. <p><sup>22</sup> And Judah was defeated by Israel, and every man fled to his tent. <p><sup>23</sup> Then Joash the king of Israel captured Amaziah king of Judah, the son of Joash, the son of Jehoahaz, at Beth Shemesh; and he brought him to Jerusalem, and broke down the wall of Jerusalem from the Gate of Ephraim to the Corner Gate—four hundred cubits. <p><sup>24</sup> And _he took_ all the gold and silver, all the articles that were found in the house of God with Obed-Edom, the treasures of the king’s house, and hostages, and returned to Samaria.
+
+### Death of Amaziah
+
+<p><sup>25</sup> Amaziah the son of Joash, king of Judah, lived fifteen years after the death of Joash the son of Jehoahaz, king of Israel. <p><sup>26</sup> Now the rest of the acts of Amaziah, from first to last, indeed _are_ they not written in the book of the kings of Judah and Israel? <p><sup>27</sup> After the time that Amaziah turned away from following the Lord, they made a conspiracy against him in Jerusalem, and he fled to Lachish; but they sent after him to Lachish and killed him there. <p><sup>28</sup> Then they brought him on horses and buried him with his fathers in the City of Judah.
+
+#### Footnotes
+
+1.  [2 Chronicles 25:13](#en-NKJV-11718 "Go to 2 Chronicles 25:13") _plunder_
+2.  [2 Chronicles 25:17](#en-NKJV-11722 "Go to 2 Chronicles 25:17") _Jehoash,_ [2 Kin. 14:8ff.](/passage/?search=2Kgs.14.8-2Kgs.14.29&version=NKJV)
+3.  [2 Chronicles 25:28](#en-NKJV-11733 "Go to 2 Chronicles 25:28") The City of David
+
+#### Cross references
+
+1.  [2 Chronicles 25:1](#en-NKJV-11706 "Go to 2 Chronicles 25:1") : [2 Kin. 14:1–6](/passage/?search=2%20Kings%2014%3A1-2%20Kings%2014%3A6&version=NKJV)
+2.  [2 Chronicles 25:1](#en-NKJV-11706 "Go to 2 Chronicles 25:1") : [2 Kin. 14:1–6](/passage/?search=2%20Kings%2014%3A1-2%20Kings%2014%3A6&version=NKJV)
+3.  [2 Chronicles 25:2](#en-NKJV-11707 "Go to 2 Chronicles 25:2") : [2 Kin. 14:4; 2 Chr. 25:14](/passage/?search=2%20Kings%2014%3A4%2C2%20Chronicles%2025%3A14&version=NKJV)
+4.  [2 Chronicles 25:3](#en-NKJV-11708 "Go to 2 Chronicles 25:3") : [2 Kin. 14:5; 2 Chr. 24:25](/passage/?search=2%20Kings%2014%3A5%2C2%20Chronicles%2024%3A25&version=NKJV)
+5.  [2 Chronicles 25:4](#en-NKJV-11709 "Go to 2 Chronicles 25:4") : [Deut. 24:16; 2 Kin. 14:6; Jer. 31:30; \[Ezek. 18:20\]](/passage/?search=Deuteronomy%2024%3A16%2C2%20Kings%2014%3A6%2CJeremiah%2031%3A30%2CEzekiel%2018%3A20&version=NKJV)
+6.  [2 Chronicles 25:5](#en-NKJV-11710 "Go to 2 Chronicles 25:5") : [2 Kin. 14:7](/passage/?search=2%20Kings%2014%3A7&version=NKJV)
+7.  [2 Chronicles 25:5](#en-NKJV-11710 "Go to 2 Chronicles 25:5") : [Num. 1:3](/passage/?search=Numbers%201%3A3&version=NKJV)
+8.  [2 Chronicles 25:7](#en-NKJV-11712 "Go to 2 Chronicles 25:7") : [2 Chr. 11:2](/passage/?search=2%20Chronicles%2011%3A2&version=NKJV)
+9.  [2 Chronicles 25:8](#en-NKJV-11713 "Go to 2 Chronicles 25:8") : [2 Chr. 14:11; 20:6](/passage/?search=2%20Chronicles%2014%3A11%2C2%20Chronicles%2020%3A6&version=NKJV)
+10.  [2 Chronicles 25:9](#en-NKJV-11714 "Go to 2 Chronicles 25:9") : [\[Deut. 8:18\]; Prov. 10:22](/passage/?search=Deuteronomy%208%3A18%2CProverbs%2010%3A22&version=NKJV)
+11.  [2 Chronicles 25:11](#en-NKJV-11716 "Go to 2 Chronicles 25:11") : [2 Kin. 14:7](/passage/?search=2%20Kings%2014%3A7&version=NKJV)
+12.  [2 Chronicles 25:14](#en-NKJV-11719 "Go to 2 Chronicles 25:14") : [2 Chr. 28:23](/passage/?search=2%20Chronicles%2028%3A23&version=NKJV)
+13.  [2 Chronicles 25:14](#en-NKJV-11719 "Go to 2 Chronicles 25:14") : [\[Ex. 20:3, 5\]](/passage/?search=Exodus%2020%3A3%2CExodus%2020%3A5&version=NKJV)
+14.  [2 Chronicles 25:15](#en-NKJV-11720 "Go to 2 Chronicles 25:15") : [\[Ps. 96:5\]](/passage/?search=Psalm%2096%3A5&version=NKJV)
+15.  [2 Chronicles 25:15](#en-NKJV-11720 "Go to 2 Chronicles 25:15") : [2 Chr. 25:11](/passage/?search=2%20Chronicles%2025%3A11&version=NKJV)
+16.  [2 Chronicles 25:16](#en-NKJV-11721 "Go to 2 Chronicles 25:16") : [\[1 Sam. 2:25\]](/passage/?search=1%20Samuel%202%3A25&version=NKJV)
+17.  [2 Chronicles 25:17](#en-NKJV-11722 "Go to 2 Chronicles 25:17") : [2 Kin. 14:8–14](/passage/?search=2%20Kings%2014%3A8-2%20Kings%2014%3A14&version=NKJV)
+18.  [2 Chronicles 25:17](#en-NKJV-11722 "Go to 2 Chronicles 25:17") : [2 Kin. 14:8–14](/passage/?search=2%20Kings%2014%3A8-2%20Kings%2014%3A14&version=NKJV)
+19.  [2 Chronicles 25:19](#en-NKJV-11724 "Go to 2 Chronicles 25:19") : [2 Chr. 26:16; 32:25; \[Prov. 16:18\]](/passage/?search=2%20Chronicles%2026%3A16%2C2%20Chronicles%2032%3A25%2CProverbs%2016%3A18&version=NKJV)
+20.  [2 Chronicles 25:20](#en-NKJV-11725 "Go to 2 Chronicles 25:20") : [1 Kin. 12:15; 2 Chr. 22:7](/passage/?search=1%20Kings%2012%3A15%2C2%20Chronicles%2022%3A7&version=NKJV)
+21.  [2 Chronicles 25:20](#en-NKJV-11725 "Go to 2 Chronicles 25:20") : [2 Chr. 25:14](/passage/?search=2%20Chronicles%2025%3A14&version=NKJV)
+22.  [2 Chronicles 25:21](#en-NKJV-11726 "Go to 2 Chronicles 25:21") : [Josh. 19:38](/passage/?search=Joshua%2019%3A38&version=NKJV)
+23.  [2 Chronicles 25:23](#en-NKJV-11728 "Go to 2 Chronicles 25:23") : [2 Chr. 21:17; 22:1, 6](/passage/?search=2%20Chronicles%2021%3A17%2C2%20Chronicles%2022%3A1%2C2%20Chronicles%2022%3A6&version=NKJV)
+24.  [2 Chronicles 25:24](#en-NKJV-11729 "Go to 2 Chronicles 25:24") : [1 Chr. 26:15](/passage/?search=1%20Chronicles%2026%3A15&version=NKJV)
+25.  [2 Chronicles 25:25](#en-NKJV-11730 "Go to 2 Chronicles 25:25") : [2 Kin. 14:17–20](/passage/?search=2%20Kings%2014%3A17-2%20Kings%2014%3A20&version=NKJV)
+26.  [2 Chronicles 25:25](#en-NKJV-11730 "Go to 2 Chronicles 25:25") : [2 Kin. 14:17–22](/passage/?search=2%20Kings%2014%3A17-2%20Kings%2014%3A22&version=NKJV)

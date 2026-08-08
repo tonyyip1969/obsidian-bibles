@@ -1,0 +1,42 @@
+### Making the Altar of Burnt Offering
+
+38 He made the altar of burnt offering of acacia wood; five cubits _was_ its length and five cubits its width—_it was_ square—and its height _was_ three cubits. <p><sup>2</sup> He made its horns on its four corners; the horns were _of one piece_ with it. And he overlaid it with bronze. <p><sup>3</sup> He made all the utensils for the altar: the pans, the shovels, the basins, the forks, and the firepans; all its utensils he made of bronze. <p><sup>4</sup> And he made a grate of bronze network for the altar, under its rim, midway from the bottom. <p><sup>5</sup> He cast four rings for the four corners of the bronze grating, _as_ holders for the poles. <p><sup>6</sup> And he made the poles of acacia wood, and overlaid them with bronze. <p><sup>7</sup> Then he put the poles into the rings on the sides of the altar, with which to bear it. He made the altar hollow with boards.
+
+### Making the Bronze Laver
+
+<p><sup>8</sup> He made the laver of bronze and its base of bronze, from the bronze mirrors of the serving women who assembled at the door of the tabernacle of meeting.
+
+### Making the Court of the Tabernacle
+
+<p><sup>9</sup> Then he made the court on the south side; the hangings of the court _were of_ fine woven linen, one hundred cubits long. <p><sup>10</sup> There _were_ twenty pillars for them, with twenty bronze sockets. The hooks of the pillars and their bands _were_ silver. <p><sup>11</sup> On the north side _the hangings were_ one hundred cubits _long,_ with twenty pillars and their twenty bronze sockets. The hooks of the pillars and their bands _were_ silver. <p><sup>12</sup> And on the west side _there were_ hangings of fifty cubits, with ten pillars and their ten sockets. The hooks of the pillars and their bands _were_ silver. <p><sup>13</sup> For the east side _the hangings were_ fifty cubits. <p><sup>14</sup> The hangings of one side _of the gate were_ fifteen cubits _long, with_ their three pillars and their three sockets, <p><sup>15</sup> and the same for the other side of the court gate; on this side and that _were_ hangings of fifteen cubits, _with_ their three pillars and their three sockets. <p><sup>16</sup> All the hangings of the court all around _were of_ fine woven linen. <p><sup>17</sup> The sockets for the pillars _were_ bronze, the hooks of the pillars and their bands _were_ silver, and the overlay of their capitals _was_ silver; and all the pillars of the court had bands of silver. <p><sup>18</sup> The screen for the gate of the court _was_ woven of blue, purple, and scarlet _thread,_ and of fine woven linen. The length _was_ twenty cubits, and the height along its width _was_ five cubits, corresponding to the hangings of the court. <p><sup>19</sup> And _there were_ four pillars _with_ their four sockets of bronze; their hooks _were_ silver, and the overlay of their capitals and their bands _was_ silver. <p><sup>20</sup> All the pegs of the tabernacle, and of the court all around, _were_ bronze.
+
+### Materials of the Tabernacle
+
+<p><sup>21</sup> This is the inventory of the tabernacle, the tabernacle of the Testimony, which was counted according to the commandment of Moses, for the service of the Levites, by the hand of Ithamar, son of Aaron the priest.<p><sup>22</sup> Bezalel the son of Uri, the son of Hur, of the tribe of Judah, made all that the Lord had commanded Moses. <p><sup>23</sup> And with him _was_ Aholiab the son of Ahisamach, of the tribe of Dan, an engraver and designer, a weaver of blue, purple, and scarlet _thread,_ and of fine linen.<p><sup>24</sup> All the gold that was used in all the work of the holy _place,_ that is, the gold of the offering, was twenty-nine talents and seven hundred and thirty shekels, according to the shekel of the sanctuary. <p><sup>25</sup> And the silver from those who were numbered of the congregation _was_ one hundred talents and one thousand seven hundred and seventy-five shekels, according to the shekel of the sanctuary: <p><sup>26</sup> a bekah for each man (_that is,_ half a shekel, according to the shekel of the sanctuary), for everyone included in the numbering from twenty years old and above, for six hundred and three thousand, five hundred and fifty _men._ <p><sup>27</sup> And from the hundred talents of silver were cast the sockets of the sanctuary and the bases of the veil: one hundred sockets from the hundred talents, one talent for each socket. <p><sup>28</sup> Then from the one thousand seven hundred and seventy-five _shekels_ he made hooks for the pillars, overlaid their capitals, and made bands for them.<p><sup>29</sup> The offering of bronze _was_ seventy talents and two thousand four hundred shekels. <p><sup>30</sup> And with it he made the sockets for the door of the tabernacle of meeting, the bronze altar, the bronze grating for it, and all the utensils for the altar, <p><sup>31</sup> the sockets for the court all around, the bases for the court gate, all the pegs for the tabernacle, and all the pegs for the court all around.
+
+#### Footnotes
+
+1.  [Exodus 38:21](#en-NKJV-2655 "Go to Exodus 38:21") Lit. _These are the things appointed for_
+2.  [Exodus 38:23](#en-NKJV-2657 "Go to Exodus 38:23") _skillful workman_
+3.  [Exodus 38:26](#en-NKJV-2660 "Go to Exodus 38:26") Lit. _a head_
+
+#### Cross references
+
+1.  [Exodus 38:1](#en-NKJV-2635 "Go to Exodus 38:1") : [Ex. 27:1–8](/passage/?search=Exodus%2027%3A1-Exodus%2027%3A8&version=NKJV)
+2.  [Exodus 38:1](#en-NKJV-2635 "Go to Exodus 38:1") : [Ex. 27:1–8](/passage/?search=Exodus%2027%3A1-Exodus%2027%3A8&version=NKJV)
+3.  [Exodus 38:8](#en-NKJV-2642 "Go to Exodus 38:8") : [Ex. 30:18](/passage/?search=Exodus%2030%3A18&version=NKJV)
+4.  [Exodus 38:9](#en-NKJV-2643 "Go to Exodus 38:9") : [Ex. 27:9–19](/passage/?search=Exodus%2027%3A9-Exodus%2027%3A19&version=NKJV)
+5.  [Exodus 38:9](#en-NKJV-2643 "Go to Exodus 38:9") : [Ex. 27:9–19](/passage/?search=Exodus%2027%3A9-Exodus%2027%3A19&version=NKJV)
+6.  [Exodus 38:20](#en-NKJV-2654 "Go to Exodus 38:20") : [Ex. 27:19](/passage/?search=Exodus%2027%3A19&version=NKJV)
+7.  [Exodus 38:21](#en-NKJV-2655 "Go to Exodus 38:21") : [Num. 1:50, 53; 9:15; 10:11; 17:7, 8; 2 Chr. 24:6; Acts 7:44](/passage/?search=Numbers%201%3A50%2CNumbers%201%3A53%2CNumbers%209%3A15%2CNumbers%2010%3A11%2CNumbers%2017%3A7%2CNumbers%2017%3A8%2C2%20Chronicles%2024%3A6%2CActs%207%3A44&version=NKJV)
+8.  [Exodus 38:21](#en-NKJV-2655 "Go to Exodus 38:21") : [Num. 4:28, 33](/passage/?search=Numbers%204%3A28%2CNumbers%204%3A33&version=NKJV)
+9.  [Exodus 38:21](#en-NKJV-2655 "Go to Exodus 38:21") : [Ex. 28:1; Lev. 10:6, 16](/passage/?search=Exodus%2028%3A1%2CLeviticus%2010%3A6%2CLeviticus%2010%3A16&version=NKJV)
+10.  [Exodus 38:22](#en-NKJV-2656 "Go to Exodus 38:22") : [Ex. 31:2, 6; 1 Chr. 2:18–20](/passage/?search=Exodus%2031%3A2%2CExodus%2031%3A6%2C1%20Chronicles%202%3A18-1%20Chronicles%202%3A20&version=NKJV)
+11.  [Exodus 38:23](#en-NKJV-2657 "Go to Exodus 38:23") : [Ex. 31:6; 36:1](/passage/?search=Exodus%2031%3A6%2CExodus%2036%3A1&version=NKJV)
+12.  [Exodus 38:24](#en-NKJV-2658 "Go to Exodus 38:24") : [Ex. 35:5, 22](/passage/?search=Exodus%2035%3A5%2CExodus%2035%3A22&version=NKJV)
+13.  [Exodus 38:24](#en-NKJV-2658 "Go to Exodus 38:24") : [Ex. 30:13, 24; Lev. 5:15; 27:3, 25; Num. 3:47; 18:16](/passage/?search=Exodus%2030%3A13%2CExodus%2030%3A24%2CLeviticus%205%3A15%2CLeviticus%2027%3A3%2CLeviticus%2027%3A25%2CNumbers%203%3A47%2CNumbers%2018%3A16&version=NKJV)
+14.  [Exodus 38:25](#en-NKJV-2659 "Go to Exodus 38:25") : [Ex. 30:11–16; Num. 1:2](/passage/?search=Exodus%2030%3A11-Exodus%2030%3A16%2CNumbers%201%3A2&version=NKJV)
+15.  [Exodus 38:26](#en-NKJV-2660 "Go to Exodus 38:26") : [Ex. 30:13, 15](/passage/?search=Exodus%2030%3A13%2CExodus%2030%3A15&version=NKJV)
+16.  [Exodus 38:26](#en-NKJV-2660 "Go to Exodus 38:26") : [Ex. 12:37; Num. 1:46; 26:51](/passage/?search=Exodus%2012%3A37%2CNumbers%201%3A46%2CNumbers%2026%3A51&version=NKJV)
+17.  [Exodus 38:27](#en-NKJV-2661 "Go to Exodus 38:27") : [Ex. 26:19, 21, 25, 32](/passage/?search=Exodus%2026%3A19%2CExodus%2026%3A21%2CExodus%2026%3A25%2CExodus%2026%3A32&version=NKJV)
+18.  [Exodus 38:28](#en-NKJV-2662 "Go to Exodus 38:28") : [Ex. 27:17](/passage/?search=Exodus%2027%3A17&version=NKJV)

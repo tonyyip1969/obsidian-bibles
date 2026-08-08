@@ -1,0 +1,32 @@
+### Saul Saves Jabesh Gilead
+
+11 Then Nahash the Ammonite came up and encamped against Jabesh Gilead; and all the men of Jabesh said to Nahash, “Make a covenant with us, and we will serve you.”<p><sup>2</sup> And Nahash the Ammonite answered them, “On this _condition_ I will make _a covenant_ with you, that I may put out all your right eyes, and bring reproach on all Israel.”<p><sup>3</sup> Then the elders of Jabesh said to him, “Hold off for seven days, that we may send messengers to all the territory of Israel. And then, if _there is_ no one to save us, we will come out to you.”<p><sup>4</sup> So the messengers came to Gibeah of Saul and told the news in the hearing of the people. And all the people lifted up their voices and wept. <p><sup>5</sup> Now there was Saul, coming behind the herd from the field; and Saul said, “What _troubles_ the people, that they weep?” And they told him the words of the men of Jabesh. <p><sup>6</sup> Then the Spirit of God came upon Saul when he heard this news, and his anger was greatly aroused. <p><sup>7</sup> So he took a yoke of oxen and cut them in pieces, and sent _them_ throughout all the territory of Israel by the hands of messengers, saying, “Whoever does not go out with Saul and Samuel to battle, so it shall be done to his oxen.”And the fear of the Lord fell on the people, and they came out with one consent. <p><sup>8</sup> When he numbered them in Bezek, the children of Israel were three hundred thousand, and the men of Judah thirty thousand. <p><sup>9</sup> And they said to the messengers who came, “Thus you shall say to the men of Jabesh Gilead: ‘Tomorrow, by _the time_ the sun is hot, you shall have help.’ ” Then the messengers came and reported _it_ to the men of Jabesh, and they were glad. <p><sup>10</sup> Therefore the men of Jabesh said, “Tomorrow we will come out to you, and you may do with us whatever seems good to you.”<p><sup>11</sup> So it was, on the next day, that Saul put the people in three companies; and they came into the midst of the camp in the morning watch, and killed Ammonites until the heat of the day. And it happened that those who survived were scattered, so that no two of them were left together.<p><sup>12</sup> Then the people said to Samuel, “Who _is_ he who said, ‘Shall Saul reign over us?’ Bring the men, that we may put them to death.”<p><sup>13</sup> But Saul said, “Not a man shall be put to death this day, for today the Lord has accomplished salvation in Israel.”<p><sup>14</sup> Then Samuel said to the people, “Come, let us go to Gilgal and renew the kingdom there.” <p><sup>15</sup> So all the people went to Gilgal, and there they made Saul king before the Lord in Gilgal. There they made sacrifices of peace offerings before the Lord, and there Saul and all the men of Israel rejoiced greatly.
+
+#### Footnotes
+
+1.  [1 Samuel 11:1](#en-NKJV-7447 "Go to 1 Samuel 11:1") _besieged_
+2.  [1 Samuel 11:3](#en-NKJV-7449 "Go to 1 Samuel 11:3") _deliver_
+3.  [1 Samuel 11:7](#en-NKJV-7453 "Go to 1 Samuel 11:7") Lit. _as one man_
+
+#### Cross references
+
+1.  [1 Samuel 11:1](#en-NKJV-7447 "Go to 1 Samuel 11:1") : [1 Sam. 12:12](/passage/?search=1%20Samuel%2012%3A12&version=NKJV)
+2.  [1 Samuel 11:1](#en-NKJV-7447 "Go to 1 Samuel 11:1") : [Judg. 21:8; 1 Sam. 31:11](/passage/?search=Judges%2021%3A8%2C1%20Samuel%2031%3A11&version=NKJV)
+3.  [1 Samuel 11:1](#en-NKJV-7447 "Go to 1 Samuel 11:1") : [Gen. 26:28; 1 Kin. 20:34; Job 41:4; Ezek. 17:13](/passage/?search=Genesis%2026%3A28%2C1%20Kings%2020%3A34%2CJob%2041%3A4%2CEzekiel%2017%3A13&version=NKJV)
+4.  [1 Samuel 11:2](#en-NKJV-7448 "Go to 1 Samuel 11:2") : [Gen. 34:14; 1 Sam. 17:26; Ps. 44:13](/passage/?search=Genesis%2034%3A14%2C1%20Samuel%2017%3A26%2CPsalm%2044%3A13&version=NKJV)
+5.  [1 Samuel 11:4](#en-NKJV-7450 "Go to 1 Samuel 11:4") : [1 Sam. 10:26; 15:34; 2 Sam. 21:6](/passage/?search=1%20Samuel%2010%3A26%2C1%20Samuel%2015%3A34%2C2%20Samuel%2021%3A6&version=NKJV)
+6.  [1 Samuel 11:4](#en-NKJV-7450 "Go to 1 Samuel 11:4") : [Gen. 27:38; Judg. 2:4; 20:23, 26; 21:2; 1 Sam. 30:4](/passage/?search=Genesis%2027%3A38%2CJudges%202%3A4%2CJudges%2020%3A23%2CJudges%2020%3A26%2CJudges%2021%3A2%2C1%20Samuel%2030%3A4&version=NKJV)
+7.  [1 Samuel 11:6](#en-NKJV-7452 "Go to 1 Samuel 11:6") : [Judg. 3:10; 6:34; 11:29; 13:25; 14:6; 1 Sam. 10:10; 16:13](/passage/?search=Judges%203%3A10%2CJudges%206%3A34%2CJudges%2011%3A29%2CJudges%2013%3A25%2CJudges%2014%3A6%2C1%20Samuel%2010%3A10%2C1%20Samuel%2016%3A13&version=NKJV)
+8.  [1 Samuel 11:7](#en-NKJV-7453 "Go to 1 Samuel 11:7") : [Judg. 19:29](/passage/?search=Judges%2019%3A29&version=NKJV)
+9.  [1 Samuel 11:7](#en-NKJV-7453 "Go to 1 Samuel 11:7") : [Judg. 21:5, 8, 10](/passage/?search=Judges%2021%3A5%2CJudges%2021%3A8%2CJudges%2021%3A10&version=NKJV)
+10.  [1 Samuel 11:8](#en-NKJV-7454 "Go to 1 Samuel 11:8") : [Judg. 1:5](/passage/?search=Judges%201%3A5&version=NKJV)
+11.  [1 Samuel 11:8](#en-NKJV-7454 "Go to 1 Samuel 11:8") : [2 Sam. 24:9](/passage/?search=2%20Samuel%2024%3A9&version=NKJV)
+12.  [1 Samuel 11:11](#en-NKJV-7457 "Go to 1 Samuel 11:11") : [1 Sam. 31:11](/passage/?search=1%20Samuel%2031%3A11&version=NKJV)
+13.  [1 Samuel 11:11](#en-NKJV-7457 "Go to 1 Samuel 11:11") : [Judg. 7:16, 20](/passage/?search=Judges%207%3A16%2CJudges%207%3A20&version=NKJV)
+14.  [1 Samuel 11:12](#en-NKJV-7458 "Go to 1 Samuel 11:12") : [1 Sam. 10:27](/passage/?search=1%20Samuel%2010%3A27&version=NKJV)
+15.  [1 Samuel 11:12](#en-NKJV-7458 "Go to 1 Samuel 11:12") : [Luke 19:27](/passage/?search=Luke%2019%3A27&version=NKJV)
+16.  [1 Samuel 11:13](#en-NKJV-7459 "Go to 1 Samuel 11:13") : [1 Sam. 10:27; 2 Sam. 19:22](/passage/?search=1%20Samuel%2010%3A27%2C2%20Samuel%2019%3A22&version=NKJV)
+17.  [1 Samuel 11:13](#en-NKJV-7459 "Go to 1 Samuel 11:13") : [Ex. 14:13, 30; 1 Sam. 19:5](/passage/?search=Exodus%2014%3A13%2CExodus%2014%3A30%2C1%20Samuel%2019%3A5&version=NKJV)
+18.  [1 Samuel 11:14](#en-NKJV-7460 "Go to 1 Samuel 11:14") : [1 Sam. 7:16; 10:8](/passage/?search=1%20Samuel%207%3A16%2C1%20Samuel%2010%3A8&version=NKJV)
+19.  [1 Samuel 11:15](#en-NKJV-7461 "Go to 1 Samuel 11:15") : [1 Sam. 10:17](/passage/?search=1%20Samuel%2010%3A17&version=NKJV)
+20.  [1 Samuel 11:15](#en-NKJV-7461 "Go to 1 Samuel 11:15") : [Josh. 8:31; 1 Sam. 10:8](/passage/?search=Joshua%208%3A31%2C1%20Samuel%2010%3A8&version=NKJV)

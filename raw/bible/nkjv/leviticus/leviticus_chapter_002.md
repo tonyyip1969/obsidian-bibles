@@ -1,0 +1,31 @@
+### The Grain Offering
+
+2 ‘When anyone offers a grain offering to the Lord, his offering shall be _of_ fine flour. And he shall pour oil on it, and put frankincense on it. <p><sup>2</sup> He shall bring it to Aaron’s sons, the priests, one of whom shall take from it his handful of fine flour and oil with all the frankincense. And the priest shall burn _it as_ a memorial on the altar, an offering made by fire, a sweet aroma to the Lord. <p><sup>3</sup> The rest of the grain offering _shall be_ Aaron’s and his sons’. _It is_ most holy of the offerings to the Lord made by fire.<p><sup>4</sup> ‘And if you bring as an offering a grain offering baked in the oven, _it shall be_ unleavened cakes of fine flour mixed with oil, or unleavened wafers anointed with oil. <p><sup>5</sup> But if your offering _is_ a grain offering _baked_ in a pan, _it shall be of_ fine flour, unleavened, mixed with oil. <p><sup>6</sup> You shall break it in pieces and pour oil on it; it _is_ a grain offering.<p><sup>7</sup> ‘If your offering _is_ a grain offering _baked_ in a covered pan, it shall be made _of_ fine flour with oil. <p><sup>8</sup> You shall bring the grain offering that is made of these things to the Lord. And when it is presented to the priest, he shall bring it to the altar. <p><sup>9</sup> Then the priest shall take from the grain offering a memorial portion, and burn _it_ on the altar. _It is_ an offering made by fire, a sweet aroma to the Lord. <p><sup>10</sup> And what is left of the grain offering _shall be_ Aaron’s and his sons’. _It is_ most holy of the offerings to the Lord made by fire.<p><sup>11</sup> ‘No grain offering which you bring to the Lord shall be made with leaven, for you shall burn no leaven nor any honey in any offering to the Lord made by fire. <p><sup>12</sup> As for the offering of the firstfruits, you shall offer them to the Lord, but they shall not be burned on the altar for a sweet aroma. <p><sup>13</sup> And every offering of your grain offering you shall season with salt; you shall not allow the salt of the covenant of your God to be lacking from your grain offering. With all your offerings you shall offer salt.<p><sup>14</sup> ‘If you offer a grain offering of your firstfruits to the Lord, you shall offer for the grain offering of your firstfruits green heads of grain roasted on the fire, grain beaten from full heads. <p><sup>15</sup> And you shall put oil on it, and lay frankincense on it. It _is_ a grain offering. <p><sup>16</sup> Then the priest shall burn the memorial portion: _part_ of its beaten grain and _part_ of its oil, with all the frankincense, as an offering made by fire to the Lord.
+
+#### Footnotes
+
+1.  [Leviticus 2:4](#en-NKJV-2767 "Go to Leviticus 2:4") _spread_
+2.  [Leviticus 2:5](#en-NKJV-2768 "Go to Leviticus 2:5") _flat plate_ or _griddle_
+
+#### Cross references
+
+1.  [Leviticus 2:1](#en-NKJV-2764 "Go to Leviticus 2:1") : [Lev. 6:14; 9:17; Num. 15:4](/passage/?search=Leviticus%206%3A14%2CLeviticus%209%3A17%2CNumbers%2015%3A4&version=NKJV)
+2.  [Leviticus 2:1](#en-NKJV-2764 "Go to Leviticus 2:1") : [Lev. 5:11](/passage/?search=Leviticus%205%3A11&version=NKJV)
+3.  [Leviticus 2:2](#en-NKJV-2765 "Go to Leviticus 2:2") : [Lev. 2:9; 5:12; 6:15; 24:7; Acts 10:4](/passage/?search=Leviticus%202%3A9%2CLeviticus%205%3A12%2CLeviticus%206%3A15%2CLeviticus%2024%3A7%2CActs%2010%3A4&version=NKJV)
+4.  [Leviticus 2:3](#en-NKJV-2766 "Go to Leviticus 2:3") : [Lev. 7:9](/passage/?search=Leviticus%207%3A9&version=NKJV)
+5.  [Leviticus 2:3](#en-NKJV-2766 "Go to Leviticus 2:3") : [Lev. 6:6; 10:12, 13](/passage/?search=Leviticus%206%3A6%2CLeviticus%2010%3A12%2CLeviticus%2010%3A13&version=NKJV)
+6.  [Leviticus 2:3](#en-NKJV-2766 "Go to Leviticus 2:3") : [Ex. 29:37; Num. 18:9](/passage/?search=Exodus%2029%3A37%2CNumbers%2018%3A9&version=NKJV)
+7.  [Leviticus 2:4](#en-NKJV-2767 "Go to Leviticus 2:4") : [Ex. 29:2](/passage/?search=Exodus%2029%3A2&version=NKJV)
+8.  [Leviticus 2:7](#en-NKJV-2770 "Go to Leviticus 2:7") : [Lev. 7:9](/passage/?search=Leviticus%207%3A9&version=NKJV)
+9.  [Leviticus 2:9](#en-NKJV-2772 "Go to Leviticus 2:9") : [Lev. 2:2, 16; 5:12; 6:15](/passage/?search=Leviticus%202%3A2%2CLeviticus%202%3A16%2CLeviticus%205%3A12%2CLeviticus%206%3A15&version=NKJV)
+10.  [Leviticus 2:9](#en-NKJV-2772 "Go to Leviticus 2:9") : [Ex. 29:18](/passage/?search=Exodus%2029%3A18&version=NKJV)
+11.  [Leviticus 2:10](#en-NKJV-2773 "Go to Leviticus 2:10") : [Lev. 2:3; 6:16](/passage/?search=Leviticus%202%3A3%2CLeviticus%206%3A16&version=NKJV)
+12.  [Leviticus 2:11](#en-NKJV-2774 "Go to Leviticus 2:11") : [Ex. 23:18; 34:25; Lev. 6:16, 17; \[Matt. 16:12; Mark 8:15; Luke 12:1; 1 Cor. 5:8; Gal. 5:9\]](/passage/?search=Exodus%2023%3A18%2CExodus%2034%3A25%2CLeviticus%206%3A16%2CLeviticus%206%3A17%2CMatthew%2016%3A12%2CMark%208%3A15%2CLuke%2012%3A1%2C1%20Corinthians%205%3A8%2CGalatians%205%3A9&version=NKJV)
+13.  [Leviticus 2:12](#en-NKJV-2775 "Go to Leviticus 2:12") : [Ex. 22:29; 34:22; Lev. 23:10, 11, 17, 18](/passage/?search=Exodus%2022%3A29%2CExodus%2034%3A22%2CLeviticus%2023%3A10%2CLeviticus%2023%3A11%2CLeviticus%2023%3A17%2CLeviticus%2023%3A18&version=NKJV)
+14.  [Leviticus 2:13](#en-NKJV-2776 "Go to Leviticus 2:13") : [\[Mark 9:49, 50; Col. 4:6\]](/passage/?search=Mark%209%3A49%2CMark%209%3A50%2CColossians%204%3A6&version=NKJV)
+15.  [Leviticus 2:13](#en-NKJV-2776 "Go to Leviticus 2:13") : [Num. 18:19; 2 Chr. 13:5](/passage/?search=Numbers%2018%3A19%2C2%20Chronicles%2013%3A5&version=NKJV)
+16.  [Leviticus 2:13](#en-NKJV-2776 "Go to Leviticus 2:13") : [Ezek. 43:24](/passage/?search=Ezekiel%2043%3A24&version=NKJV)
+17.  [Leviticus 2:14](#en-NKJV-2777 "Go to Leviticus 2:14") : [Lev. 23:10, 14](/passage/?search=Leviticus%2023%3A10%2CLeviticus%2023%3A14&version=NKJV)
+18.  [Leviticus 2:14](#en-NKJV-2777 "Go to Leviticus 2:14") : [2 Kin. 4:42](/passage/?search=2%20Kings%204%3A42&version=NKJV)
+19.  [Leviticus 2:15](#en-NKJV-2778 "Go to Leviticus 2:15") : [Lev. 2:1](/passage/?search=Leviticus%202%3A1&version=NKJV)
+20.  [Leviticus 2:16](#en-NKJV-2779 "Go to Leviticus 2:16") : [Lev. 2:2](/passage/?search=Leviticus%202%3A2&version=NKJV)

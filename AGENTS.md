@@ -15,26 +15,35 @@ Two special files in `wiki/`:
 
 ## Raw file structure
 
-Bible books are stored as one folder per book, one file per chapter:
+Bible books are stored in translation folders within `raw/bible/`. Each book has its own folder, and each chapter is a separate file:
 
 ```
-raw/
-  genesis/
-    genesis_chapter_001.md
-    genesis_chapter_002.md
-    ...
-  exodus/
-    exodus_chapter_001.md
-    ...
-  matthew/
-    matthew_chapter_001.md
-    ...
+raw/bible/
+  nkjv/                ← New King James Version
+    1_corinthians/
+      1_corinthians_chapter_001.md
+      ...
+  cuvs/                ← Chinese Union Version Simplified
+    歌_林_多_前_書/
+      歌_林_多_前_書_chapter_001.md
+      ...
 ```
 
 **Naming rules:**
-- Folder name: lowercase book name with underscores for multi-word books (e.g. `1_corinthians`, `1_thessalonians`, `song_of_solomon`)
+- Translation folder: `nkjv`, `cuvs`, etc.
+- Book folder: lowercase book name with underscores for multi-word books (e.g. `1_corinthians`, `1_thessalonians`) or original script for other languages.
 - File name: `{folder_name}_chapter_{NNN}.md` — chapter number **zero-padded to 3 digits**
-- Example: `D:\obsidian\bible\raw\1_corinthians\1_corinthians_chapter_001.md`
+- Example: `D:\obsidian\bible\raw\bible\nkjv\1_corinthians\1_corinthians_chapter_001.md`
+
+**Cross-Translation Mapping:**
+- The wiki uses the English book name (e.g., `1_corinthians`) as the primary identifier.
+- When ingesting or querying, agents should map between English slugs and translated folder names using the mapping file at `[[raw/bible/README.md]]`.
+
+### Articles and External Docs
+The `raw/articles/` folder contains supporting documents and articles.
+- These are treated as immutable source material.
+- When ingested into the wiki, they should be linked as sources in the frontmatter.
+- They can be used to create `analysis` or `overview` pages in the wiki.
 
 **Raw file format:**
 - NKJV translation

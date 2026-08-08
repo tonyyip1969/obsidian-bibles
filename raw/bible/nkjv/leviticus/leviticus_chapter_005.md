@@ -1,0 +1,47 @@
+### The Trespass Offering
+
+5 ‘If a person sins in hearing the utterance of an oath, and _is_ a witness, whether he has seen or known _of the matter_—if he does not tell _it_, he bears guilt.<p><sup>2</sup> ‘Or if a person touches any unclean thing, whether _it is_ the carcass of an unclean beast, or the carcass of unclean livestock, or the carcass of unclean creeping things, and he is unaware of it, he also shall be unclean and guilty. <p><sup>3</sup> Or if he touches human uncleanness—whatever uncleanness with which a man may be defiled, and he is unaware of it—when he realizes _it_, then he shall be guilty.<p><sup>4</sup> ‘Or if a person swears, speaking thoughtlessly with _his_ lips to do evil or to do good, whatever _it is_ that a man may pronounce by an oath, and he is unaware of it—when he realizes _it_, then he shall be guilty in any of these _matters_.<p><sup>5</sup> ‘And it shall be, when he is guilty in any of these _matters_, that he shall confess that he has sinned in that _thing;_ <p><sup>6</sup> and he shall bring his trespass offering to the Lord for his sin which he has committed, a female from the flock, a lamb or a kid of the goats as a sin offering. So the priest shall make atonement for him concerning his sin.<p><sup>7</sup> ‘If he is not able to bring a lamb, then he shall bring to the Lord, for his trespass which he has committed, two turtledoves or two young pigeons: one as a sin offering and the other as a burnt offering. <p><sup>8</sup> And he shall bring them to the priest, who shall offer _that_ which _is_ for the sin offering first, and wring off its head from its neck, but shall not divide _it_ completely. <p><sup>9</sup> Then he shall sprinkle _some_ of the blood of the sin offering on the side of the altar, and the rest of the blood shall be drained out at the base of the altar. It _is_ a sin offering. <p><sup>10</sup> And he shall offer the second _as_ a burnt offering according to the prescribed manner. So the priest shall make atonement on his behalf for his sin which he has committed, and it shall be forgiven him.<p><sup>11</sup> ‘But if he is not able to bring two turtledoves or two young pigeons, then he who sinned shall bring for his offering one-tenth of an ephah of fine flour as a sin offering. He shall put no oil on it, nor shall he put frankincense on it, for it _is_ a sin offering. <p><sup>12</sup> Then he shall bring it to the priest, and the priest shall take his handful of it as a memorial portion, and burn _it_ on the altar according to the offerings made by fire to the Lord. It _is_ a sin offering. <p><sup>13</sup> The priest shall make atonement for him, for his sin that he has committed in any of these matters; and it shall be forgiven him. _The rest_ shall be the priest’s as a grain offering.’ ”
+
+### Offerings with Restitution
+
+<p><sup>14</sup> Then the Lord spoke to Moses, saying: <p><sup>15</sup> “If a person commits a trespass, and sins unintentionally in regard to the holy things of the Lord, then he shall bring to the Lord as his trespass offering a ram without blemish from the flocks, with your valuation in shekels of silver according to the shekel of the sanctuary, as a trespass offering. <p><sup>16</sup> And he shall make restitution for the harm that he has done in regard to the holy thing, and shall add one-fifth to it and give it to the priest. So the priest shall make atonement for him with the ram of the trespass offering, and it shall be forgiven him.<p><sup>17</sup> “If a person sins, and commits any of these things which are forbidden to be done by the commandments of the Lord, though he does not know _it_, yet he is guilty and shall bear his iniquity. <p><sup>18</sup> And he shall bring to the priest a ram without blemish from the flock, with your valuation, as a trespass offering. So the priest shall make atonement for him regarding his ignorance in which he erred and did not know _it_, and it shall be forgiven him. <p><sup>19</sup> It is a trespass offering; he has certainly trespassed against the Lord.”
+
+#### Footnotes
+
+1.  [Leviticus 5:1](#en-NKJV-2832 "Go to Leviticus 5:1") _his iniquity_
+2.  [Leviticus 5:4](#en-NKJV-2835 "Go to Leviticus 5:4") _vows_
+3.  [Leviticus 5:8](#en-NKJV-2839 "Go to Leviticus 5:8") Lit. _apart_
+4.  [Leviticus 5:13](#en-NKJV-2844 "Go to Leviticus 5:13") _concerning his sin_
+5.  [Leviticus 5:17](#en-NKJV-2848 "Go to Leviticus 5:17") _punishment_
+
+#### Cross references
+
+1.  [Leviticus 5:1](#en-NKJV-2832 "Go to Leviticus 5:1") : [Prov. 29:24; \[Jer. 23:10\]](/passage/?search=Proverbs%2029%3A24%2CJeremiah%2023%3A10&version=NKJV)
+2.  [Leviticus 5:1](#en-NKJV-2832 "Go to Leviticus 5:1") : [Lev. 5:17; 7:18; 17:16; 19:8; 20:17; Num. 9:13](/passage/?search=Leviticus%205%3A17%2CLeviticus%207%3A18%2CLeviticus%2017%3A16%2CLeviticus%2019%3A8%2CLeviticus%2020%3A17%2CNumbers%209%3A13&version=NKJV)
+3.  [Leviticus 5:2](#en-NKJV-2833 "Go to Leviticus 5:2") : [Lev. 11:24, 28, 31, 39; Num. 19:11–16; Deut. 14:8](/passage/?search=Leviticus%2011%3A24%2CLeviticus%2011%3A28%2CLeviticus%2011%3A31%2CLeviticus%2011%3A39%2CNumbers%2019%3A11-Numbers%2019%3A16%2CDeuteronomy%2014%3A8&version=NKJV)
+4.  [Leviticus 5:2](#en-NKJV-2833 "Go to Leviticus 5:2") : [Lev. 5:17](/passage/?search=Leviticus%205%3A17&version=NKJV)
+5.  [Leviticus 5:3](#en-NKJV-2834 "Go to Leviticus 5:3") : [Lev. 5:12, 13, 15](/passage/?search=Leviticus%205%3A12%2CLeviticus%205%3A13%2CLeviticus%205%3A15&version=NKJV)
+6.  [Leviticus 5:4](#en-NKJV-2835 "Go to Leviticus 5:4") : [1 Sam. 25:22; Acts 23:12](/passage/?search=1%20Samuel%2025%3A22%2CActs%2023%3A12&version=NKJV)
+7.  [Leviticus 5:4](#en-NKJV-2835 "Go to Leviticus 5:4") : [\[Matt. 5:33–37\]; Mark 6:23; \[James 5:12\]](/passage/?search=Matthew%205%3A33-Matthew%205%3A37%2CMark%206%3A23%2CJames%205%3A12&version=NKJV)
+8.  [Leviticus 5:5](#en-NKJV-2836 "Go to Leviticus 5:5") : [Lev. 16:21; 26:40; Num. 5:7; Ezra 10:11, 12; Ps. 32:5; Prov. 28:13](/passage/?search=Leviticus%2016%3A21%2CLeviticus%2026%3A40%2CNumbers%205%3A7%2CEzra%2010%3A11%2CEzra%2010%3A12%2CPsalm%2032%3A5%2CProverbs%2028%3A13&version=NKJV)
+9.  [Leviticus 5:7](#en-NKJV-2838 "Go to Leviticus 5:7") : [Lev. 12:6, 8; 14:21](/passage/?search=Leviticus%2012%3A6%2CLeviticus%2012%3A8%2CLeviticus%2014%3A21&version=NKJV)
+10.  [Leviticus 5:7](#en-NKJV-2838 "Go to Leviticus 5:7") : [Lev. 1:14](/passage/?search=Leviticus%201%3A14&version=NKJV)
+11.  [Leviticus 5:8](#en-NKJV-2839 "Go to Leviticus 5:8") : [Lev. 1:15–17](/passage/?search=Leviticus%201%3A15-Leviticus%201%3A17&version=NKJV)
+12.  [Leviticus 5:9](#en-NKJV-2840 "Go to Leviticus 5:9") : [Lev. 4:7, 18, 30, 34](/passage/?search=Leviticus%204%3A7%2CLeviticus%204%3A18%2CLeviticus%204%3A30%2CLeviticus%204%3A34&version=NKJV)
+13.  [Leviticus 5:10](#en-NKJV-2841 "Go to Leviticus 5:10") : [Lev. 1:14–17](/passage/?search=Leviticus%201%3A14-Leviticus%201%3A17&version=NKJV)
+14.  [Leviticus 5:10](#en-NKJV-2841 "Go to Leviticus 5:10") : [Lev. 4:20, 26; 5:13, 16](/passage/?search=Leviticus%204%3A20%2CLeviticus%204%3A26%2CLeviticus%205%3A13%2CLeviticus%205%3A16&version=NKJV)
+15.  [Leviticus 5:11](#en-NKJV-2842 "Go to Leviticus 5:11") : [Lev. 14:21–32](/passage/?search=Leviticus%2014%3A21-Leviticus%2014%3A32&version=NKJV)
+16.  [Leviticus 5:11](#en-NKJV-2842 "Go to Leviticus 5:11") : [Lev. 2:1, 2; 6:15; Num. 5:15](/passage/?search=Leviticus%202%3A1%2CLeviticus%202%3A2%2CLeviticus%206%3A15%2CNumbers%205%3A15&version=NKJV)
+17.  [Leviticus 5:12](#en-NKJV-2843 "Go to Leviticus 5:12") : [Lev. 2:2](/passage/?search=Leviticus%202%3A2&version=NKJV)
+18.  [Leviticus 5:12](#en-NKJV-2843 "Go to Leviticus 5:12") : [Lev. 4:35](/passage/?search=Leviticus%204%3A35&version=NKJV)
+19.  [Leviticus 5:13](#en-NKJV-2844 "Go to Leviticus 5:13") : [Lev. 4:26](/passage/?search=Leviticus%204%3A26&version=NKJV)
+20.  [Leviticus 5:13](#en-NKJV-2844 "Go to Leviticus 5:13") : [Lev. 2:3; 6:17, 26](/passage/?search=Leviticus%202%3A3%2CLeviticus%206%3A17%2CLeviticus%206%3A26&version=NKJV)
+21.  [Leviticus 5:15](#en-NKJV-2846 "Go to Leviticus 5:15") : [Lev. 4:2; 22:14; Num. 5:5–8](/passage/?search=Leviticus%204%3A2%2CLeviticus%2022%3A14%2CNumbers%205%3A5-Numbers%205%3A8&version=NKJV)
+22.  [Leviticus 5:15](#en-NKJV-2846 "Go to Leviticus 5:15") : [Ezra 10:19](/passage/?search=Ezra%2010%3A19&version=NKJV)
+23.  [Leviticus 5:15](#en-NKJV-2846 "Go to Leviticus 5:15") : [Ex. 30:13; Lev. 27:25](/passage/?search=Exodus%2030%3A13%2CLeviticus%2027%3A25&version=NKJV)
+24.  [Leviticus 5:16](#en-NKJV-2847 "Go to Leviticus 5:16") : [Lev. 6:5; 22:14; 27:13, 15, 27, 31; Num. 5:7](/passage/?search=Leviticus%206%3A5%2CLeviticus%2022%3A14%2CLeviticus%2027%3A13%2CLeviticus%2027%3A15%2CLeviticus%2027%3A27%2CLeviticus%2027%3A31%2CNumbers%205%3A7&version=NKJV)
+25.  [Leviticus 5:16](#en-NKJV-2847 "Go to Leviticus 5:16") : [Lev. 4:26](/passage/?search=Leviticus%204%3A26&version=NKJV)
+26.  [Leviticus 5:17](#en-NKJV-2848 "Go to Leviticus 5:17") : [Lev. 4:2, 13, 22, 27](/passage/?search=Leviticus%204%3A2%2CLeviticus%204%3A13%2CLeviticus%204%3A22%2CLeviticus%204%3A27&version=NKJV)
+27.  [Leviticus 5:17](#en-NKJV-2848 "Go to Leviticus 5:17") : [Lev. 5:1, 2](/passage/?search=Leviticus%205%3A1%2CLeviticus%205%3A2&version=NKJV)
+28.  [Leviticus 5:18](#en-NKJV-2849 "Go to Leviticus 5:18") : [Lev. 5:15](/passage/?search=Leviticus%205%3A15&version=NKJV)
+29.  [Leviticus 5:19](#en-NKJV-2850 "Go to Leviticus 5:19") : [Ezra 10:2](/passage/?search=Ezra%2010%3A2&version=NKJV)

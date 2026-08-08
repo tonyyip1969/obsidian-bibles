@@ -1,0 +1,44 @@
+### Rahab Hides the Spies
+
+2 Now Joshua the son of Nun sent out two men from Acacia Grove to spy secretly, saying, “Go, view the land, especially Jericho.”So they went, and came to the house of a harlot named Rahab, and lodged there. <p><sup>2</sup> And it was told the king of Jericho, saying, “Behold, men have come here tonight from the children of Israel to search out the country.”<p><sup>3</sup> So the king of Jericho sent to Rahab, saying, “Bring out the men who have come to you, who have entered your house, for they have come to search out all the country.”<p><sup>4</sup> Then the woman took the two men and hid them. So she said, “Yes, the men came to me, but I did not know where they _were_ from. <p><sup>5</sup> And it happened as the gate was being shut, when it was dark, that the men went out. Where the men went I do not know; pursue them quickly, for you may overtake them.” <p><sup>6</sup> (But she had brought them up to the roof and hidden them with the stalks of flax, which she had laid in order on the roof.) <p><sup>7</sup> Then the men pursued them by the road to the Jordan, to the fords. And as soon as those who pursued them had gone out, they shut the gate.<p><sup>8</sup> Now before they lay down, she came up to them on the roof, <p><sup>9</sup> and said to the men: “I know that the Lord has given you the land, that the terror of you has fallen on us, and that all the inhabitants of the land are fainthearted because of you. <p><sup>10</sup> For we have heard how the Lord dried up the water of the Red Sea for you when you came out of Egypt, and what you did to the two kings of the Amorites who _were_ on the other side of the Jordan, Sihon and Og, whom you utterly destroyed. <p><sup>11</sup> And as soon as we heard _these things,_ our hearts melted; neither did there remain any more courage in anyone because of you, for the Lord your God, He _is_ God in heaven above and on earth beneath. <p><sup>12</sup> Now therefore, I beg you, swear to me by the Lord, since I have shown you kindness, that you also will show kindness to my father’s house, and give me a true token, <p><sup>13</sup> and spare my father, my mother, my brothers, my sisters, and all that they have, and deliver our lives from death.”<p><sup>14</sup> So the men answered her, “Our lives for yours, if none of you tell this business of ours. And it shall be, when the Lord has given us the land, that we will deal kindly and truly with you.”<p><sup>15</sup> Then she let them down by a rope through the window, for her house _was_ on the city wall; she dwelt on the wall. <p><sup>16</sup> And she said to them, “Get to the mountain, lest the pursuers meet you. Hide there three days, until the pursuers have returned. Afterward you may go your way.”<p><sup>17</sup> So the men said to her: “We _will be_ blameless of this oath of yours which you have made us swear, <p><sup>18</sup> unless, _when_ we come into the land, you bind this line of scarlet cord in the window through which you let us down, and unless you bring your father, your mother, your brothers, and all your father’s household to your own home. <p><sup>19</sup> So it shall be _that_ whoever goes outside the doors of your house into the street, his blood _shall be_ on his own head, and we _will be_ guiltless. And whoever is with you in the house, his blood _shall be_ on our head if a hand is laid on him. <p><sup>20</sup> And if you tell this business of ours, then we will be free from your oath which you made us swear.”<p><sup>21</sup> Then she said, “According to your words, so _be_ it.” And she sent them away, and they departed. And she bound the scarlet cord in the window.<p><sup>22</sup> They departed and went to the mountain, and stayed there three days until the pursuers returned. The pursuers sought _them_ all along the way, but did not find _them._ <p><sup>23</sup> So the two men returned, descended from the mountain, and crossed over; and they came to Joshua the son of Nun, and told him all that had befallen them. <p><sup>24</sup> And they said to Joshua, “Truly the Lord has delivered all the land into our hands, for indeed all the inhabitants of the country are fainthearted because of us.”
+
+#### Footnotes
+
+1.  [Joshua 2:1](#en-NKJV-5871 "Go to Joshua 2:1") Heb. _Shittim_
+2.  [Joshua 2:1](#en-NKJV-5871 "Go to Joshua 2:1") Lit. _lay down_
+3.  [Joshua 2:12](#en-NKJV-5882 "Go to Joshua 2:12") _a pledge of truth_
+4.  [Joshua 2:17](#en-NKJV-5887 "Go to Joshua 2:17") _free from obligation to this oath_
+5.  [Joshua 2:18](#en-NKJV-5888 "Go to Joshua 2:18") Lit. _gather_
+6.  [Joshua 2:19](#en-NKJV-5889 "Go to Joshua 2:19") _free from obligation_
+7.  [Joshua 2:19](#en-NKJV-5889 "Go to Joshua 2:19") _guilt of bloodshed_
+8.  [Joshua 2:20](#en-NKJV-5890 "Go to Joshua 2:20") _free from obligation to_
+
+#### Cross references
+
+1.  [Joshua 2:1](#en-NKJV-5871 "Go to Joshua 2:1") : [Heb. 11:31](/passage/?search=Hebrews%2011%3A31&version=NKJV)
+2.  [Joshua 2:1](#en-NKJV-5871 "Go to Joshua 2:1") : [Num. 25:1; Josh. 3:1](/passage/?search=Numbers%2025%3A1%2CJoshua%203%3A1&version=NKJV)
+3.  [Joshua 2:1](#en-NKJV-5871 "Go to Joshua 2:1") : [Heb. 11:31; James 2:25](/passage/?search=Hebrews%2011%3A31%2CJames%202%3A25&version=NKJV)
+4.  [Joshua 2:1](#en-NKJV-5871 "Go to Joshua 2:1") : [Matt. 1:5](/passage/?search=Matthew%201%3A5&version=NKJV)
+5.  [Joshua 2:2](#en-NKJV-5872 "Go to Joshua 2:2") : [Josh. 2:22](/passage/?search=Joshua%202%3A22&version=NKJV)
+6.  [Joshua 2:4](#en-NKJV-5874 "Go to Joshua 2:4") : [2 Sam. 17:19, 20](/passage/?search=2%20Samuel%2017%3A19%2C2%20Samuel%2017%3A20&version=NKJV)
+7.  [Joshua 2:6](#en-NKJV-5876 "Go to Joshua 2:6") : [Ex. 1:17; 2 Sam. 17:19](/passage/?search=Exodus%201%3A17%2C2%20Samuel%2017%3A19&version=NKJV)
+8.  [Joshua 2:9](#en-NKJV-5879 "Go to Joshua 2:9") : [Deut. 1:8](/passage/?search=Deuteronomy%201%3A8&version=NKJV)
+9.  [Joshua 2:9](#en-NKJV-5879 "Go to Joshua 2:9") : [Gen. 35:5; Ex. 23:27; Deut. 2:25; 11:25; Josh. 9:9, 10](/passage/?search=Genesis%2035%3A5%2CExodus%2023%3A27%2CDeuteronomy%202%3A25%2CDeuteronomy%2011%3A25%2CJoshua%209%3A9%2CJoshua%209%3A10&version=NKJV)
+10.  [Joshua 2:9](#en-NKJV-5879 "Go to Joshua 2:9") : [Ex. 15:15; Josh. 5:1](/passage/?search=Exodus%2015%3A15%2CJoshua%205%3A1&version=NKJV)
+11.  [Joshua 2:10](#en-NKJV-5880 "Go to Joshua 2:10") : [Ex. 14:21; Josh. 4:23](/passage/?search=Exodus%2014%3A21%2CJoshua%204%3A23&version=NKJV)
+12.  [Joshua 2:10](#en-NKJV-5880 "Go to Joshua 2:10") : [Num. 21:21–35](/passage/?search=Numbers%2021%3A21-Numbers%2021%3A35&version=NKJV)
+13.  [Joshua 2:10](#en-NKJV-5880 "Go to Joshua 2:10") : [Deut. 20:17; Josh. 6:21](/passage/?search=Deuteronomy%2020%3A17%2CJoshua%206%3A21&version=NKJV)
+14.  [Joshua 2:11](#en-NKJV-5881 "Go to Joshua 2:11") : [Ex. 15:14, 15](/passage/?search=Exodus%2015%3A14%2CExodus%2015%3A15&version=NKJV)
+15.  [Joshua 2:11](#en-NKJV-5881 "Go to Joshua 2:11") : [Josh. 5:1; 7:5; Ps. 22:14; Is. 13:7](/passage/?search=Joshua%205%3A1%2CJoshua%207%3A5%2CPsalm%2022%3A14%2CIsaiah%2013%3A7&version=NKJV)
+16.  [Joshua 2:11](#en-NKJV-5881 "Go to Joshua 2:11") : [Deut. 4:39](/passage/?search=Deuteronomy%204%3A39&version=NKJV)
+17.  [Joshua 2:12](#en-NKJV-5882 "Go to Joshua 2:12") : [1 Sam. 20:14, 15, 17](/passage/?search=1%20Samuel%2020%3A14%2C1%20Samuel%2020%3A15%2C1%20Samuel%2020%3A17&version=NKJV)
+18.  [Joshua 2:12](#en-NKJV-5882 "Go to Joshua 2:12") : [1 Tim. 5:8](/passage/?search=1%20Timothy%205%3A8&version=NKJV)
+19.  [Joshua 2:12](#en-NKJV-5882 "Go to Joshua 2:12") : [Ex. 12:13; Josh. 2:18](/passage/?search=Exodus%2012%3A13%2CJoshua%202%3A18&version=NKJV)
+20.  [Joshua 2:13](#en-NKJV-5883 "Go to Joshua 2:13") : [Josh. 6:23–25](/passage/?search=Joshua%206%3A23-Joshua%206%3A25&version=NKJV)
+21.  [Joshua 2:14](#en-NKJV-5884 "Go to Joshua 2:14") : [Gen. 47:29; Judg. 1:24; \[Matt. 5:7\]](/passage/?search=Genesis%2047%3A29%2CJudges%201%3A24%2CMatthew%205%3A7&version=NKJV)
+22.  [Joshua 2:15](#en-NKJV-5885 "Go to Joshua 2:15") : [Acts 9:25](/passage/?search=Acts%209%3A25&version=NKJV)
+23.  [Joshua 2:17](#en-NKJV-5887 "Go to Joshua 2:17") : [Ex. 20:7](/passage/?search=Exodus%2020%3A7&version=NKJV)
+24.  [Joshua 2:18](#en-NKJV-5888 "Go to Joshua 2:18") : [Josh. 2:12](/passage/?search=Joshua%202%3A12&version=NKJV)
+25.  [Joshua 2:18](#en-NKJV-5888 "Go to Joshua 2:18") : [Josh. 6:23](/passage/?search=Joshua%206%3A23&version=NKJV)
+26.  [Joshua 2:19](#en-NKJV-5889 "Go to Joshua 2:19") : [1 Kin. 2:32; Matt. 27:25](/passage/?search=1%20Kings%202%3A32%2CMatthew%2027%3A25&version=NKJV)
+27.  [Joshua 2:24](#en-NKJV-5894 "Go to Joshua 2:24") : [Ex. 23:31; Josh. 6:2; 21:44](/passage/?search=Exodus%2023%3A31%2CJoshua%206%3A2%2CJoshua%2021%3A44&version=NKJV)

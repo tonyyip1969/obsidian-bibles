@@ -1,0 +1,59 @@
+### The Tabernacle Erected and Arranged
+
+40 Then the Lord spoke to Moses, saying: <p><sup>2</sup> “On the first day of the first month you shall set up the tabernacle of the tent of meeting. <p><sup>3</sup> You shall put in it the ark of the Testimony, and partition off the ark with the veil. <p><sup>4</sup> You shall bring in the table and arrange the things that are to be set in order on it; and you shall bring in the lampstand and light its lamps. <p><sup>5</sup> You shall also set the altar of gold for the incense before the ark of the Testimony, and put up the screen for the door of the tabernacle. <p><sup>6</sup> Then you shall set the altar of the burnt offering before the door of the tabernacle of the tent of meeting. <p><sup>7</sup> And you shall set the laver between the tabernacle of meeting and the altar, and put water in it. <p><sup>8</sup> You shall set up the court all around, and hang up the screen at the court gate.<p><sup>9</sup> “And you shall take the anointing oil, and anoint the tabernacle and all that _is_ in it; and you shall hallow it and all its utensils, and it shall be holy. <p><sup>10</sup> You shall anoint the altar of the burnt offering and all its utensils, and consecrate the altar. The altar shall be most holy. <p><sup>11</sup> And you shall anoint the laver and its base, and consecrate it.<p><sup>12</sup> “Then you shall bring Aaron and his sons to the door of the tabernacle of meeting and wash them with water. <p><sup>13</sup> You shall put the holy garments on Aaron, and anoint him and consecrate him, that he may minister to Me as priest. <p><sup>14</sup> And you shall bring his sons and clothe them with tunics. <p><sup>15</sup> You shall anoint them, as you anointed their father, that they may minister to Me as priests; for their anointing shall surely be an everlasting priesthood throughout their generations.”<p><sup>16</sup> Thus Moses did; according to all that the Lord had commanded him, so he did.<p><sup>17</sup> And it came to pass in the first month of the second year, on the first _day_ of the month, _that_ the tabernacle was raised up. <p><sup>18</sup> So Moses raised up the tabernacle, fastened its sockets, set up its boards, put in its bars, and raised up its pillars. <p><sup>19</sup> And he spread out the tent over the tabernacle and put the covering of the tent on top of it, as the Lord had commanded Moses. <p><sup>20</sup> He took the Testimony and put _it_ into the ark, inserted the poles through the rings of the ark, and put the mercy seat on top of the ark. <p><sup>21</sup> And he brought the ark into the tabernacle, hung up the veil of the covering, and partitioned off the ark of the Testimony, as the Lord had commanded Moses.<p><sup>22</sup> He put the table in the tabernacle of meeting, on the north side of the tabernacle, outside the veil; <p><sup>23</sup> and he set the bread in order upon it before the Lord, as the Lord had commanded Moses. <p><sup>24</sup> He put the lampstand in the tabernacle of meeting, across from the table, on the south side of the tabernacle; <p><sup>25</sup> and he lit the lamps before the Lord, as the Lord had commanded Moses. <p><sup>26</sup> He put the gold altar in the tabernacle of meeting in front of the veil; <p><sup>27</sup> and he burned sweet incense on it, as the Lord had commanded Moses. <p><sup>28</sup> He hung up the screen _at_ the door of the tabernacle. <p><sup>29</sup> And he put the altar of burnt offering _before_ the door of the tabernacle of the tent of meeting, and offered upon it the burnt offering and the grain offering, as the Lord had commanded Moses. <p><sup>30</sup> He set the laver between the tabernacle of meeting and the altar, and put water there for washing; <p><sup>31</sup> and Moses, Aaron, and his sons would wash their hands and their feet _with water_ from it. <p><sup>32</sup> Whenever they went into the tabernacle of meeting, and when they came near the altar, they washed, as the Lord had commanded Moses. <p><sup>33</sup> And he raised up the court all around the tabernacle and the altar, and hung up the screen of the court gate. So Moses finished the work.
+
+### The Cloud and the Glory
+
+<p><sup>34</sup> Then the cloud covered the tabernacle of meeting, and the glory of the Lord filled the tabernacle. <p><sup>35</sup> And Moses was not able to enter the tabernacle of meeting, because the cloud rested above it, and the glory of the Lord filled the tabernacle. <p><sup>36</sup> Whenever the cloud was taken up from above the tabernacle, the children of Israel would go onward in all their journeys. <p><sup>37</sup> But if the cloud was not taken up, then they did not journey till the day that it was taken up. <p><sup>38</sup> For the cloud of the Lord _was_ above the tabernacle by day, and fire was over it by night, in the sight of all the house of Israel, throughout all their journeys.
+
+#### Footnotes
+
+1.  [Exodus 40:3](#en-NKJV-2711 "Go to Exodus 40:3") _screen_
+2.  [Exodus 40:4](#en-NKJV-2712 "Go to Exodus 40:4") _set up_
+3.  [Exodus 40:17](#en-NKJV-2725 "Go to Exodus 40:17") _erected_
+4.  [Exodus 40:36](#en-NKJV-2744 "Go to Exodus 40:36") _journey_
+
+#### Cross references
+
+1.  [Exodus 40:1](#en-NKJV-2709 "Go to Exodus 40:1") : [Ex. 25:1—31:18](/passage/?search=Exodus%2025-Exodus%2031&version=NKJV)
+2.  [Exodus 40:2](#en-NKJV-2710 "Go to Exodus 40:2") : [Ex. 12:2; 13:4](/passage/?search=Exodus%2012%3A2%2CExodus%2013%3A4&version=NKJV)
+3.  [Exodus 40:2](#en-NKJV-2710 "Go to Exodus 40:2") : [Ex. 26:1, 30; 40:17](/passage/?search=Exodus%2026%3A1%2CExodus%2026%3A30%2CExodus%2040%3A17&version=NKJV)
+4.  [Exodus 40:3](#en-NKJV-2711 "Go to Exodus 40:3") : [Ex. 26:33; 40:21; Lev. 16:2; Num. 4:5](/passage/?search=Exodus%2026%3A33%2CExodus%2040%3A21%2CLeviticus%2016%3A2%2CNumbers%204%3A5&version=NKJV)
+5.  [Exodus 40:4](#en-NKJV-2712 "Go to Exodus 40:4") : [Ex. 26:35; 40:22](/passage/?search=Exodus%2026%3A35%2CExodus%2040%3A22&version=NKJV)
+6.  [Exodus 40:4](#en-NKJV-2712 "Go to Exodus 40:4") : [Ex. 25:30; 40:23](/passage/?search=Exodus%2025%3A30%2CExodus%2040%3A23&version=NKJV)
+7.  [Exodus 40:4](#en-NKJV-2712 "Go to Exodus 40:4") : [Ex. 40:24, 25](/passage/?search=Exodus%2040%3A24%2CExodus%2040%3A25&version=NKJV)
+8.  [Exodus 40:5](#en-NKJV-2713 "Go to Exodus 40:5") : [Ex. 40:26](/passage/?search=Exodus%2040%3A26&version=NKJV)
+9.  [Exodus 40:6](#en-NKJV-2714 "Go to Exodus 40:6") : [Ex. 39:39](/passage/?search=Exodus%2039%3A39&version=NKJV)
+10.  [Exodus 40:7](#en-NKJV-2715 "Go to Exodus 40:7") : [Ex. 30:18; 40:30](/passage/?search=Exodus%2030%3A18%2CExodus%2040%3A30&version=NKJV)
+11.  [Exodus 40:9](#en-NKJV-2717 "Go to Exodus 40:9") : [Ex. 30:26; Lev. 8:10](/passage/?search=Exodus%2030%3A26%2CLeviticus%208%3A10&version=NKJV)
+12.  [Exodus 40:10](#en-NKJV-2718 "Go to Exodus 40:10") : [Ex. 30:26–30](/passage/?search=Exodus%2030%3A26-Exodus%2030%3A30&version=NKJV)
+13.  [Exodus 40:10](#en-NKJV-2718 "Go to Exodus 40:10") : [Ex. 29:36, 37](/passage/?search=Exodus%2029%3A36%2CExodus%2029%3A37&version=NKJV)
+14.  [Exodus 40:12](#en-NKJV-2720 "Go to Exodus 40:12") : [Ex. 29:4–9; Lev. 8:1–13](/passage/?search=Exodus%2029%3A4-Exodus%2029%3A9%2CLeviticus%208%3A1-Leviticus%208%3A13&version=NKJV)
+15.  [Exodus 40:13](#en-NKJV-2721 "Go to Exodus 40:13") : [Ex. 29:5; 39:1, 41](/passage/?search=Exodus%2029%3A5%2CExodus%2039%3A1%2CExodus%2039%3A41&version=NKJV)
+16.  [Exodus 40:13](#en-NKJV-2721 "Go to Exodus 40:13") : [\[Ex. 28:41\]; Lev. 8:12](/passage/?search=Exodus%2028%3A41%2CLeviticus%208%3A12&version=NKJV)
+17.  [Exodus 40:15](#en-NKJV-2723 "Go to Exodus 40:15") : [Ex. 29:9; Num. 25:13](/passage/?search=Exodus%2029%3A9%2CNumbers%2025%3A13&version=NKJV)
+18.  [Exodus 40:17](#en-NKJV-2725 "Go to Exodus 40:17") : [Ex. 40:2; Num. 7:1](/passage/?search=Exodus%2040%3A2%2CNumbers%207%3A1&version=NKJV)
+19.  [Exodus 40:20](#en-NKJV-2728 "Go to Exodus 40:20") : [Ex. 25:16; Deut. 10:5; 1 Kin. 8:9; 2 Chr. 5:10; Heb. 9:4](/passage/?search=Exodus%2025%3A16%2CDeuteronomy%2010%3A5%2C1%20Kings%208%3A9%2C2%20Chronicles%205%3A10%2CHebrews%209%3A4&version=NKJV)
+20.  [Exodus 40:21](#en-NKJV-2729 "Go to Exodus 40:21") : [Ex. 26:33](/passage/?search=Exodus%2026%3A33&version=NKJV)
+21.  [Exodus 40:22](#en-NKJV-2730 "Go to Exodus 40:22") : [Ex. 26:35](/passage/?search=Exodus%2026%3A35&version=NKJV)
+22.  [Exodus 40:23](#en-NKJV-2731 "Go to Exodus 40:23") : [Ex. 40:4; Lev. 24:5, 6](/passage/?search=Exodus%2040%3A4%2CLeviticus%2024%3A5%2CLeviticus%2024%3A6&version=NKJV)
+23.  [Exodus 40:24](#en-NKJV-2732 "Go to Exodus 40:24") : [Ex. 26:35](/passage/?search=Exodus%2026%3A35&version=NKJV)
+24.  [Exodus 40:25](#en-NKJV-2733 "Go to Exodus 40:25") : [Ex. 25:37; 30:7, 8; 40:4; Lev. 24:3, 4](/passage/?search=Exodus%2025%3A37%2CExodus%2030%3A7%2CExodus%2030%3A8%2CExodus%2040%3A4%2CLeviticus%2024%3A3%2CLeviticus%2024%3A4&version=NKJV)
+25.  [Exodus 40:26](#en-NKJV-2734 "Go to Exodus 40:26") : [Ex. 30:1, 6; 40:5](/passage/?search=Exodus%2030%3A1%2CExodus%2030%3A6%2CExodus%2040%3A5&version=NKJV)
+26.  [Exodus 40:27](#en-NKJV-2735 "Go to Exodus 40:27") : [Ex. 30:7](/passage/?search=Exodus%2030%3A7&version=NKJV)
+27.  [Exodus 40:28](#en-NKJV-2736 "Go to Exodus 40:28") : [Ex. 26:36; 40:5](/passage/?search=Exodus%2026%3A36%2CExodus%2040%3A5&version=NKJV)
+28.  [Exodus 40:29](#en-NKJV-2737 "Go to Exodus 40:29") : [Ex. 40:6](/passage/?search=Exodus%2040%3A6&version=NKJV)
+29.  [Exodus 40:29](#en-NKJV-2737 "Go to Exodus 40:29") : [Ex. 29:38–42](/passage/?search=Exodus%2029%3A38-Exodus%2029%3A42&version=NKJV)
+30.  [Exodus 40:30](#en-NKJV-2738 "Go to Exodus 40:30") : [Ex. 30:18; 40:7](/passage/?search=Exodus%2030%3A18%2CExodus%2040%3A7&version=NKJV)
+31.  [Exodus 40:31](#en-NKJV-2739 "Go to Exodus 40:31") : [Ex. 30:19, 20; John 13:8](/passage/?search=Exodus%2030%3A19%2CExodus%2030%3A20%2CJohn%2013%3A8&version=NKJV)
+32.  [Exodus 40:32](#en-NKJV-2740 "Go to Exodus 40:32") : [Ex. 30:19](/passage/?search=Exodus%2030%3A19&version=NKJV)
+33.  [Exodus 40:33](#en-NKJV-2741 "Go to Exodus 40:33") : [Ex. 27:9–18; 40:8](/passage/?search=Exodus%2027%3A9-Exodus%2027%3A18%2CExodus%2040%3A8&version=NKJV)
+34.  [Exodus 40:33](#en-NKJV-2741 "Go to Exodus 40:33") : [\[Heb. 3:2–5\]](/passage/?search=Hebrews%203%3A2-Hebrews%203%3A5&version=NKJV)
+35.  [Exodus 40:34](#en-NKJV-2742 "Go to Exodus 40:34") : [Ex. 13:21, 22; Num. 9:15–23](/passage/?search=Exodus%2013%3A21%2CExodus%2013%3A22%2CNumbers%209%3A15-Numbers%209%3A23&version=NKJV)
+36.  [Exodus 40:34](#en-NKJV-2742 "Go to Exodus 40:34") : [Ex. 29:43; Lev. 16:2; Num. 9:15; 2 Chr. 5:13; Is. 6:4](/passage/?search=Exodus%2029%3A43%2CLeviticus%2016%3A2%2CNumbers%209%3A15%2C2%20Chronicles%205%3A13%2CIsaiah%206%3A4&version=NKJV)
+37.  [Exodus 40:34](#en-NKJV-2742 "Go to Exodus 40:34") : [1 Kin. 8:10, 11](/passage/?search=1%20Kings%208%3A10%2C1%20Kings%208%3A11&version=NKJV)
+38.  [Exodus 40:34](#en-NKJV-2742 "Go to Exodus 40:34") : [Lev. 9:6, 23](/passage/?search=Leviticus%209%3A6%2CLeviticus%209%3A23&version=NKJV)
+39.  [Exodus 40:35](#en-NKJV-2743 "Go to Exodus 40:35") : [\[Lev. 16:2\]; 1 Kin. 8:11; 2 Chr. 5:13, 14](/passage/?search=Leviticus%2016%3A2%2C1%20Kings%208%3A11%2C2%20Chronicles%205%3A13%2C2%20Chronicles%205%3A14&version=NKJV)
+40.  [Exodus 40:36](#en-NKJV-2744 "Go to Exodus 40:36") : [Ex. 13:21, 22; Num. 9:17; Neh. 9:19](/passage/?search=Exodus%2013%3A21%2CExodus%2013%3A22%2CNumbers%209%3A17%2CNehemiah%209%3A19&version=NKJV)
+41.  [Exodus 40:37](#en-NKJV-2745 "Go to Exodus 40:37") : [Num. 9:19–22](/passage/?search=Numbers%209%3A19-Numbers%209%3A22&version=NKJV)
+42.  [Exodus 40:38](#en-NKJV-2746 "Go to Exodus 40:38") : [Ex. 13:21; Num. 9:15; Ps. 78:14; Is. 4:5](/passage/?search=Exodus%2013%3A21%2CNumbers%209%3A15%2CPsalm%2078%3A14%2CIsaiah%204%3A5&version=NKJV)

@@ -1,0 +1,27 @@
+### Jeremiah Taken to Egypt
+
+43 Now it happened, when Jeremiah had stopped speaking to all the people all the words of the Lord their God, for which the Lord their God had sent him to them, all these words, <p><sup>2</sup> that Azariah the son of Hoshaiah, Johanan the son of Kareah, and all the proud men spoke, saying to Jeremiah, “You speak falsely! The Lord our God has not sent you to say, ‘Do not go to Egypt to dwell there.’ <p><sup>3</sup> But Baruch the son of Neriah has set you against us, to deliver us into the hand of the Chaldeans, that they may put us to death or carry us away captive to Babylon.” <p><sup>4</sup> So Johanan the son of Kareah, all the captains of the forces, and all the people would not obey the voice of the Lord, to remain in the land of Judah. <p><sup>5</sup> But Johanan the son of Kareah and all the captains of the forces took all the remnant of Judah who had returned to dwell in the land of Judah, from all nations where they had been driven— <p><sup>6</sup> men, women, children, the king’s daughters, and every person whom Nebuzaradan the captain of the guard had left with Gedaliah the son of Ahikam, the son of Shaphan, and Jeremiah the prophet and Baruch the son of Neriah. <p><sup>7</sup> So they went to the land of Egypt, for they did not obey the voice of the Lord. And they went as far as Tahpanhes.<p><sup>8</sup> Then the word of the Lord came to Jeremiah in Tahpanhes, saying, <p><sup>9</sup> “Take large stones in your hand, and hide them in the sight of the men of Judah, in the clay in the brick courtyard which _is_ at the entrance to Pharaoh’s house in Tahpanhes; <p><sup>10</sup> and say to them, ‘Thus says the Lord of hosts, the God of Israel: “Behold, I will send and bring Nebuchadnezzar the king of Babylon, My servant, and will set his throne above these stones that I have hidden. And he will spread his royal pavilion over them. <p><sup>11</sup> When he comes, he shall strike the land of Egypt _and deliver_ to death _those appointed_ for death, and to captivity _those appointed_ for captivity, and to the sword _those appointed_ for the sword. <p><sup>12</sup> I will kindle a fire in the houses of the gods of Egypt, and he shall burn them and carry them away captive. And he shall array himself with the land of Egypt, as a shepherd puts on his garment, and he shall go out from there in peace. <p><sup>13</sup> He shall also break the _sacred_ pillars of Beth Shemesh that _are_ in the land of Egypt; and the houses of the gods of the Egyptians he shall burn with fire.” ’ ”
+
+#### Footnotes
+
+1.  [Jeremiah 43:3](#en-NKJV-20001 "Go to Jeremiah 43:3") Or _incited_
+2.  [Jeremiah 43:9](#en-NKJV-20007 "Go to Jeremiah 43:9") Or _mortar_
+3.  [Jeremiah 43:12](#en-NKJV-20010 "Go to Jeremiah 43:12") So with MT, Tg.; LXX, Syr., Vg. _He_
+4.  [Jeremiah 43:13](#en-NKJV-20011 "Go to Jeremiah 43:13") Lit. _House of the Sun,_ ancient On, later called Heliopolis
+
+#### Cross references
+
+1.  [Jeremiah 43:1](#en-NKJV-19999 "Go to Jeremiah 43:1") : [Jer. 42:9–18](/passage/?search=Jeremiah%2042%3A9-Jeremiah%2042%3A18&version=NKJV)
+2.  [Jeremiah 43:2](#en-NKJV-20000 "Go to Jeremiah 43:2") : [Jer. 42:1](/passage/?search=Jeremiah%2042%3A1&version=NKJV)
+3.  [Jeremiah 43:3](#en-NKJV-20001 "Go to Jeremiah 43:3") : [Jer. 36:4; 45:1](/passage/?search=Jeremiah%2036%3A4%2CJeremiah%2045%3A1&version=NKJV)
+4.  [Jeremiah 43:4](#en-NKJV-20002 "Go to Jeremiah 43:4") : [2 Kin. 25:26](/passage/?search=2%20Kings%2025%3A26&version=NKJV)
+5.  [Jeremiah 43:5](#en-NKJV-20003 "Go to Jeremiah 43:5") : [Jer. 40:11, 12](/passage/?search=Jeremiah%2040%3A11%2CJeremiah%2040%3A12&version=NKJV)
+6.  [Jeremiah 43:6](#en-NKJV-20004 "Go to Jeremiah 43:6") : [Jer. 41:10](/passage/?search=Jeremiah%2041%3A10&version=NKJV)
+7.  [Jeremiah 43:6](#en-NKJV-20004 "Go to Jeremiah 43:6") : [Jer. 39:10; 40:7](/passage/?search=Jeremiah%2039%3A10%2CJeremiah%2040%3A7&version=NKJV)
+8.  [Jeremiah 43:7](#en-NKJV-20005 "Go to Jeremiah 43:7") : [Jer. 42:19](/passage/?search=Jeremiah%2042%3A19&version=NKJV)
+9.  [Jeremiah 43:7](#en-NKJV-20005 "Go to Jeremiah 43:7") : [Jer. 2:16; 44:1](/passage/?search=Jeremiah%202%3A16%2CJeremiah%2044%3A1&version=NKJV)
+10.  [Jeremiah 43:8](#en-NKJV-20006 "Go to Jeremiah 43:8") : [Jer. 44:1–30](/passage/?search=Jeremiah%2044&version=NKJV)
+11.  [Jeremiah 43:10](#en-NKJV-20008 "Go to Jeremiah 43:10") : [Jer. 25:9; 27:6; Ezek. 29:18, 20](/passage/?search=Jeremiah%2025%3A9%2CJeremiah%2027%3A6%2CEzekiel%2029%3A18%2CEzekiel%2029%3A20&version=NKJV)
+12.  [Jeremiah 43:11](#en-NKJV-20009 "Go to Jeremiah 43:11") : [Is. 19:1–25; Jer. 25:15–19; 44:13; 46:1, 2, 13–26; Ezek. 29:19, 20](/passage/?search=Isaiah%2019%2CJeremiah%2025%3A15-Jeremiah%2025%3A19%2CJeremiah%2044%3A13%2CJeremiah%2046%3A1%2CJeremiah%2046%3A2%2CJeremiah%2046%3A13-Jeremiah%2046%3A26%2CEzekiel%2029%3A19%2CEzekiel%2029%3A20&version=NKJV)
+13.  [Jeremiah 43:11](#en-NKJV-20009 "Go to Jeremiah 43:11") : [Jer. 15:2; Zech. 11:9](/passage/?search=Jeremiah%2015%3A2%2CZechariah%2011%3A9&version=NKJV)
+14.  [Jeremiah 43:12](#en-NKJV-20010 "Go to Jeremiah 43:12") : [Ex. 12:12; Is. 19:1; Jer. 46:25; Ezek. 30:13](/passage/?search=Exodus%2012%3A12%2CIsaiah%2019%3A1%2CJeremiah%2046%3A25%2CEzekiel%2030%3A13&version=NKJV)

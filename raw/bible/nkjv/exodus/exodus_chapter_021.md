@@ -1,0 +1,49 @@
+### The Law Concerning Servants
+
+21 “Now these _are_ the judgments which you shall set before them: <p><sup>2</sup> If you buy a Hebrew servant, he shall serve six years; and in the seventh he shall go out free and pay nothing. <p><sup>3</sup> If he comes in by himself, he shall go out by himself; if he _comes in_ married, then his wife shall go out with him. <p><sup>4</sup> If his master has given him a wife, and she has borne him sons or daughters, the wife and her children shall be her master’s, and he shall go out by himself. <p><sup>5</sup> But if the servant plainly says, ‘I love my master, my wife, and my children; I will not go out free,’ <p><sup>6</sup> then his master shall bring him to the judges. He shall also bring him to the door, or to the doorpost, and his master shall pierce his ear with an awl; and he shall serve him forever.<p><sup>7</sup> “And if a man sells his daughter to be a female slave, she shall not go out as the male slaves do. <p><sup>8</sup> If she does not please her master, who has betrothed her to himself, then he shall let her be redeemed. He shall have no right to sell her to a foreign people, since he has dealt deceitfully with her. <p><sup>9</sup> And if he has betrothed her to his son, he shall deal with her according to the custom of daughters. <p><sup>10</sup> If he takes another _wife,_ he shall not diminish her food, her clothing, and her marriage rights. <p><sup>11</sup> And if he does not do these three for her, then she shall go out free, without _paying_ money.
+
+### The Law Concerning Violence
+
+<p><sup>12</sup> “He who strikes a man so that he dies shall surely be put to death. <p><sup>13</sup> However, if he did not lie in wait, but God delivered _him_ into his hand, then I will appoint for you a place where he may flee.<p><sup>14</sup> “But if a man acts with premeditation against his neighbor, to kill him by treachery, you shall take him from My altar, that he may die.<p><sup>15</sup> “And he who strikes his father or his mother shall surely be put to death.<p><sup>16</sup> “He who kidnaps a man and sells him, or if he is found in his hand, shall surely be put to death.<p><sup>17</sup> “And he who curses his father or his mother shall surely be put to death.<p><sup>18</sup> “If men contend with each other, and one strikes the other with a stone or with _his_ fist, and he does not die but is confined to _his_ bed, <p><sup>19</sup> if he rises again and walks about outside with his staff, then he who struck _him_ shall be acquitted. He shall only pay _for_ the loss of his time, and shall provide _for him_ to be thoroughly healed.<p><sup>20</sup> “And if a man beats his male or female servant with a rod, so that he dies under his hand, he shall surely be punished. <p><sup>21</sup> Notwithstanding, if he remains alive a day or two, he shall not be punished; for he _is_ his property.<p><sup>22</sup> “If men fight, and hurt a woman with child, so that she gives birth prematurely, yet no harm follows, he shall surely be punished accordingly as the woman’s husband imposes on him; and he shall pay as the judges _determine._ <p><sup>23</sup> But if _any_ harm follows, then you shall give life for life, <p><sup>24</sup> eye for eye, tooth for tooth, hand for hand, foot for foot, <p><sup>25</sup> burn for burn, wound for wound, stripe for stripe.<p><sup>26</sup> “If a man strikes the eye of his male or female servant, and destroys it, he shall let him go free for the sake of his eye. <p><sup>27</sup> And if he knocks out the tooth of his male or female servant, he shall let him go free for the sake of his tooth.
+
+### Animal Control Laws
+
+<p><sup>28</sup> “If an ox gores a man or a woman to death, then the ox shall surely be stoned, and its flesh shall not be eaten; but the owner of the ox _shall be_ acquitted. <p><sup>29</sup> But if the ox tended to thrust with its horn in times past, and it has been made known to his owner, and he has not kept it confined, so that it has killed a man or a woman, the ox shall be stoned and its owner also shall be put to death. <p><sup>30</sup> If there is imposed on him a sum of money, then he shall pay to redeem his life, whatever is imposed on him. <p><sup>31</sup> Whether it has gored a son or gored a daughter, according to this judgment it shall be done to him. <p><sup>32</sup> If the ox gores a male or female servant, he shall give to their master thirty shekels of silver, and the ox shall be stoned.<p><sup>33</sup> “And if a man opens a pit, or if a man digs a pit and does not cover it, and an ox or a donkey falls in it, <p><sup>34</sup> the owner of the pit shall make _it_ good; he shall give money to their owner, but the dead _animal_ shall be his.<p><sup>35</sup> “If one man’s ox hurts another’s, so that it dies, then they shall sell the live ox and divide the money from it; and the dead _ox_ they shall also divide. <p><sup>36</sup> Or if it was known that the ox tended to thrust in time past, and its owner has not kept it confined, he shall surely pay ox for ox, and the dead animal shall be his own.
+
+#### Footnotes
+
+1.  [Exodus 21:1](#en-NKJV-2079 "Go to Exodus 21:1") _ordinances_
+2.  [Exodus 21:8](#en-NKJV-2086 "Go to Exodus 21:8") Lit. _is evil in the eyes of_
+3.  [Exodus 21:19](#en-NKJV-2097 "Go to Exodus 21:19") _exempt from punishment_
+4.  [Exodus 21:22](#en-NKJV-2100 "Go to Exodus 21:22") _struggle_
+5.  [Exodus 21:22](#en-NKJV-2100 "Go to Exodus 21:22") Lit. _her children come out_
+6.  [Exodus 21:28](#en-NKJV-2106 "Go to Exodus 21:28") _exempt from punishment_
+7.  [Exodus 21:29](#en-NKJV-2107 "Go to Exodus 21:29") _was inclined_
+
+#### Cross references
+
+1.  [Exodus 21:1](#en-NKJV-2079 "Go to Exodus 21:1") : [Deut. 15:12–18](/passage/?search=Deuteronomy%2015%3A12-Deuteronomy%2015%3A18&version=NKJV)
+2.  [Exodus 21:1](#en-NKJV-2079 "Go to Exodus 21:1") : [Ex. 24:3, 4; Deut. 4:14; 6:1](/passage/?search=Exodus%2024%3A3%2CExodus%2024%3A4%2CDeuteronomy%204%3A14%2CDeuteronomy%206%3A1&version=NKJV)
+3.  [Exodus 21:2](#en-NKJV-2080 "Go to Exodus 21:2") : [Lev. 25:39–43; Deut. 15:12–18; Jer. 34:14](/passage/?search=Leviticus%2025%3A39-Leviticus%2025%3A43%2CDeuteronomy%2015%3A12-Deuteronomy%2015%3A18%2CJeremiah%2034%3A14&version=NKJV)
+4.  [Exodus 21:5](#en-NKJV-2083 "Go to Exodus 21:5") : [Deut. 15:16, 17](/passage/?search=Deuteronomy%2015%3A16%2CDeuteronomy%2015%3A17&version=NKJV)
+5.  [Exodus 21:6](#en-NKJV-2084 "Go to Exodus 21:6") : [Ex. 12:12; 22:8, 9](/passage/?search=Exodus%2012%3A12%2CExodus%2022%3A8%2CExodus%2022%3A9&version=NKJV)
+6.  [Exodus 21:7](#en-NKJV-2085 "Go to Exodus 21:7") : [Neh. 5:5](/passage/?search=Nehemiah%205%3A5&version=NKJV)
+7.  [Exodus 21:10](#en-NKJV-2088 "Go to Exodus 21:10") : [\[1 Cor. 7:3, 5\]](/passage/?search=1%20Corinthians%207%3A3%2C1%20Corinthians%207%3A5&version=NKJV)
+8.  [Exodus 21:12](#en-NKJV-2090 "Go to Exodus 21:12") : [Gen. 9:6; Lev. 24:17; Num. 35:30; \[Matt. 26:52\]](/passage/?search=Genesis%209%3A6%2CLeviticus%2024%3A17%2CNumbers%2035%3A30%2CMatthew%2026%3A52&version=NKJV)
+9.  [Exodus 21:13](#en-NKJV-2091 "Go to Exodus 21:13") : [Deut. 19:4, 5](/passage/?search=Deuteronomy%2019%3A4%2CDeuteronomy%2019%3A5&version=NKJV)
+10.  [Exodus 21:13](#en-NKJV-2091 "Go to Exodus 21:13") : [1 Sam. 24:4, 10, 18](/passage/?search=1%20Samuel%2024%3A4%2C1%20Samuel%2024%3A10%2C1%20Samuel%2024%3A18&version=NKJV)
+11.  [Exodus 21:13](#en-NKJV-2091 "Go to Exodus 21:13") : [Num. 35:11; Deut. 19:3; Josh. 20:2](/passage/?search=Numbers%2035%3A11%2CDeuteronomy%2019%3A3%2CJoshua%2020%3A2&version=NKJV)
+12.  [Exodus 21:14](#en-NKJV-2092 "Go to Exodus 21:14") : [Deut. 19:11, 12; \[Heb. 10:26\]](/passage/?search=Deuteronomy%2019%3A11%2CDeuteronomy%2019%3A12%2CHebrews%2010%3A26&version=NKJV)
+13.  [Exodus 21:14](#en-NKJV-2092 "Go to Exodus 21:14") : [1 Kin. 2:28–34](/passage/?search=1%20Kings%202%3A28-1%20Kings%202%3A34&version=NKJV)
+14.  [Exodus 21:16](#en-NKJV-2094 "Go to Exodus 21:16") : [Deut. 24:7](/passage/?search=Deuteronomy%2024%3A7&version=NKJV)
+15.  [Exodus 21:16](#en-NKJV-2094 "Go to Exodus 21:16") : [Gen. 37:28](/passage/?search=Genesis%2037%3A28&version=NKJV)
+16.  [Exodus 21:16](#en-NKJV-2094 "Go to Exodus 21:16") : [Ex. 22:4](/passage/?search=Exodus%2022%3A4&version=NKJV)
+17.  [Exodus 21:17](#en-NKJV-2095 "Go to Exodus 21:17") : [Lev. 20:9; Prov. 20:20; Matt. 15:4; Mark 7:10](/passage/?search=Leviticus%2020%3A9%2CProverbs%2020%3A20%2CMatthew%2015%3A4%2CMark%207%3A10&version=NKJV)
+18.  [Exodus 21:19](#en-NKJV-2097 "Go to Exodus 21:19") : [2 Sam. 3:29](/passage/?search=2%20Samuel%203%3A29&version=NKJV)
+19.  [Exodus 21:21](#en-NKJV-2099 "Go to Exodus 21:21") : [Lev. 25:44–46](/passage/?search=Leviticus%2025%3A44-Leviticus%2025%3A46&version=NKJV)
+20.  [Exodus 21:22](#en-NKJV-2100 "Go to Exodus 21:22") : [Ex. 18:21, 22; 21:30; Deut. 22:18](/passage/?search=Exodus%2018%3A21%2CExodus%2018%3A22%2CExodus%2021%3A30%2CDeuteronomy%2022%3A18&version=NKJV)
+21.  [Exodus 21:24](#en-NKJV-2102 "Go to Exodus 21:24") : [Lev. 24:20; Deut. 19:21; \[Matt. 5:38–44; 1 Pet. 2:19–21\]](/passage/?search=Leviticus%2024%3A20%2CDeuteronomy%2019%3A21%2CMatthew%205%3A38-Matthew%205%3A44%2C1%20Peter%202%3A19-1%20Peter%202%3A21&version=NKJV)
+22.  [Exodus 21:28](#en-NKJV-2106 "Go to Exodus 21:28") : [Gen. 9:5](/passage/?search=Genesis%209%3A5&version=NKJV)
+23.  [Exodus 21:30](#en-NKJV-2108 "Go to Exodus 21:30") : [Ex. 21:22; Num. 35:31](/passage/?search=Exodus%2021%3A22%2CNumbers%2035%3A31&version=NKJV)
+24.  [Exodus 21:32](#en-NKJV-2110 "Go to Exodus 21:32") : [Zech. 11:12, 13; Matt. 26:15; 27:3, 9](/passage/?search=Zechariah%2011%3A12%2CZechariah%2011%3A13%2CMatthew%2026%3A15%2CMatthew%2027%3A3%2CMatthew%2027%3A9&version=NKJV)
+25.  [Exodus 21:32](#en-NKJV-2110 "Go to Exodus 21:32") : [Ex. 21:28](/passage/?search=Exodus%2021%3A28&version=NKJV)

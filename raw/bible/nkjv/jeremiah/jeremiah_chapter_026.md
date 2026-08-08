@@ -1,0 +1,44 @@
+### Jeremiah Saved from Death
+
+26 In the beginning of the reign of Jehoiakim the son of Josiah, king of Judah, this word came from the Lord, saying, <p><sup>2</sup> “Thus says the Lord: ‘Stand in the court of the Lord’s house, and speak to all the cities of Judah, which come to worship _in_ the Lord’s house, all the words that I command you to speak to them. Do not diminish a word. <p><sup>3</sup> Perhaps everyone will listen and turn from his evil way, that I may relent concerning the calamity which I purpose to bring on them because of the evil of their doings.’ <p><sup>4</sup> And you shall say to them, ‘Thus says the Lord: “If you will not listen to Me, to walk in My law which I have set before you, <p><sup>5</sup> to heed the words of My servants the prophets whom I sent to you, both rising up early and sending _them_ (but you have not heeded), <p><sup>6</sup> then I will make this house like Shiloh, and will make this city a curse to all the nations of the earth.” ’ ”<p><sup>7</sup> So the priests and the prophets and all the people heard Jeremiah speaking these words in the house of the Lord. <p><sup>8</sup> Now it happened, when Jeremiah had made an end of speaking all that the Lord had commanded _him_ to speak to all the people, that the priests and the prophets and all the people seized him, saying, “You will surely die! <p><sup>9</sup> Why have you prophesied in the name of the Lord, saying, ‘This house shall be like Shiloh, and this city shall be desolate, without an inhabitant’?” And all the people were gathered against Jeremiah in the house of the Lord.<p><sup>10</sup> When the princes of Judah heard these things, they came up from the king’s house to the house of the Lord and sat down in the entry of the New Gate of the Lord’s _house._ <p><sup>11</sup> And the priests and the prophets spoke to the princes and all the people, saying, “This man deserves to die! For he has prophesied against this city, as you have heard with your ears.”<p><sup>12</sup> Then Jeremiah spoke to all the princes and all the people, saying: “The Lord sent me to prophesy against this house and against this city with all the words that you have heard. <p><sup>13</sup> Now therefore, amend your ways and your doings, and obey the voice of the Lord your God; then the Lord will relent concerning the doom that He has pronounced against you. <p><sup>14</sup> As for me, here I am, in your hand; do with me as seems good and proper to you. <p><sup>15</sup> But know for certain that if you put me to death, you will surely bring innocent blood on yourselves, on this city, and on its inhabitants; for truly the Lord has sent me to you to speak all these words in your hearing.”<p><sup>16</sup> So the princes and all the people said to the priests and the prophets, “This man does not deserve to die. For he has spoken to us in the name of the Lord our God.”<p><sup>17</sup> Then certain of the elders of the land rose up and spoke to all the assembly of the people, saying: <p><sup>18</sup> “Micah of Moresheth prophesied in the days of Hezekiah king of Judah, and spoke to all the people of Judah, saying, ‘Thus says the Lord of hosts:
+
+“Zion shall be plowed _like_ a field,  
+Jerusalem shall become heaps of ruins,  
+And the mountain of the temple  
+Like the bare hills of the forest.” ’
+
+<p><sup>19</sup> Did Hezekiah king of Judah and all Judah ever put him to death? Did he not fear the Lord and seek the Lord’s favor? And the Lord relented concerning the doom which He had pronounced against them. But we are doing great evil against ourselves.”<p><sup>20</sup> Now there was also a man who prophesied in the name of the Lord, Urijah the son of Shemaiah of Kirjath Jearim, who prophesied against this city and against this land according to all the words of Jeremiah. <p><sup>21</sup> And when Jehoiakim the king, with all his mighty men and all the princes, heard his words, the king sought to put him to death; but when Urijah heard _it,_ he was afraid and fled, and went to Egypt. <p><sup>22</sup> Then Jehoiakim the king sent men to Egypt: Elnathan the son of Achbor, and _other_ men _who went_ with him to Egypt. <p><sup>23</sup> And they brought Urijah from Egypt and brought him to Jehoiakim the king, who killed him with the sword and cast his dead body into the graves of the common people.<p><sup>24</sup> Nevertheless the hand of Ahikam the son of Shaphan was with Jeremiah, so that they should not give him into the hand of the people to put him to death.
+
+#### Footnotes
+
+1.  [Jeremiah 26:11](#en-NKJV-19584 "Go to Jeremiah 26:11") Lit. _A judgment of death to this man_
+2.  [Jeremiah 26:14](#en-NKJV-19587 "Go to Jeremiah 26:14") _right_
+3.  [Jeremiah 26:18](#en-NKJV-19591 "Go to Jeremiah 26:18") Lit. _house_
+4.  [Jeremiah 26:18](#en-NKJV-19591 "Go to Jeremiah 26:18") Lit. _high places_
+5.  [Jeremiah 26:23](#en-NKJV-19596 "Go to Jeremiah 26:23") Lit. _sons of the people_
+
+#### Cross references
+
+1.  [Jeremiah 26:1](#en-NKJV-19574 "Go to Jeremiah 26:1") : [cf. Jer. 7:1–15](/passage/?search=Jeremiah%207%3A1-Jeremiah%207%3A15&version=NKJV)
+2.  [Jeremiah 26:2](#en-NKJV-19575 "Go to Jeremiah 26:2") : [2 Chr. 24:20, 21; Jer. 19:14](/passage/?search=2%20Chronicles%2024%3A20%2C2%20Chronicles%2024%3A21%2CJeremiah%2019%3A14&version=NKJV)
+3.  [Jeremiah 26:2](#en-NKJV-19575 "Go to Jeremiah 26:2") : [Deut. 4:2; Jer. 43:1; Ezek. 3:10; Matt. 28:20; \[Rev. 22:19\]](/passage/?search=Deuteronomy%204%3A2%2CJeremiah%2043%3A1%2CEzekiel%203%3A10%2CMatthew%2028%3A20%2CRevelation%2022%3A19&version=NKJV)
+4.  [Jeremiah 26:2](#en-NKJV-19575 "Go to Jeremiah 26:2") : [Acts 20:27](/passage/?search=Acts%2020%3A27&version=NKJV)
+5.  [Jeremiah 26:3](#en-NKJV-19576 "Go to Jeremiah 26:3") : [Is. 1:16–19; Jer. 36:3–7](/passage/?search=Isaiah%201%3A16-Isaiah%201%3A19%2CJeremiah%2036%3A3-Jeremiah%2036%3A7&version=NKJV)
+6.  [Jeremiah 26:3](#en-NKJV-19576 "Go to Jeremiah 26:3") : [Jer. 18:8; Jon. 3:9](/passage/?search=Jeremiah%2018%3A8%2CJonah%203%3A9&version=NKJV)
+7.  [Jeremiah 26:4](#en-NKJV-19577 "Go to Jeremiah 26:4") : [Lev. 26:14, 15; Deut. 28:15; 1 Kin. 9:6; Is. 1:20; Jer. 17:27; 22:5](/passage/?search=Leviticus%2026%3A14%2CLeviticus%2026%3A15%2CDeuteronomy%2028%3A15%2C1%20Kings%209%3A6%2CIsaiah%201%3A20%2CJeremiah%2017%3A27%2CJeremiah%2022%3A5&version=NKJV)
+8.  [Jeremiah 26:5](#en-NKJV-19578 "Go to Jeremiah 26:5") : [Jer. 25:4; 29:19](/passage/?search=Jeremiah%2025%3A4%2CJeremiah%2029%3A19&version=NKJV)
+9.  [Jeremiah 26:6](#en-NKJV-19579 "Go to Jeremiah 26:6") : [1 Sam. 4:10, 11; Ps. 78:60; Jer. 7:12, 14](/passage/?search=1%20Samuel%204%3A10%2C1%20Samuel%204%3A11%2CPsalm%2078%3A60%2CJeremiah%207%3A12%2CJeremiah%207%3A14&version=NKJV)
+10.  [Jeremiah 26:6](#en-NKJV-19579 "Go to Jeremiah 26:6") : [2 Kin. 22:19; Is. 65:15; Jer. 24:9](/passage/?search=2%20Kings%2022%3A19%2CIsaiah%2065%3A15%2CJeremiah%2024%3A9&version=NKJV)
+11.  [Jeremiah 26:9](#en-NKJV-19582 "Go to Jeremiah 26:9") : [Jer. 9:11](/passage/?search=Jeremiah%209%3A11&version=NKJV)
+12.  [Jeremiah 26:11](#en-NKJV-19584 "Go to Jeremiah 26:11") : [Jer. 38:4](/passage/?search=Jeremiah%2038%3A4&version=NKJV)
+13.  [Jeremiah 26:13](#en-NKJV-19586 "Go to Jeremiah 26:13") : [Jer. 7:3; \[Joel 2:13\]; Jon. 3:8](/passage/?search=Jeremiah%207%3A3%2CJoel%202%3A13%2CJonah%203%3A8&version=NKJV)
+14.  [Jeremiah 26:14](#en-NKJV-19587 "Go to Jeremiah 26:14") : [Jer. 38:5](/passage/?search=Jeremiah%2038%3A5&version=NKJV)
+15.  [Jeremiah 26:17](#en-NKJV-19590 "Go to Jeremiah 26:17") : [Acts 5:34](/passage/?search=Acts%205%3A34&version=NKJV)
+16.  [Jeremiah 26:18](#en-NKJV-19591 "Go to Jeremiah 26:18") : [Mic. 1:1](/passage/?search=Micah%201%3A1&version=NKJV)
+17.  [Jeremiah 26:18](#en-NKJV-19591 "Go to Jeremiah 26:18") : [Mic. 3:12](/passage/?search=Micah%203%3A12&version=NKJV)
+18.  [Jeremiah 26:18](#en-NKJV-19591 "Go to Jeremiah 26:18") : [Neh. 4:2; Ps. 79:1; Jer. 9:11](/passage/?search=Nehemiah%204%3A2%2CPsalm%2079%3A1%2CJeremiah%209%3A11&version=NKJV)
+19.  [Jeremiah 26:19](#en-NKJV-19592 "Go to Jeremiah 26:19") : [2 Chr. 32:26; Is. 37:1, 4, 15–20](/passage/?search=2%20Chronicles%2032%3A26%2CIsaiah%2037%3A1%2CIsaiah%2037%3A4%2CIsaiah%2037%3A15-Isaiah%2037%3A20&version=NKJV)
+20.  [Jeremiah 26:19](#en-NKJV-19592 "Go to Jeremiah 26:19") : [2 Kin. 20:1–19](/passage/?search=2%20Kings%2020%3A1-2%20Kings%2020%3A19&version=NKJV)
+21.  [Jeremiah 26:19](#en-NKJV-19592 "Go to Jeremiah 26:19") : [Ex. 32:14; 2 Sam. 24:16; Jer. 18:8](/passage/?search=Exodus%2032%3A14%2C2%20Samuel%2024%3A16%2CJeremiah%2018%3A8&version=NKJV)
+22.  [Jeremiah 26:19](#en-NKJV-19592 "Go to Jeremiah 26:19") : [\[Acts 5:39\]](/passage/?search=Acts%205%3A39&version=NKJV)
+23.  [Jeremiah 26:24](#en-NKJV-19597 "Go to Jeremiah 26:24") : [2 Kin. 22:12–14; Jer. 39:14; 40:5–7](/passage/?search=2%20Kings%2022%3A12-2%20Kings%2022%3A14%2CJeremiah%2039%3A14%2CJeremiah%2040%3A5-Jeremiah%2040%3A7&version=NKJV)

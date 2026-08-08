@@ -1,0 +1,33 @@
+### The Ammonites and Syrians Defeated
+
+10 It happened after this that the king of the people of Ammon died, and Hanun his son reigned in his place. <p><sup>2</sup> Then David said, “I will show kindness to Hanun the son of Nahash, as his father showed kindness to me.”So David sent by the hand of his servants to comfort him concerning his father. And David’s servants came into the land of the people of Ammon. <p><sup>3</sup> And the princes of the people of Ammon said to Hanun their lord, “Do you think that David really honors your father because he has sent comforters to you? Has David not _rather_ sent his servants to you to search the city, to spy it out, and to overthrow it?”<p><sup>4</sup> Therefore Hanun took David’s servants, shaved off half of their beards, cut off their garments in the middle, at their buttocks, and sent them away. <p><sup>5</sup> When they told David, he sent to meet them, because the men were greatly ashamed. And the king said, “Wait at Jericho until your beards have grown, and _then_ return.”<p><sup>6</sup> When the people of Ammon saw that they had made themselves repulsive to David, the people of Ammon sent and hired the Syrians of Beth Rehob and the Syrians of Zoba, twenty thousand foot soldiers; and from the king of Maacah one thousand men, and from Ish-Tob twelve thousand men. <p><sup>7</sup> Now when David heard _of it,_ he sent Joab and all the army of the mighty men. <p><sup>8</sup> Then the people of Ammon came out and put themselves in battle array at the entrance of the gate. And the Syrians of Zoba, Beth Rehob, Ish-Tob, and Maacah _were_ by themselves in the field.<p><sup>9</sup> When Joab saw that the battle line was against him before and behind, he chose some of Israel’s best and put _them_ in battle array against the Syrians. <p><sup>10</sup> And the rest of the people he put under the command of Abishai his brother, that he might set _them_ in battle array against the people of Ammon. <p><sup>11</sup> Then he said, “If the Syrians are too strong for me, then you shall help me; but if the people of Ammon are too strong for you, then I will come and help you. <p><sup>12</sup> Be of good courage, and let us be strong for our people and for the cities of our God. And may the Lord do _what is_ good in His sight.”<p><sup>13</sup> So Joab and the people who _were_ with him drew near for the battle against the Syrians, and they fled before him. <p><sup>14</sup> When the people of Ammon saw that the Syrians were fleeing, they also fled before Abishai, and entered the city. So Joab returned from the people of Ammon and went to Jerusalem.<p><sup>15</sup> When the Syrians saw that they had been defeated by Israel, they gathered together. <p><sup>16</sup> Then Hadadezer sent and brought out the Syrians who _were_ beyond the River, and they came to Helam. And Shobach the commander of Hadadezer’s army _went_ before them. <p><sup>17</sup> When it was told David, he gathered all Israel, crossed over the Jordan, and came to Helam. And the Syrians set themselves in battle array against David and fought with him. <p><sup>18</sup> Then the Syrians fled before Israel; and David killed seven hundred charioteers and forty thousand horsemen of the Syrians, and struck Shobach the commander of their army, who died there. <p><sup>19</sup> And when all the kings _who were_ servants to Hadadezer saw that they were defeated by Israel, they made peace with Israel and served them. So the Syrians were afraid to help the people of Ammon anymore.
+
+#### Footnotes
+
+1.  [2 Samuel 10:5](#en-NKJV-8246 "Go to 2 Samuel 10:5") _humiliated_
+2.  [2 Samuel 10:16](#en-NKJV-8257 "Go to 2 Samuel 10:16") Heb. _Hadarezer_
+3.  [2 Samuel 10:16](#en-NKJV-8257 "Go to 2 Samuel 10:16") The Euphrates
+4.  [2 Samuel 10:16](#en-NKJV-8257 "Go to 2 Samuel 10:16") _Shophach,_ [1 Chr. 19:16](/passage/?search=1Chr.19.16&version=NKJV)
+5.  [2 Samuel 10:19](#en-NKJV-8260 "Go to 2 Samuel 10:19") Heb. _Hadarezer_
+
+#### Cross references
+
+1.  [2 Samuel 10:1](#en-NKJV-8242 "Go to 2 Samuel 10:1") : [1 Chr. 19:1–19](/passage/?search=1%20Chronicles%2019&version=NKJV)
+2.  [2 Samuel 10:1](#en-NKJV-8242 "Go to 2 Samuel 10:1") : [2 Sam. 11:1; 1 Chr. 19:1](/passage/?search=2%20Samuel%2011%3A1%2C1%20Chronicles%2019%3A1&version=NKJV)
+3.  [2 Samuel 10:2](#en-NKJV-8243 "Go to 2 Samuel 10:2") : [2 Sam. 9:1; 1 Kin. 2:7](/passage/?search=2%20Samuel%209%3A1%2C1%20Kings%202%3A7&version=NKJV)
+4.  [2 Samuel 10:2](#en-NKJV-8243 "Go to 2 Samuel 10:2") : [1 Sam. 11:1](/passage/?search=1%20Samuel%2011%3A1&version=NKJV)
+5.  [2 Samuel 10:4](#en-NKJV-8245 "Go to 2 Samuel 10:4") : [Is. 20:4; 47:2](/passage/?search=Isaiah%2020%3A4%2CIsaiah%2047%3A2&version=NKJV)
+6.  [2 Samuel 10:6](#en-NKJV-8247 "Go to 2 Samuel 10:6") : [Gen. 34:30; Ex. 5:21](/passage/?search=Genesis%2034%3A30%2CExodus%205%3A21&version=NKJV)
+7.  [2 Samuel 10:6](#en-NKJV-8247 "Go to 2 Samuel 10:6") : [2 Sam. 8:3, 5](/passage/?search=2%20Samuel%208%3A3%2C2%20Samuel%208%3A5&version=NKJV)
+8.  [2 Samuel 10:6](#en-NKJV-8247 "Go to 2 Samuel 10:6") : [Judg. 18:28](/passage/?search=Judges%2018%3A28&version=NKJV)
+9.  [2 Samuel 10:6](#en-NKJV-8247 "Go to 2 Samuel 10:6") : [Deut. 3:14; Josh. 13:11, 13](/passage/?search=Deuteronomy%203%3A14%2CJoshua%2013%3A11%2CJoshua%2013%3A13&version=NKJV)
+10.  [2 Samuel 10:6](#en-NKJV-8247 "Go to 2 Samuel 10:6") : [Judg. 11:3, 5](/passage/?search=Judges%2011%3A3%2CJudges%2011%3A5&version=NKJV)
+11.  [2 Samuel 10:7](#en-NKJV-8248 "Go to 2 Samuel 10:7") : [2 Sam. 23:8](/passage/?search=2%20Samuel%2023%3A8&version=NKJV)
+12.  [2 Samuel 10:8](#en-NKJV-8249 "Go to 2 Samuel 10:8") : [2 Sam. 10:6](/passage/?search=2%20Samuel%2010%3A6&version=NKJV)
+13.  [2 Samuel 10:10](#en-NKJV-8251 "Go to 2 Samuel 10:10") : [1 Sam. 26:6; 2 Sam. 3:30](/passage/?search=1%20Samuel%2026%3A6%2C2%20Samuel%203%3A30&version=NKJV)
+14.  [2 Samuel 10:12](#en-NKJV-8253 "Go to 2 Samuel 10:12") : [Deut. 31:6; Josh. 1:6, 7, 9; Neh. 4:14](/passage/?search=Deuteronomy%2031%3A6%2CJoshua%201%3A6%2CJoshua%201%3A7%2CJoshua%201%3A9%2CNehemiah%204%3A14&version=NKJV)
+15.  [2 Samuel 10:12](#en-NKJV-8253 "Go to 2 Samuel 10:12") : [1 Sam. 4:9; 1 Cor. 16:13](/passage/?search=1%20Samuel%204%3A9%2C1%20Corinthians%2016%3A13&version=NKJV)
+16.  [2 Samuel 10:12](#en-NKJV-8253 "Go to 2 Samuel 10:12") : [1 Sam. 3:18](/passage/?search=1%20Samuel%203%3A18&version=NKJV)
+17.  [2 Samuel 10:14](#en-NKJV-8255 "Go to 2 Samuel 10:14") : [2 Sam. 11:1](/passage/?search=2%20Samuel%2011%3A1&version=NKJV)
+18.  [2 Samuel 10:18](#en-NKJV-8259 "Go to 2 Samuel 10:18") : [1 Chr. 19:18](/passage/?search=1%20Chronicles%2019%3A18&version=NKJV)
+19.  [2 Samuel 10:19](#en-NKJV-8260 "Go to 2 Samuel 10:19") : [2 Sam. 8:6](/passage/?search=2%20Samuel%208%3A6&version=NKJV)

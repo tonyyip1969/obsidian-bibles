@@ -1,0 +1,37 @@
+### Jehoram Reigns in Judah
+
+21 And Jehoshaphat rested with his fathers, and was buried with his fathers in the City of David. Then Jehoram his son reigned in his place. <p><sup>2</sup> He had brothers, the sons of Jehoshaphat: Azariah, Jehiel, Zechariah, Azaryahu, Michael, and Shephatiah; all these _were_ the sons of Jehoshaphat king of Israel. <p><sup>3</sup> Their father gave them great gifts of silver and gold and precious things, with fortified cities in Judah; but he gave the kingdom to Jehoram, because he _was_ the firstborn.<p><sup>4</sup> Now when Jehoram was established over the kingdom of his father, he strengthened himself and killed all his brothers with the sword, and also _others_ of the princes of Israel.<p><sup>5</sup> Jehoram _was_ thirty-two years old when he became king, and he reigned eight years in Jerusalem. <p><sup>6</sup> And he walked in the way of the kings of Israel, just as the house of Ahab had done, for he had the daughter of Ahab as a wife; and he did evil in the sight of the Lord. <p><sup>7</sup> Yet the Lord would not destroy the house of David, because of the covenant that He had made with David, and since He had promised to give a lamp to him and to his sons forever.<p><sup>8</sup> In his days Edom revolted against Judah’s authority, and made a king over themselves. <p><sup>9</sup> So Jehoram went out with his officers, and all his chariots with him. And he rose by night and attacked the Edomites who had surrounded him and the captains of the chariots. <p><sup>10</sup> Thus Edom has been in revolt against Judah’s authority to this day. At that time Libnah revolted against his rule, because he had forsaken the Lord God of his fathers. <p><sup>11</sup> Moreover he made high places in the mountains of Judah, and caused the inhabitants of Jerusalem to commit harlotry, and led Judah astray.<p><sup>12</sup> And a letter came to him from Elijah the prophet, saying,
+
+Thus says the Lord God of your father David:Because you have not walked in the ways of Jehoshaphat your father, or in the ways of Asa king of Judah, <p><sup>13</sup> but have walked in the way of the kings of Israel, and have made Judah and the inhabitants of Jerusalem to play the harlot like the harlotry of the house of Ahab, and also have killed your brothers, those of your father’s household, _who were_ better than yourself, <p><sup>14</sup> behold, the Lord will strike your people with a serious affliction—your children, your wives, and all your possessions; <p><sup>15</sup> and you _will become_ very sick with a disease of your intestines, until your intestines come out by reason of the sickness, day by day.
+
+<p><sup>16</sup> Moreover the Lord stirred up against Jehoram the spirit of the Philistines and the Arabians who _were_ near the Ethiopians. <p><sup>17</sup> And they came up into Judah and invaded it, and carried away all the possessions that were found in the king’s house, and also his sons and his wives, so that there was not a son left to him except Jehoahaz, the youngest of his sons.<p><sup>18</sup> After all this the Lord struck him in his intestines with an incurable disease. <p><sup>19</sup> Then it happened in the course of time, after the end of two years, that his intestines came out because of his sickness; so he died in severe pain. And his people made no burning for him, like the burning for his fathers.<p><sup>20</sup> He was thirty-two years old when he became king. He reigned in Jerusalem eight years and, to no one’s sorrow, departed. However they buried him in the City of David, but not in the tombs of the kings.
+
+#### Footnotes
+
+1.  [2 Chronicles 21:1](#en-NKJV-11626 "Go to 2 Chronicles 21:1") Died and joined his ancestors
+2.  [2 Chronicles 21:4](#en-NKJV-11629 "Go to 2 Chronicles 21:4") Lit. _arose_
+3.  [2 Chronicles 21:11](#en-NKJV-11636 "Go to 2 Chronicles 21:11") Places for pagan worship
+4.  [2 Chronicles 21:17](#en-NKJV-11642 "Go to 2 Chronicles 21:17") _Ahaziah_ or _Azariah,_ [2 Chr. 22:1](/passage/?search=2Chr.22.1&version=NKJV)
+5.  [2 Chronicles 21:19](#en-NKJV-11644 "Go to 2 Chronicles 21:19") Burning of spices
+
+#### Cross references
+
+1.  [2 Chronicles 21:1](#en-NKJV-11626 "Go to 2 Chronicles 21:1") : [1 Kin. 22:50; 2 Kin. 8:16–24](/passage/?search=1%20Kings%2022%3A50%2C2%20Kings%208%3A16-2%20Kings%208%3A24&version=NKJV)
+2.  [2 Chronicles 21:1](#en-NKJV-11626 "Go to 2 Chronicles 21:1") : [1 Kin. 22:50](/passage/?search=1%20Kings%2022%3A50&version=NKJV)
+3.  [2 Chronicles 21:5](#en-NKJV-11630 "Go to 2 Chronicles 21:5") : [2 Kin. 8:17–22](/passage/?search=2%20Kings%208%3A17-2%20Kings%208%3A22&version=NKJV)
+4.  [2 Chronicles 21:6](#en-NKJV-11631 "Go to 2 Chronicles 21:6") : [2 Chr. 18:1](/passage/?search=2%20Chronicles%2018%3A1&version=NKJV)
+5.  [2 Chronicles 21:7](#en-NKJV-11632 "Go to 2 Chronicles 21:7") : [2 Sam. 7:8–17](/passage/?search=2%20Samuel%207%3A8-2%20Samuel%207%3A17&version=NKJV)
+6.  [2 Chronicles 21:7](#en-NKJV-11632 "Go to 2 Chronicles 21:7") : [1 Kin. 11:36; 2 Kin. 8:19; Ps. 132:11](/passage/?search=1%20Kings%2011%3A36%2C2%20Kings%208%3A19%2CPsalm%20132%3A11&version=NKJV)
+7.  [2 Chronicles 21:8](#en-NKJV-11633 "Go to 2 Chronicles 21:8") : [2 Kin. 8:20; 14:7, 10; 2 Chr. 25:14, 19](/passage/?search=2%20Kings%208%3A20%2C2%20Kings%2014%3A7%2C2%20Kings%2014%3A10%2C2%20Chronicles%2025%3A14%2C2%20Chronicles%2025%3A19&version=NKJV)
+8.  [2 Chronicles 21:11](#en-NKJV-11636 "Go to 2 Chronicles 21:11") : [\[Lev. 20:5\]](/passage/?search=Leviticus%2020%3A5&version=NKJV)
+9.  [2 Chronicles 21:13](#en-NKJV-11638 "Go to 2 Chronicles 21:13") : [2 Chr. 21:11](/passage/?search=2%20Chronicles%2021%3A11&version=NKJV)
+10.  [2 Chronicles 21:13](#en-NKJV-11638 "Go to 2 Chronicles 21:13") : [\[Ex. 34:15\]; Deut. 31:16](/passage/?search=Exodus%2034%3A15%2CDeuteronomy%2031%3A16&version=NKJV)
+11.  [2 Chronicles 21:13](#en-NKJV-11638 "Go to 2 Chronicles 21:13") : [1 Kin. 16:31–33; 2 Kin. 9:22](/passage/?search=1%20Kings%2016%3A31-1%20Kings%2016%3A33%2C2%20Kings%209%3A22&version=NKJV)
+12.  [2 Chronicles 21:13](#en-NKJV-11638 "Go to 2 Chronicles 21:13") : [1 Kin. 2:32; 2 Chr. 21:4](/passage/?search=1%20Kings%202%3A32%2C2%20Chronicles%2021%3A4&version=NKJV)
+13.  [2 Chronicles 21:15](#en-NKJV-11640 "Go to 2 Chronicles 21:15") : [2 Chr. 21:18, 19](/passage/?search=2%20Chronicles%2021%3A18%2C2%20Chronicles%2021%3A19&version=NKJV)
+14.  [2 Chronicles 21:16](#en-NKJV-11641 "Go to 2 Chronicles 21:16") : [2 Chr. 33:11; \[Jer. 51:11\]](/passage/?search=2%20Chronicles%2033%3A11%2CJeremiah%2051%3A11&version=NKJV)
+15.  [2 Chronicles 21:16](#en-NKJV-11641 "Go to 2 Chronicles 21:16") : [1 Kin. 11:14, 23](/passage/?search=1%20Kings%2011%3A14%2C1%20Kings%2011%3A23&version=NKJV)
+16.  [2 Chronicles 21:16](#en-NKJV-11641 "Go to 2 Chronicles 21:16") : [2 Chr. 17:11](/passage/?search=2%20Chronicles%2017%3A11&version=NKJV)
+17.  [2 Chronicles 21:17](#en-NKJV-11642 "Go to 2 Chronicles 21:17") : [2 Chr. 24:7](/passage/?search=2%20Chronicles%2024%3A7&version=NKJV)
+18.  [2 Chronicles 21:18](#en-NKJV-11643 "Go to 2 Chronicles 21:18") : [2 Chr. 13:20; 21:15; Acts 12:23](/passage/?search=2%20Chronicles%2013%3A20%2C2%20Chronicles%2021%3A15%2CActs%2012%3A23&version=NKJV)
+19.  [2 Chronicles 21:19](#en-NKJV-11644 "Go to 2 Chronicles 21:19") : [2 Chr. 16:14](/passage/?search=2%20Chronicles%2016%3A14&version=NKJV)

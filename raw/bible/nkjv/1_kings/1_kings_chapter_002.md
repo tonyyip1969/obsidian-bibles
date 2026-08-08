@@ -1,0 +1,95 @@
+### David’s Instructions to Solomon
+
+2 Now the days of David drew near that he should die, and he charged Solomon his son, saying: <p><sup>2</sup> “I go the way of all the earth; be strong, therefore, and prove yourself a man. <p><sup>3</sup> And keep the charge of the Lord your God: to walk in His ways, to keep His statutes, His commandments, His judgments, and His testimonies, as it is written in the Law of Moses, that you may prosper in all that you do and wherever you turn; <p><sup>4</sup> that the Lord may fulfill His word which He spoke concerning me, saying, ‘If your sons take heed to their way, to walk before Me in truth with all their heart and with all their soul,’ He said, ‘you shall not lack a man on the throne of Israel.’<p><sup>5</sup> “Moreover you know also what Joab the son of Zeruiah did to me, _and_ what he did to the two commanders of the armies of Israel, to Abner the son of Ner and Amasa the son of Jether, whom he killed. And he shed the blood of war in peacetime, and put the blood of war on his belt that _was_ around his waist, and on his sandals that _were_ on his feet. <p><sup>6</sup> Therefore do according to your wisdom, and do not let his gray hair go down to the grave in peace.<p><sup>7</sup> “But show kindness to the sons of Barzillai the Gileadite, and let them be among those who eat at your table, for so they came to me when I fled from Absalom your brother.<p><sup>8</sup> “And see, _you have_ with you Shimei the son of Gera, a Benjamite from Bahurim, who cursed me with a malicious curse in the day when I went to Mahanaim. But he came down to meet me at the Jordan, and I swore to him by the Lord, saying, ‘I will not put you to death with the sword.’ <p><sup>9</sup> Now therefore, do not hold him guiltless, for you _are_ a wise man and know what you ought to do to him; but bring his gray hair down to the grave with blood.”
+
+### Death of David
+
+<p><sup>10</sup> So David rested with his fathers, and was buried in the City of David. <p><sup>11</sup> The period that David reigned over Israel _was_ forty years; seven years he reigned in Hebron, and in Jerusalem he reigned thirty-three years. <p><sup>12</sup> Then Solomon sat on the throne of his father David; and his kingdom was firmly established.
+
+### Solomon Executes Adonijah
+
+<p><sup>13</sup> Now Adonijah the son of Haggith came to Bathsheba the mother of Solomon. So she said, “Do you come peaceably?”And he said, “Peaceably.” <p><sup>14</sup> Moreover he said, “I have something _to say_ to you.”And she said, “Say it.”<p><sup>15</sup> Then he said, “You know that the kingdom was mine, and all Israel had set their expectations on me, that I should reign. However, the kingdom has been turned over, and has become my brother’s; for it was his from the Lord. <p><sup>16</sup> Now I ask one petition of you; do not deny me.”And she said to him, “Say it.”<p><sup>17</sup> Then he said, “Please speak to King Solomon, for he will not refuse you, that he may give me Abishag the Shunammite as wife.”<p><sup>18</sup> So Bathsheba said, “Very well, I will speak for you to the king.”<p><sup>19</sup> Bathsheba therefore went to King Solomon, to speak to him for Adonijah. And the king rose up to meet her and bowed down to her, and sat down on his throne and had a throne set for the king’s mother; so she sat at his right hand. <p><sup>20</sup> Then she said, “I desire one small petition of you; do not refuse me.”And the king said to her, “Ask it, my mother, for I will not refuse you.”<p><sup>21</sup> So she said, “Let Abishag the Shunammite be given to Adonijah your brother as wife.”<p><sup>22</sup> And King Solomon answered and said to his mother, “Now why do you ask Abishag the Shunammite for Adonijah? Ask for him the kingdom also—for he _is_ my older brother—for him, and for Abiathar the priest, and for Joab the son of Zeruiah.” <p><sup>23</sup> Then King Solomon swore by the Lord, saying, “May God do so to me, and more also, if Adonijah has not spoken this word against his own life! <p><sup>24</sup> Now therefore, _as_ the Lord lives, who has confirmed me and set me on the throne of David my father, and who has established a house for me, as He promised, Adonijah shall be put to death today!”<p><sup>25</sup> So King Solomon sent by the hand of Benaiah the son of Jehoiada; and he struck him down, and he died.
+
+### Abiathar Exiled, Joab Executed
+
+<p><sup>26</sup> And to Abiathar the priest the king said, “Go to Anathoth, to your own fields, for you _are_ deserving of death; but I will not put you to death at this time, because you carried the ark of the Lord God before my father David, and because you were afflicted every time my father was afflicted.” <p><sup>27</sup> So Solomon removed Abiathar from being priest to the Lord, that he might fulfill the word of the Lord which He spoke concerning the house of Eli at Shiloh.<p><sup>28</sup> Then news came to Joab, for Joab had defected to Adonijah, though he had not defected to Absalom. So Joab fled to the tabernacle of the Lord, and took hold of the horns of the altar. <p><sup>29</sup> And King Solomon was told, “Joab has fled to the tabernacle of the Lord; there _he is,_ by the altar.” Then Solomon sent Benaiah the son of Jehoiada, saying, “Go, strike him down.” <p><sup>30</sup> So Benaiah went to the tabernacle of the Lord, and said to him, “Thus says the king, ‘Come out!’ ”And he said, “No, but I will die here.” And Benaiah brought back word to the king, saying, “Thus said Joab, and thus he answered me.”<p><sup>31</sup> Then the king said to him, “Do as he has said, and strike him down and bury him, that you may take away from me and from the house of my father the innocent blood which Joab shed. <p><sup>32</sup> So the Lord will return his blood on his head, because he struck down two men more righteous and better than he, and killed them with the sword—Abner the son of Ner, the commander of the army of Israel, and Amasa the son of Jether, the commander of the army of Judah—though my father David did not know _it._ <p><sup>33</sup> Their blood shall therefore return upon the head of Joab and upon the head of his descendants forever. But upon David and his descendants, upon his house and his throne, there shall be peace forever from the Lord.”<p><sup>34</sup> So Benaiah the son of Jehoiada went up and struck and killed him; and he was buried in his own house in the wilderness. <p><sup>35</sup> The king put Benaiah the son of Jehoiada in his place over the army, and the king put Zadok the priest in the place of Abiathar.
+
+### Shimei Executed
+
+<p><sup>36</sup> Then the king sent and called for Shimei, and said to him, “Build yourself a house in Jerusalem and dwell there, and do not go out from there anywhere. <p><sup>37</sup> For it shall be, on the day you go out and cross the Brook Kidron, know for certain you shall surely die; your blood shall be on your own head.”<p><sup>38</sup> And Shimei said to the king, “The saying _is_ good. As my lord the king has said, so your servant will do.” So Shimei dwelt in Jerusalem many days.<p><sup>39</sup> Now it happened at the end of three years, that two slaves of Shimei ran away to Achish the son of Maachah, king of Gath. And they told Shimei, saying, “Look, your slaves _are_ in Gath!” <p><sup>40</sup> So Shimei arose, saddled his donkey, and went to Achish at Gath to seek his slaves. And Shimei went and brought his slaves from Gath. <p><sup>41</sup> And Solomon was told that Shimei had gone from Jerusalem to Gath and had come back. <p><sup>42</sup> Then the king sent and called for Shimei, and said to him, “Did I not make you swear by the Lord, and warn you, saying, ‘Know for certain that on the day you go out and travel anywhere, you shall surely die’? And you said to me, ‘The word I have heard _is_ good.’ <p><sup>43</sup> Why then have you not kept the oath of the Lord and the commandment that I gave you?” <p><sup>44</sup> The king said moreover to Shimei, “You know, as your heart acknowledges, all the wickedness that you did to my father David; therefore the Lord will return your wickedness on your own head. <p><sup>45</sup> But King Solomon _shall be_ blessed, and the throne of David shall be established before the Lord forever.”<p><sup>46</sup> So the king commanded Benaiah the son of Jehoiada; and he went out and struck him down, and he died. Thus the kingdom was established in the hand of Solomon.
+
+#### Footnotes
+
+1.  [1 Kings 2:1](#en-NKJV-8772 "Go to 1 Kings 2:1") _commanded_
+2.  [1 Kings 2:10](#en-NKJV-8781 "Go to 1 Kings 2:10") Died and joined his ancestors
+3.  [1 Kings 2:16](#en-NKJV-8787 "Go to 1 Kings 2:16") Lit. _turn away the face_
+4.  [1 Kings 2:20](#en-NKJV-8791 "Go to 1 Kings 2:20") Lit. _turn away the face_
+5.  [1 Kings 2:24](#en-NKJV-8795 "Go to 1 Kings 2:24") Royal dynasty
+6.  [1 Kings 2:26](#en-NKJV-8797 "Go to 1 Kings 2:26") Lit. _you are a man of death_
+7.  [1 Kings 2:32](#en-NKJV-8803 "Go to 1 Kings 2:32") Or _bloodshed_
+8.  [1 Kings 2:37](#en-NKJV-8808 "Go to 1 Kings 2:37") Or _bloodshed_
+
+#### Cross references
+
+1.  [1 Kings 2:1](#en-NKJV-8772 "Go to 1 Kings 2:1") : [Gen. 47:29; Deut. 31:14](/passage/?search=Genesis%2047%3A29%2CDeuteronomy%2031%3A14&version=NKJV)
+2.  [1 Kings 2:2](#en-NKJV-8773 "Go to 1 Kings 2:2") : [Josh. 23:14](/passage/?search=Joshua%2023%3A14&version=NKJV)
+3.  [1 Kings 2:2](#en-NKJV-8773 "Go to 1 Kings 2:2") : [Deut. 31:7, 23; 1 Chr. 22:13](/passage/?search=Deuteronomy%2031%3A7%2CDeuteronomy%2031%3A23%2C1%20Chronicles%2022%3A13&version=NKJV)
+4.  [1 Kings 2:3](#en-NKJV-8774 "Go to 1 Kings 2:3") : [\[Deut. 29:9; Josh. 1:7\]; 1 Chr. 22:12, 13](/passage/?search=Deuteronomy%2029%3A9%2CJoshua%201%3A7%2C1%20Chronicles%2022%3A12%2C1%20Chronicles%2022%3A13&version=NKJV)
+5.  [1 Kings 2:4](#en-NKJV-8775 "Go to 1 Kings 2:4") : [2 Sam. 7:25](/passage/?search=2%20Samuel%207%3A25&version=NKJV)
+6.  [1 Kings 2:4](#en-NKJV-8775 "Go to 1 Kings 2:4") : [\[Ps. 132:12\]](/passage/?search=Psalm%20132%3A12&version=NKJV)
+7.  [1 Kings 2:4](#en-NKJV-8775 "Go to 1 Kings 2:4") : [2 Kin. 20:3](/passage/?search=2%20Kings%2020%3A3&version=NKJV)
+8.  [1 Kings 2:4](#en-NKJV-8775 "Go to 1 Kings 2:4") : [2 Sam. 7:12, 13; 1 Kin. 8:25](/passage/?search=2%20Samuel%207%3A12%2C2%20Samuel%207%3A13%2C1%20Kings%208%3A25&version=NKJV)
+9.  [1 Kings 2:5](#en-NKJV-8776 "Go to 1 Kings 2:5") : [2 Sam. 3:39; 18:5, 12, 14](/passage/?search=2%20Samuel%203%3A39%2C2%20Samuel%2018%3A5%2C2%20Samuel%2018%3A12%2C2%20Samuel%2018%3A14&version=NKJV)
+10.  [1 Kings 2:5](#en-NKJV-8776 "Go to 1 Kings 2:5") : [2 Sam. 3:27; 1 Kin. 2:32](/passage/?search=2%20Samuel%203%3A27%2C1%20Kings%202%3A32&version=NKJV)
+11.  [1 Kings 2:5](#en-NKJV-8776 "Go to 1 Kings 2:5") : [2 Sam. 20:10](/passage/?search=2%20Samuel%2020%3A10&version=NKJV)
+12.  [1 Kings 2:6](#en-NKJV-8777 "Go to 1 Kings 2:6") : [1 Kin. 2:9; Prov. 20:26](/passage/?search=1%20Kings%202%3A9%2CProverbs%2020%3A26&version=NKJV)
+13.  [1 Kings 2:7](#en-NKJV-8778 "Go to 1 Kings 2:7") : [2 Sam. 19:31–39](/passage/?search=2%20Samuel%2019%3A31-2%20Samuel%2019%3A39&version=NKJV)
+14.  [1 Kings 2:7](#en-NKJV-8778 "Go to 1 Kings 2:7") : [2 Sam. 9:7, 10; 19:28](/passage/?search=2%20Samuel%209%3A7%2C2%20Samuel%209%3A10%2C2%20Samuel%2019%3A28&version=NKJV)
+15.  [1 Kings 2:7](#en-NKJV-8778 "Go to 1 Kings 2:7") : [2 Sam. 17:17–29](/passage/?search=2%20Samuel%2017%3A17-2%20Samuel%2017%3A29&version=NKJV)
+16.  [1 Kings 2:8](#en-NKJV-8779 "Go to 1 Kings 2:8") : [2 Sam. 16:5–13](/passage/?search=2%20Samuel%2016%3A5-2%20Samuel%2016%3A13&version=NKJV)
+17.  [1 Kings 2:8](#en-NKJV-8779 "Go to 1 Kings 2:8") : [2 Sam. 19:18](/passage/?search=2%20Samuel%2019%3A18&version=NKJV)
+18.  [1 Kings 2:8](#en-NKJV-8779 "Go to 1 Kings 2:8") : [2 Sam. 19:23](/passage/?search=2%20Samuel%2019%3A23&version=NKJV)
+19.  [1 Kings 2:9](#en-NKJV-8780 "Go to 1 Kings 2:9") : [Ex. 20:7; Job 9:28](/passage/?search=Exodus%2020%3A7%2CJob%209%3A28&version=NKJV)
+20.  [1 Kings 2:9](#en-NKJV-8780 "Go to 1 Kings 2:9") : [Gen. 42:38; 44:31](/passage/?search=Genesis%2042%3A38%2CGenesis%2044%3A31&version=NKJV)
+21.  [1 Kings 2:10](#en-NKJV-8781 "Go to 1 Kings 2:10") : [1 Chr. 3:4; 29:26–28](/passage/?search=1%20Chronicles%203%3A4%2C1%20Chronicles%2029%3A26-1%20Chronicles%2029%3A28&version=NKJV)
+22.  [1 Kings 2:10](#en-NKJV-8781 "Go to 1 Kings 2:10") : [1 Kin. 1:21; Acts 2:29; 13:36](/passage/?search=1%20Kings%201%3A21%2CActs%202%3A29%2CActs%2013%3A36&version=NKJV)
+23.  [1 Kings 2:10](#en-NKJV-8781 "Go to 1 Kings 2:10") : [2 Sam. 5:7; 1 Kin. 3:1](/passage/?search=2%20Samuel%205%3A7%2C1%20Kings%203%3A1&version=NKJV)
+24.  [1 Kings 2:11](#en-NKJV-8782 "Go to 1 Kings 2:11") : [2 Sam. 5:4, 5; 1 Chr. 3:4; 29:26, 27](/passage/?search=2%20Samuel%205%3A4%2C2%20Samuel%205%3A5%2C1%20Chronicles%203%3A4%2C1%20Chronicles%2029%3A26%2C1%20Chronicles%2029%3A27&version=NKJV)
+25.  [1 Kings 2:12](#en-NKJV-8783 "Go to 1 Kings 2:12") : [1 Kin. 1:46; 1 Chr. 29:23](/passage/?search=1%20Kings%201%3A46%2C1%20Chronicles%2029%3A23&version=NKJV)
+26.  [1 Kings 2:12](#en-NKJV-8783 "Go to 1 Kings 2:12") : [1 Kin. 2:46; 2 Chr. 1:1](/passage/?search=1%20Kings%202%3A46%2C2%20Chronicles%201%3A1&version=NKJV)
+27.  [1 Kings 2:13](#en-NKJV-8784 "Go to 1 Kings 2:13") : [1 Sam. 16:4, 5](/passage/?search=1%20Samuel%2016%3A4%2C1%20Samuel%2016%3A5&version=NKJV)
+28.  [1 Kings 2:15](#en-NKJV-8786 "Go to 1 Kings 2:15") : [1 Kin. 1:11, 18](/passage/?search=1%20Kings%201%3A11%2C1%20Kings%201%3A18&version=NKJV)
+29.  [1 Kings 2:15](#en-NKJV-8786 "Go to 1 Kings 2:15") : [1 Chr. 22:9, 10; 28:5–7; \[Dan. 2:21\]](/passage/?search=1%20Chronicles%2022%3A9%2C1%20Chronicles%2022%3A10%2C1%20Chronicles%2028%3A5-1%20Chronicles%2028%3A7%2CDaniel%202%3A21&version=NKJV)
+30.  [1 Kings 2:17](#en-NKJV-8788 "Go to 1 Kings 2:17") : [1 Kin. 1:3, 4](/passage/?search=1%20Kings%201%3A3%2C1%20Kings%201%3A4&version=NKJV)
+31.  [1 Kings 2:19](#en-NKJV-8790 "Go to 1 Kings 2:19") : [\[Ex. 20:12\]](/passage/?search=Exodus%2020%3A12&version=NKJV)
+32.  [1 Kings 2:19](#en-NKJV-8790 "Go to 1 Kings 2:19") : [Ps. 45:9](/passage/?search=Psalm%2045%3A9&version=NKJV)
+33.  [1 Kings 2:22](#en-NKJV-8793 "Go to 1 Kings 2:22") : [1 Kin. 1:6; 2:15; 1 Chr. 3:2, 5](/passage/?search=1%20Kings%201%3A6%2C1%20Kings%202%3A15%2C1%20Chronicles%203%3A2%2C1%20Chronicles%203%3A5&version=NKJV)
+34.  [1 Kings 2:22](#en-NKJV-8793 "Go to 1 Kings 2:22") : [1 Kin. 1:7](/passage/?search=1%20Kings%201%3A7&version=NKJV)
+35.  [1 Kings 2:23](#en-NKJV-8794 "Go to 1 Kings 2:23") : [Ruth 1:17](/passage/?search=Ruth%201%3A17&version=NKJV)
+36.  [1 Kings 2:24](#en-NKJV-8795 "Go to 1 Kings 2:24") : [2 Sam. 7:11, 13; 1 Chr. 22:10](/passage/?search=2%20Samuel%207%3A11%2C2%20Samuel%207%3A13%2C1%20Chronicles%2022%3A10&version=NKJV)
+37.  [1 Kings 2:25](#en-NKJV-8796 "Go to 1 Kings 2:25") : [2 Sam. 8:18; 1 Kin. 4:4](/passage/?search=2%20Samuel%208%3A18%2C1%20Kings%204%3A4&version=NKJV)
+38.  [1 Kings 2:26](#en-NKJV-8797 "Go to 1 Kings 2:26") : [Josh. 21:18; Jer. 1:1](/passage/?search=Joshua%2021%3A18%2CJeremiah%201%3A1&version=NKJV)
+39.  [1 Kings 2:26](#en-NKJV-8797 "Go to 1 Kings 2:26") : [1 Sam. 22:23; 23:6; 2 Sam. 15:14, 29](/passage/?search=1%20Samuel%2022%3A23%2C1%20Samuel%2023%3A6%2C2%20Samuel%2015%3A14%2C2%20Samuel%2015%3A29&version=NKJV)
+40.  [1 Kings 2:27](#en-NKJV-8798 "Go to 1 Kings 2:27") : [1 Sam. 2:31–35](/passage/?search=1%20Samuel%202%3A31-1%20Samuel%202%3A35&version=NKJV)
+41.  [1 Kings 2:28](#en-NKJV-8799 "Go to 1 Kings 2:28") : [1 Kin. 1:7](/passage/?search=1%20Kings%201%3A7&version=NKJV)
+42.  [1 Kings 2:28](#en-NKJV-8799 "Go to 1 Kings 2:28") : [1 Kin. 1:50](/passage/?search=1%20Kings%201%3A50&version=NKJV)
+43.  [1 Kings 2:29](#en-NKJV-8800 "Go to 1 Kings 2:29") : [1 Kin. 2:5, 6](/passage/?search=1%20Kings%202%3A5%2C1%20Kings%202%3A6&version=NKJV)
+44.  [1 Kings 2:30](#en-NKJV-8801 "Go to 1 Kings 2:30") : [\[Ex. 21:14\]](/passage/?search=Exodus%2021%3A14&version=NKJV)
+45.  [1 Kings 2:31](#en-NKJV-8802 "Go to 1 Kings 2:31") : [\[Ex. 21:14\]](/passage/?search=Exodus%2021%3A14&version=NKJV)
+46.  [1 Kings 2:31](#en-NKJV-8802 "Go to 1 Kings 2:31") : [\[Num. 35:33; Deut. 19:13; 21:8, 9\]](/passage/?search=Numbers%2035%3A33%2CDeuteronomy%2019%3A13%2CDeuteronomy%2021%3A8%2CDeuteronomy%2021%3A9&version=NKJV)
+47.  [1 Kings 2:32](#en-NKJV-8803 "Go to 1 Kings 2:32") : [\[Gen. 9:6\]; Judg. 9:24, 57](/passage/?search=Genesis%209%3A6%2CJudges%209%3A24%2CJudges%209%3A57&version=NKJV)
+48.  [1 Kings 2:32](#en-NKJV-8803 "Go to 1 Kings 2:32") : [2 Chr. 21:13, 14](/passage/?search=2%20Chronicles%2021%3A13%2C2%20Chronicles%2021%3A14&version=NKJV)
+49.  [1 Kings 2:32](#en-NKJV-8803 "Go to 1 Kings 2:32") : [2 Sam. 3:27](/passage/?search=2%20Samuel%203%3A27&version=NKJV)
+50.  [1 Kings 2:32](#en-NKJV-8803 "Go to 1 Kings 2:32") : [2 Sam. 20:9, 10](/passage/?search=2%20Samuel%2020%3A9%2C2%20Samuel%2020%3A10&version=NKJV)
+51.  [1 Kings 2:33](#en-NKJV-8804 "Go to 1 Kings 2:33") : [2 Sam. 3:29](/passage/?search=2%20Samuel%203%3A29&version=NKJV)
+52.  [1 Kings 2:33](#en-NKJV-8804 "Go to 1 Kings 2:33") : [\[Prov. 25:5\]](/passage/?search=Proverbs%2025%3A5&version=NKJV)
+53.  [1 Kings 2:35](#en-NKJV-8806 "Go to 1 Kings 2:35") : [1 Sam. 2:35; 1 Kin. 4:4; 1 Chr. 6:53; 24:3; 29:22](/passage/?search=1%20Samuel%202%3A35%2C1%20Kings%204%3A4%2C1%20Chronicles%206%3A53%2C1%20Chronicles%2024%3A3%2C1%20Chronicles%2029%3A22&version=NKJV)
+54.  [1 Kings 2:35](#en-NKJV-8806 "Go to 1 Kings 2:35") : [1 Kin. 2:27](/passage/?search=1%20Kings%202%3A27&version=NKJV)
+55.  [1 Kings 2:36](#en-NKJV-8807 "Go to 1 Kings 2:36") : [2 Sam. 16:5–13; 1 Kin. 2:8](/passage/?search=2%20Samuel%2016%3A5-2%20Samuel%2016%3A13%2C1%20Kings%202%3A8&version=NKJV)
+56.  [1 Kings 2:37](#en-NKJV-8808 "Go to 1 Kings 2:37") : [2 Sam. 15:23; 2 Kin. 23:6; John 18:1](/passage/?search=2%20Samuel%2015%3A23%2C2%20Kings%2023%3A6%2CJohn%2018%3A1&version=NKJV)
+57.  [1 Kings 2:37](#en-NKJV-8808 "Go to 1 Kings 2:37") : [Lev. 20:9; Josh. 2:19; 2 Sam. 1:16; Ezek. 18:13](/passage/?search=Leviticus%2020%3A9%2CJoshua%202%3A19%2C2%20Samuel%201%3A16%2CEzekiel%2018%3A13&version=NKJV)
+58.  [1 Kings 2:39](#en-NKJV-8810 "Go to 1 Kings 2:39") : [1 Sam. 27:2](/passage/?search=1%20Samuel%2027%3A2&version=NKJV)
+59.  [1 Kings 2:44](#en-NKJV-8815 "Go to 1 Kings 2:44") : [2 Sam. 16:5–13](/passage/?search=2%20Samuel%2016%3A5-2%20Samuel%2016%3A13&version=NKJV)
+60.  [1 Kings 2:44](#en-NKJV-8815 "Go to 1 Kings 2:44") : [1 Sam. 25:39; 2 Kin. 11:1, 12–16; Ps. 7:16; Ezek. 17:19](/passage/?search=1%20Samuel%2025%3A39%2C2%20Kings%2011%3A1%2C2%20Kings%2011%3A12-2%20Kings%2011%3A16%2CPsalm%207%3A16%2CEzekiel%2017%3A19&version=NKJV)
+61.  [1 Kings 2:45](#en-NKJV-8816 "Go to 1 Kings 2:45") : [2 Sam. 7:13; \[Prov. 25:5\]](/passage/?search=2%20Samuel%207%3A13%2CProverbs%2025%3A5&version=NKJV)
+62.  [1 Kings 2:46](#en-NKJV-8817 "Go to 1 Kings 2:46") : [1 Kin. 2:12; 2 Chr. 1:1](/passage/?search=1%20Kings%202%3A12%2C2%20Chronicles%201%3A1&version=NKJV)

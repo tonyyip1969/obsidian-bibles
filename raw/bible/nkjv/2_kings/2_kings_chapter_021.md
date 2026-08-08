@@ -1,0 +1,53 @@
+### Manasseh Reigns in Judah
+
+21 Manasseh _was_ twelve years old when he became king, and he reigned fifty-five years in Jerusalem. His mother’s name _was_ Hephzibah. <p><sup>2</sup> And he did evil in the sight of the Lord, according to the abominations of the nations whom the Lord had cast out before the children of Israel. <p><sup>3</sup> For he rebuilt the high places which Hezekiah his father had destroyed; he raised up altars for Baal, and made a wooden image, as Ahab king of Israel had done; and he worshiped all the host of heaven and served them. <p><sup>4</sup> He also built altars in the house of the Lord, of which the Lord had said, “In Jerusalem I will put My name.” <p><sup>5</sup> And he built altars for all the host of heaven in the two courts of the house of the Lord. <p><sup>6</sup> Also he made his son pass through the fire, practiced soothsaying, used witchcraft, and consulted spiritists and mediums. He did much evil in the sight of the Lord, to provoke _Him_ to anger. <p><sup>7</sup> He even set a carved image of Asherah that he had made, in the house of which the Lord had said to David and to Solomon his son, “In this house and in Jerusalem, which I have chosen out of all the tribes of Israel, I will put My name forever; <p><sup>8</sup> and I will not make the feet of Israel wander anymore from the land which I gave their fathers—only if they are careful to do according to all that I have commanded them, and according to all the law that My servant Moses commanded them.” <p><sup>9</sup> But they paid no attention, and Manasseh seduced them to do more evil than the nations whom the Lord had destroyed before the children of Israel.<p><sup>10</sup> And the Lord spoke by His servants the prophets, saying, <p><sup>11</sup> “Because Manasseh king of Judah has done these abominations (he has acted more wickedly than all the Amorites who _were_ before him, and has also made Judah sin with his idols), <p><sup>12</sup> therefore thus says the Lord God of Israel: ‘Behold, _I_ am bringing _such_ calamity upon Jerusalem and Judah, that whoever hears of it, both his ears will tingle. <p><sup>13</sup> And I will stretch over Jerusalem the measuring line of Samaria and the plummet of the house of Ahab; I will wipe Jerusalem as _one_ wipes a dish, wiping _it_ and turning _it_ upside down. <p><sup>14</sup> So I will forsake the remnant of My inheritance and deliver them into the hand of their enemies; and they shall become victims of plunder to all their enemies, <p><sup>15</sup> because they have done evil in My sight, and have provoked Me to anger since the day their fathers came out of Egypt, even to this day.’ ”<p><sup>16</sup> Moreover Manasseh shed very much innocent blood, till he had filled Jerusalem from one end to another, besides his sin by which he made Judah sin, in doing evil in the sight of the Lord.<p><sup>17</sup> Now the rest of the acts of Manasseh—all that he did, and the sin that he committed—_are_ they not written in the book of the chronicles of the kings of Judah? <p><sup>18</sup> So Manasseh rested with his fathers, and was buried in the garden of his own house, in the garden of Uzza. Then his son Amon reigned in his place.
+
+### Amon’s Reign and Death
+
+<p><sup>19</sup> Amon _was_ twenty-two years old when he became king, and he reigned two years in Jerusalem. His mother’s name _was_ Meshullemeth the daughter of Haruz of Jotbah. <p><sup>20</sup> And he did evil in the sight of the Lord, as his father Manasseh had done. <p><sup>21</sup> So he walked in all the ways that his father had walked; and he served the idols that his father had served, and worshiped them. <p><sup>22</sup> He forsook the Lord God of his fathers, and did not walk in the way of the Lord.<p><sup>23</sup> Then the servants of Amon conspired against him, and killed the king in his own house. <p><sup>24</sup> But the people of the land executed all those who had conspired against King Amon. Then the people of the land made his son Josiah king in his place.<p><sup>25</sup> Now the rest of the acts of Amon which he did, _are_ they not written in the book of the chronicles of the kings of Judah? <p><sup>26</sup> And he was buried in his tomb in the garden of Uzza. Then Josiah his son reigned in his place.
+
+#### Footnotes
+
+1.  [2 Kings 21:3](#en-NKJV-10123 "Go to 2 Kings 21:3") Places for pagan worship
+2.  [2 Kings 21:3](#en-NKJV-10123 "Go to 2 Kings 21:3") Heb. _Asherah,_ a Canaanite goddess
+3.  [2 Kings 21:3](#en-NKJV-10123 "Go to 2 Kings 21:3") The gods of the Assyrians
+4.  [2 Kings 21:7](#en-NKJV-10127 "Go to 2 Kings 21:7") A Canaanite goddess
+5.  [2 Kings 21:7](#en-NKJV-10127 "Go to 2 Kings 21:7") Temple
+6.  [2 Kings 21:18](#en-NKJV-10138 "Go to 2 Kings 21:18") Died and joined his ancestors
+
+#### Cross references
+
+1.  [2 Kings 21:1](#en-NKJV-10121 "Go to 2 Kings 21:1") : [2 Chr. 33:1–20](/passage/?search=2%20Chronicles%2033%3A1-2%20Chronicles%2033%3A20&version=NKJV)
+2.  [2 Kings 21:1](#en-NKJV-10121 "Go to 2 Kings 21:1") : [2 Chr. 33:1–9](/passage/?search=2%20Chronicles%2033%3A1-2%20Chronicles%2033%3A9&version=NKJV)
+3.  [2 Kings 21:2](#en-NKJV-10122 "Go to 2 Kings 21:2") : [2 Kin. 16:3](/passage/?search=2%20Kings%2016%3A3&version=NKJV)
+4.  [2 Kings 21:3](#en-NKJV-10123 "Go to 2 Kings 21:3") : [2 Kin. 18:4, 22](/passage/?search=2%20Kings%2018%3A4%2C2%20Kings%2018%3A22&version=NKJV)
+5.  [2 Kings 21:3](#en-NKJV-10123 "Go to 2 Kings 21:3") : [1 Kin. 16:31–33](/passage/?search=1%20Kings%2016%3A31-1%20Kings%2016%3A33&version=NKJV)
+6.  [2 Kings 21:3](#en-NKJV-10123 "Go to 2 Kings 21:3") : [\[Deut. 4:19; 17:2–5\]; 2 Kin. 17:16; 23:5](/passage/?search=Deuteronomy%204%3A19%2CDeuteronomy%2017%3A2-Deuteronomy%2017%3A5%2C2%20Kings%2017%3A16%2C2%20Kings%2023%3A5&version=NKJV)
+7.  [2 Kings 21:4](#en-NKJV-10124 "Go to 2 Kings 21:4") : [Jer. 7:30; 32:34](/passage/?search=Jeremiah%207%3A30%2CJeremiah%2032%3A34&version=NKJV)
+8.  [2 Kings 21:4](#en-NKJV-10124 "Go to 2 Kings 21:4") : [1 Kin. 11:13](/passage/?search=1%20Kings%2011%3A13&version=NKJV)
+9.  [2 Kings 21:5](#en-NKJV-10125 "Go to 2 Kings 21:5") : [1 Kin. 6:36; 7:12; 2 Kin. 23:12](/passage/?search=1%20Kings%206%3A36%2C1%20Kings%207%3A12%2C2%20Kings%2023%3A12&version=NKJV)
+10.  [2 Kings 21:6](#en-NKJV-10126 "Go to 2 Kings 21:6") : [\[Lev. 18:21; 20:2\]; 2 Kin. 16:3; 17:17](/passage/?search=Leviticus%2018%3A21%2CLeviticus%2020%3A2%2C2%20Kings%2016%3A3%2C2%20Kings%2017%3A17&version=NKJV)
+11.  [2 Kings 21:6](#en-NKJV-10126 "Go to 2 Kings 21:6") : [Lev. 19:26, 31; \[Deut. 18:10–14\]; 2 Kin. 17:17](/passage/?search=Leviticus%2019%3A26%2CLeviticus%2019%3A31%2CDeuteronomy%2018%3A10-Deuteronomy%2018%3A14%2C2%20Kings%2017%3A17&version=NKJV)
+12.  [2 Kings 21:7](#en-NKJV-10127 "Go to 2 Kings 21:7") : [2 Sam. 7:13; 1 Kin. 8:29; 9:3; 2 Kin. 23:27; 2 Chr. 7:12, 16; Jer. 32:34](/passage/?search=2%20Samuel%207%3A13%2C1%20Kings%208%3A29%2C1%20Kings%209%3A3%2C2%20Kings%2023%3A27%2C2%20Chronicles%207%3A12%2C2%20Chronicles%207%3A16%2CJeremiah%2032%3A34&version=NKJV)
+13.  [2 Kings 21:8](#en-NKJV-10128 "Go to 2 Kings 21:8") : [2 Sam. 7:10; \[2 Kin. 18:11, 12\]](/passage/?search=2%20Samuel%207%3A10%2C2%20Kings%2018%3A11%2C2%20Kings%2018%3A12&version=NKJV)
+14.  [2 Kings 21:9](#en-NKJV-10129 "Go to 2 Kings 21:9") : [\[Prov. 29:12\]](/passage/?search=Proverbs%2029%3A12&version=NKJV)
+15.  [2 Kings 21:10](#en-NKJV-10130 "Go to 2 Kings 21:10") : [2 Kin. 17:13](/passage/?search=2%20Kings%2017%3A13&version=NKJV)
+16.  [2 Kings 21:11](#en-NKJV-10131 "Go to 2 Kings 21:11") : [2 Kin. 23:26, 27; 24:3, 4](/passage/?search=2%20Kings%2023%3A26%2C2%20Kings%2023%3A27%2C2%20Kings%2024%3A3%2C2%20Kings%2024%3A4&version=NKJV)
+17.  [2 Kings 21:11](#en-NKJV-10131 "Go to 2 Kings 21:11") : [1 Kin. 21:26](/passage/?search=1%20Kings%2021%3A26&version=NKJV)
+18.  [2 Kings 21:11](#en-NKJV-10131 "Go to 2 Kings 21:11") : [Gen. 15:16](/passage/?search=Genesis%2015%3A16&version=NKJV)
+19.  [2 Kings 21:11](#en-NKJV-10131 "Go to 2 Kings 21:11") : [2 Kin. 21:9](/passage/?search=2%20Kings%2021%3A9&version=NKJV)
+20.  [2 Kings 21:12](#en-NKJV-10132 "Go to 2 Kings 21:12") : [1 Sam. 3:11; Jer. 19:3](/passage/?search=1%20Samuel%203%3A11%2CJeremiah%2019%3A3&version=NKJV)
+21.  [2 Kings 21:13](#en-NKJV-10133 "Go to 2 Kings 21:13") : [Lam. 2:8; Amos 7:7, 8](/passage/?search=Lamentations%202%3A8%2CAmos%207%3A7%2CAmos%207%3A8&version=NKJV)
+22.  [2 Kings 21:13](#en-NKJV-10133 "Go to 2 Kings 21:13") : [2 Kin. 22:16–19; 25:4–11](/passage/?search=2%20Kings%2022%3A16-2%20Kings%2022%3A19%2C2%20Kings%2025%3A4-2%20Kings%2025%3A11&version=NKJV)
+23.  [2 Kings 21:14](#en-NKJV-10134 "Go to 2 Kings 21:14") : [Jer. 6:9](/passage/?search=Jeremiah%206%3A9&version=NKJV)
+24.  [2 Kings 21:16](#en-NKJV-10136 "Go to 2 Kings 21:16") : [2 Kin. 24:4](/passage/?search=2%20Kings%2024%3A4&version=NKJV)
+25.  [2 Kings 21:17](#en-NKJV-10137 "Go to 2 Kings 21:17") : [2 Chr. 33:11–19](/passage/?search=2%20Chronicles%2033%3A11-2%20Chronicles%2033%3A19&version=NKJV)
+26.  [2 Kings 21:17](#en-NKJV-10137 "Go to 2 Kings 21:17") : [2 Kin. 20:21](/passage/?search=2%20Kings%2020%3A21&version=NKJV)
+27.  [2 Kings 21:18](#en-NKJV-10138 "Go to 2 Kings 21:18") : [2 Chr. 33:20](/passage/?search=2%20Chronicles%2033%3A20&version=NKJV)
+28.  [2 Kings 21:19](#en-NKJV-10139 "Go to 2 Kings 21:19") : [2 Chr. 33:21–25](/passage/?search=2%20Chronicles%2033%3A21-2%20Chronicles%2033%3A25&version=NKJV)
+29.  [2 Kings 21:19](#en-NKJV-10139 "Go to 2 Kings 21:19") : [2 Chr. 33:21–23](/passage/?search=2%20Chronicles%2033%3A21-2%20Chronicles%2033%3A23&version=NKJV)
+30.  [2 Kings 21:20](#en-NKJV-10140 "Go to 2 Kings 21:20") : [2 Kin. 21:2–6, 11, 16](/passage/?search=2%20Kings%2021%3A2-2%20Kings%2021%3A6%2C2%20Kings%2021%3A11%2C2%20Kings%2021%3A16&version=NKJV)
+31.  [2 Kings 21:22](#en-NKJV-10142 "Go to 2 Kings 21:22") : [Judg. 2:12, 13; 1 Kin. 11:33; 1 Chr. 28:9](/passage/?search=Judges%202%3A12%2CJudges%202%3A13%2C1%20Kings%2011%3A33%2C1%20Chronicles%2028%3A9&version=NKJV)
+32.  [2 Kings 21:23](#en-NKJV-10143 "Go to 2 Kings 21:23") : [1 Chr. 3:14; 2 Chr. 33:24, 25; Matt. 1:10](/passage/?search=1%20Chronicles%203%3A14%2C2%20Chronicles%2033%3A24%2C2%20Chronicles%2033%3A25%2CMatthew%201%3A10&version=NKJV)
+33.  [2 Kings 21:23](#en-NKJV-10143 "Go to 2 Kings 21:23") : [2 Kin. 12:20; 14:19](/passage/?search=2%20Kings%2012%3A20%2C2%20Kings%2014%3A19&version=NKJV)
+34.  [2 Kings 21:24](#en-NKJV-10144 "Go to 2 Kings 21:24") : [2 Kin. 14:5](/passage/?search=2%20Kings%2014%3A5&version=NKJV)

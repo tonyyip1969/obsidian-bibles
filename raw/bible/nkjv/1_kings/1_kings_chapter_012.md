@@ -1,0 +1,60 @@
+### The Revolt Against Rehoboam
+
+12 And Rehoboam went to Shechem, for all Israel had gone to Shechem to make him king. <p><sup>2</sup> So it happened, when Jeroboam the son of Nebat heard _it_ (he was still in Egypt, for he had fled from the presence of King Solomon and had been dwelling in Egypt), <p><sup>3</sup> that they sent and called him. Then Jeroboam and the whole assembly of Israel came and spoke to Rehoboam, saying, <p><sup>4</sup> “Your father made our yoke heavy; now therefore, lighten the burdensome service of your father, and his heavy yoke which he put on us, and we will serve you.”<p><sup>5</sup> So he said to them, “Depart _for_ three days, then come back to me.” And the people departed.<p><sup>6</sup> Then King Rehoboam consulted the elders who stood before his father Solomon while he still lived, and he said, “How do you advise _me_ to answer these people?”<p><sup>7</sup> And they spoke to him, saying, “If you will be a servant to these people today, and serve them, and answer them, and speak good words to them, then they will be your servants forever.”<p><sup>8</sup> But he rejected the advice which the elders had given him, and consulted the young men who had grown up with him, who stood before him. <p><sup>9</sup> And he said to them, “What advice do you give? How should we answer this people who have spoken to me, saying, ‘Lighten the yoke which your father put on us’?”<p><sup>10</sup> Then the young men who had grown up with him spoke to him, saying, “Thus you should speak to this people who have spoken to you, saying, ‘Your father made our yoke heavy, but you make _it_ lighter on us’—thus you shall say to them: ‘My little _finger_ shall be thicker than my father’s waist! <p><sup>11</sup> And now, whereas my father put a heavy yoke on you, I will add to your yoke; my father chastised you with whips, but I will chastise you with scourges!’ ”<p><sup>12</sup> So Jeroboam and all the people came to Rehoboam the third day, as the king had directed, saying, “Come back to me the third day.” <p><sup>13</sup> Then the king answered the people roughly, and rejected the advice which the elders had given him; <p><sup>14</sup> and he spoke to them according to the advice of the young men, saying, “My father made your yoke heavy, but I will add to your yoke; my father chastised you with whips, but I will chastise you with scourges!” <p><sup>15</sup> So the king did not listen to the people; for the turn _of events_ was from the Lord, that He might fulfill His word, which the Lord had spoken by Ahijah the Shilonite to Jeroboam the son of Nebat.<p><sup>16</sup> Now when all Israel saw that the king did not listen to them, the people answered the king, saying:
+
+“What share have we in David?  
+_We have_ no inheritance in the son of Jesse.  
+To your tents, O Israel!  
+Now, see to your own house, O David!”
+
+So Israel departed to their tents. <p><sup>17</sup> But Rehoboam reigned over the children of Israel who dwelt in the cities of Judah.<p><sup>18</sup> Then King Rehoboam sent Adoram, who _was_ in charge of the revenue; but all Israel stoned him with stones, and he died. Therefore King Rehoboam mounted his chariot in haste to flee to Jerusalem. <p><sup>19</sup> So Israel has been in rebellion against the house of David to this day.<p><sup>20</sup> Now it came to pass when all Israel heard that Jeroboam had come back, they sent for him and called him to the congregation, and made him king over all Israel. There was none who followed the house of David, but the tribe of Judah only.<p><sup>21</sup> And when Rehoboam came to Jerusalem, he assembled all the house of Judah with the tribe of Benjamin, one hundred and eighty thousand chosen _men_ who were warriors, to fight against the house of Israel, that he might restore the kingdom to Rehoboam the son of Solomon. <p><sup>22</sup> But the word of God came to Shemaiah the man of God, saying, <p><sup>23</sup> “Speak to Rehoboam the son of Solomon, king of Judah, to all the house of Judah and Benjamin, and to the rest of the people, saying, <p><sup>24</sup> ‘Thus says the Lord: “You shall not go up nor fight against your brethren the children of Israel. Let every man return to his house, for this thing is from Me.” ’ ” Therefore they obeyed the word of the Lord, and turned back, according to the word of the Lord.
+
+### Jeroboam’s Gold Calves
+
+<p><sup>25</sup> Then Jeroboam built Shechem in the mountains of Ephraim, and dwelt there. Also he went out from there and built Penuel. <p><sup>26</sup> And Jeroboam said in his heart, “Now the kingdom may return to the house of David: <p><sup>27</sup> If these people go up to offer sacrifices in the house of the Lord at Jerusalem, then the heart of this people will turn back to their lord, Rehoboam king of Judah, and they will kill me and go back to Rehoboam king of Judah.”<p><sup>28</sup> Therefore the king asked advice, made two calves of gold, and said to the people, “It is too much for you to go up to Jerusalem. Here are your gods, O Israel, which brought you up from the land of Egypt!” <p><sup>29</sup> And he set up one in Bethel, and the other he put in Dan. <p><sup>30</sup> Now this thing became a sin, for the people went _to worship_ before the one as far as Dan. <p><sup>31</sup> He made shrines on the high places, and made priests from every class of people, who were not of the sons of Levi.<p><sup>32</sup> Jeroboam ordained a feast on the fifteenth day of the eighth month, like the feast that _was_ in Judah, and offered sacrifices on the altar. So he did at Bethel, sacrificing to the calves that he had made. And at Bethel he installed the priests of the high places which he had made. <p><sup>33</sup> So he made offerings on the altar which he had made at Bethel on the fifteenth day of the eighth month, in the month which he had devised in his own heart. And he ordained a feast for the children of Israel, and offered sacrifices on the altar and burned incense.
+
+#### Footnotes
+
+1.  [1 Kings 12:4](#en-NKJV-9156 "Go to 1 Kings 12:4") _hard_
+2.  [1 Kings 12:11](#en-NKJV-9163 "Go to 1 Kings 12:11") Scourges with points or barbs, lit. _scorpions_
+3.  [1 Kings 12:13](#en-NKJV-9165 "Go to 1 Kings 12:13") _harshly_
+4.  [1 Kings 12:14](#en-NKJV-9166 "Go to 1 Kings 12:14") Lit. _scorpions_
+5.  [1 Kings 12:25](#en-NKJV-9177 "Go to 1 Kings 12:25") _fortified_
+6.  [1 Kings 12:31](#en-NKJV-9183 "Go to 1 Kings 12:31") Lit. _a house;_ cf. [1 Kin. 13:32](/passage/?search=1Kgs.13.32&version=NKJV), lit. _houses_
+7.  [1 Kings 12:32](#en-NKJV-9184 "Go to 1 Kings 12:32") _instituted_
+8.  [1 Kings 12:33](#en-NKJV-9185 "Go to 1 Kings 12:33") _instituted_
+
+#### Cross references
+
+1.  [1 Kings 12:1](#en-NKJV-9153 "Go to 1 Kings 12:1") : [2 Chr. 10:1–19; 11:1–4](/passage/?search=2%20Chronicles%2010%2C2%20Chronicles%2011%3A1-2%20Chronicles%2011%3A4&version=NKJV)
+2.  [1 Kings 12:1](#en-NKJV-9153 "Go to 1 Kings 12:1") : [2 Chr. 10:1](/passage/?search=2%20Chronicles%2010%3A1&version=NKJV)
+3.  [1 Kings 12:1](#en-NKJV-9153 "Go to 1 Kings 12:1") : [Judg. 9:6](/passage/?search=Judges%209%3A6&version=NKJV)
+4.  [1 Kings 12:2](#en-NKJV-9154 "Go to 1 Kings 12:2") : [1 Kin. 11:26](/passage/?search=1%20Kings%2011%3A26&version=NKJV)
+5.  [1 Kings 12:2](#en-NKJV-9154 "Go to 1 Kings 12:2") : [1 Kin. 11:40](/passage/?search=1%20Kings%2011%3A40&version=NKJV)
+6.  [1 Kings 12:4](#en-NKJV-9156 "Go to 1 Kings 12:4") : [1 Sam. 8:11–18; 1 Kin. 4:7; 5:13–15](/passage/?search=1%20Samuel%208%3A11-1%20Samuel%208%3A18%2C1%20Kings%204%3A7%2C1%20Kings%205%3A13-1%20Kings%205%3A15&version=NKJV)
+7.  [1 Kings 12:7](#en-NKJV-9159 "Go to 1 Kings 12:7") : [2 Chr. 10:7; \[Prov. 15:1\]](/passage/?search=2%20Chronicles%2010%3A7%2CProverbs%2015%3A1&version=NKJV)
+8.  [1 Kings 12:15](#en-NKJV-9167 "Go to 1 Kings 12:15") : [Deut. 2:30; Judg. 14:4; 1 Kin. 12:24; 2 Chr. 10:15](/passage/?search=Deuteronomy%202%3A30%2CJudges%2014%3A4%2C1%20Kings%2012%3A24%2C2%20Chronicles%2010%3A15&version=NKJV)
+9.  [1 Kings 12:15](#en-NKJV-9167 "Go to 1 Kings 12:15") : [1 Kin. 11:11, 29, 31](/passage/?search=1%20Kings%2011%3A11%2C1%20Kings%2011%3A29%2C1%20Kings%2011%3A31&version=NKJV)
+10.  [1 Kings 12:16](#en-NKJV-9168 "Go to 1 Kings 12:16") : [2 Sam. 20:1](/passage/?search=2%20Samuel%2020%3A1&version=NKJV)
+11.  [1 Kings 12:17](#en-NKJV-9169 "Go to 1 Kings 12:17") : [1 Kin. 11:13, 36; 2 Chr. 11:14–17](/passage/?search=1%20Kings%2011%3A13%2C1%20Kings%2011%3A36%2C2%20Chronicles%2011%3A14-2%20Chronicles%2011%3A17&version=NKJV)
+12.  [1 Kings 12:18](#en-NKJV-9170 "Go to 1 Kings 12:18") : [1 Kin. 4:6; 5:14](/passage/?search=1%20Kings%204%3A6%2C1%20Kings%205%3A14&version=NKJV)
+13.  [1 Kings 12:19](#en-NKJV-9171 "Go to 1 Kings 12:19") : [2 Kin. 17:21](/passage/?search=2%20Kings%2017%3A21&version=NKJV)
+14.  [1 Kings 12:20](#en-NKJV-9172 "Go to 1 Kings 12:20") : [2 Kin. 17:21](/passage/?search=2%20Kings%2017%3A21&version=NKJV)
+15.  [1 Kings 12:20](#en-NKJV-9172 "Go to 1 Kings 12:20") : [1 Kin. 11:13, 32, 36](/passage/?search=1%20Kings%2011%3A13%2C1%20Kings%2011%3A32%2C1%20Kings%2011%3A36&version=NKJV)
+16.  [1 Kings 12:21](#en-NKJV-9173 "Go to 1 Kings 12:21") : [2 Chr. 11:1–4](/passage/?search=2%20Chronicles%2011%3A1-2%20Chronicles%2011%3A4&version=NKJV)
+17.  [1 Kings 12:21](#en-NKJV-9173 "Go to 1 Kings 12:21") : [2 Sam. 19:17](/passage/?search=2%20Samuel%2019%3A17&version=NKJV)
+18.  [1 Kings 12:22](#en-NKJV-9174 "Go to 1 Kings 12:22") : [2 Chr. 11:2; 12:5–7](/passage/?search=2%20Chronicles%2011%3A2%2C2%20Chronicles%2012%3A5-2%20Chronicles%2012%3A7&version=NKJV)
+19.  [1 Kings 12:24](#en-NKJV-9176 "Go to 1 Kings 12:24") : [1 Kin. 12:15](/passage/?search=1%20Kings%2012%3A15&version=NKJV)
+20.  [1 Kings 12:25](#en-NKJV-9177 "Go to 1 Kings 12:25") : [Gen. 12:6; Judg. 9:45–49; 1 Kin. 12:1](/passage/?search=Genesis%2012%3A6%2CJudges%209%3A45-Judges%209%3A49%2C1%20Kings%2012%3A1&version=NKJV)
+21.  [1 Kings 12:25](#en-NKJV-9177 "Go to 1 Kings 12:25") : [Gen. 32:30, 31; Judg. 8:8, 17](/passage/?search=Genesis%2032%3A30%2CGenesis%2032%3A31%2CJudges%208%3A8%2CJudges%208%3A17&version=NKJV)
+22.  [1 Kings 12:27](#en-NKJV-9179 "Go to 1 Kings 12:27") : [\[Deut. 12:5–7, 14\]](/passage/?search=Deuteronomy%2012%3A5-Deuteronomy%2012%3A7%2CDeuteronomy%2012%3A14&version=NKJV)
+23.  [1 Kings 12:28](#en-NKJV-9180 "Go to 1 Kings 12:28") : [2 Kin. 10:29; 17:16; \[Hos. 8:4–7\]](/passage/?search=2%20Kings%2010%3A29%2C2%20Kings%2017%3A16%2CHosea%208%3A4-Hosea%208%3A7&version=NKJV)
+24.  [1 Kings 12:28](#en-NKJV-9180 "Go to 1 Kings 12:28") : [Ex. 32:4, 8](/passage/?search=Exodus%2032%3A4%2CExodus%2032%3A8&version=NKJV)
+25.  [1 Kings 12:29](#en-NKJV-9181 "Go to 1 Kings 12:29") : [Gen. 28:19](/passage/?search=Genesis%2028%3A19&version=NKJV)
+26.  [1 Kings 12:29](#en-NKJV-9181 "Go to 1 Kings 12:29") : [Judg. 18:26–31](/passage/?search=Judges%2018%3A26-Judges%2018%3A31&version=NKJV)
+27.  [1 Kings 12:30](#en-NKJV-9182 "Go to 1 Kings 12:30") : [1 Kin. 13:34; 2 Kin. 17:21](/passage/?search=1%20Kings%2013%3A34%2C2%20Kings%2017%3A21&version=NKJV)
+28.  [1 Kings 12:31](#en-NKJV-9183 "Go to 1 Kings 12:31") : [\[Num. 3:10; 17:1–11\]; Judg. 17:5; 1 Kin. 13:33; 2 Kin. 17:32; 2 Chr. 11:14, 15](/passage/?search=Numbers%203%3A10%2CNumbers%2017%3A1-Numbers%2017%3A11%2CJudges%2017%3A5%2C1%20Kings%2013%3A33%2C2%20Kings%2017%3A32%2C2%20Chronicles%2011%3A14%2C2%20Chronicles%2011%3A15&version=NKJV)
+29.  [1 Kings 12:32](#en-NKJV-9184 "Go to 1 Kings 12:32") : [Lev. 23:33, 34; Num. 29:12; 1 Kin. 8:2, 5](/passage/?search=Leviticus%2023%3A33%2CLeviticus%2023%3A34%2CNumbers%2029%3A12%2C1%20Kings%208%3A2%2C1%20Kings%208%3A5&version=NKJV)
+30.  [1 Kings 12:32](#en-NKJV-9184 "Go to 1 Kings 12:32") : [Amos 7:10–13](/passage/?search=Amos%207%3A10-Amos%207%3A13&version=NKJV)
+31.  [1 Kings 12:33](#en-NKJV-9185 "Go to 1 Kings 12:33") : [Num. 15:39](/passage/?search=Numbers%2015%3A39&version=NKJV)
+32.  [1 Kings 12:33](#en-NKJV-9185 "Go to 1 Kings 12:33") : [1 Kin. 13:1](/passage/?search=1%20Kings%2013%3A1&version=NKJV)

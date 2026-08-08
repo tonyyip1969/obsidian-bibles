@@ -1,0 +1,37 @@
+### The Blessing of Returning to God
+
+30 “Now it shall come to pass, when all these things come upon you, the blessing and the curse which I have set before you, and you call _them_ to mind among all the nations where the Lord your God drives you, <p><sup>2</sup> and you return to the Lord your God and obey His voice, according to all that I command you today, you and your children, with all your heart and with all your soul, <p><sup>3</sup> that the Lord your God will bring you back from captivity, and have compassion on you, and gather you again from all the nations where the Lord your God has scattered you. <p><sup>4</sup> If _any_ of you are driven out to the farthest _parts_ under heaven, from there the Lord your God will gather you, and from there He will bring you. <p><sup>5</sup> Then the Lord your God will bring you to the land which your fathers possessed, and you shall possess it. He will prosper you and multiply you more than your fathers. <p><sup>6</sup> And the Lord your God will circumcise your heart and the heart of your descendants, to love the Lord your God with all your heart and with all your soul, that you may live.<p><sup>7</sup> “Also the Lord your God will put all these curses on your enemies and on those who hate you, who persecuted you. <p><sup>8</sup> And you will again obey the voice of the Lord and do all His commandments which I command you today. <p><sup>9</sup> The Lord your God will make you abound in all the work of your hand, in the fruit of your body, in the increase of your livestock, and in the produce of your land for good. For the Lord will again rejoice over you for good as He rejoiced over your fathers, <p><sup>10</sup> if you obey the voice of the Lord your God, to keep His commandments and His statutes which are written in this Book of the Law, _and_ if you turn to the Lord your God with all your heart and with all your soul.
+
+### The Choice of Life or Death
+
+<p><sup>11</sup> “For this commandment which I command you today _is_ not _too_ mysterious for you, nor _is_ it far off. <p><sup>12</sup> It _is_ not in heaven, that you should say, ‘Who will ascend into heaven for us and bring it to us, that we may hear it and do it?’ <p><sup>13</sup> Nor _is_ it beyond the sea, that you should say, ‘Who will go over the sea for us and bring it to us, that we may hear it and do it?’ <p><sup>14</sup> But the word _is_ very near you, in your mouth and in your heart, that you may do it.<p><sup>15</sup> “See, I have set before you today life and good, death and evil, <p><sup>16</sup> in that I command you today to love the Lord your God, to walk in His ways, and to keep His commandments, His statutes, and His judgments, that you may live and multiply; and the Lord your God will bless you in the land which you go to possess. <p><sup>17</sup> But if your heart turns away so that you do not hear, and are drawn away, and worship other gods and serve them, <p><sup>18</sup> I announce to you today that you shall surely perish; you shall not prolong _your_ days in the land which you cross over the Jordan to go in and possess. <p><sup>19</sup> I call heaven and earth as witnesses today against you, _that_ I have set before you life and death, blessing and cursing; therefore choose life, that both you and your descendants may live; <p><sup>20</sup> that you may love the Lord your God, that you may obey His voice, and that you may cling to Him, for He _is_ your life and the length of your days; and that you may dwell in the land which the Lord swore to your fathers, to Abraham, Isaac, and Jacob, to give them.”
+
+#### Footnotes
+
+1.  [Deuteronomy 30:1](#en-NKJV-5710 "Go to Deuteronomy 30:1") Lit. _cause them to return to your heart_
+2.  [Deuteronomy 30:9](#en-NKJV-5718 "Go to Deuteronomy 30:9") _offspring_
+3.  [Deuteronomy 30:11](#en-NKJV-5720 "Go to Deuteronomy 30:11") _not hidden from_
+
+#### Cross references
+
+1.  [Deuteronomy 30:1](#en-NKJV-5710 "Go to Deuteronomy 30:1") : [Lev. 26:40](/passage/?search=Leviticus%2026%3A40&version=NKJV)
+2.  [Deuteronomy 30:1](#en-NKJV-5710 "Go to Deuteronomy 30:1") : [Deut. 28:2](/passage/?search=Deuteronomy%2028%3A2&version=NKJV)
+3.  [Deuteronomy 30:1](#en-NKJV-5710 "Go to Deuteronomy 30:1") : [Deut. 28:15–45](/passage/?search=Deuteronomy%2028%3A15-Deuteronomy%2028%3A45&version=NKJV)
+4.  [Deuteronomy 30:1](#en-NKJV-5710 "Go to Deuteronomy 30:1") : [Deut. 4:29, 30](/passage/?search=Deuteronomy%204%3A29%2CDeuteronomy%204%3A30&version=NKJV)
+5.  [Deuteronomy 30:2](#en-NKJV-5711 "Go to Deuteronomy 30:2") : [Deut. 4:29, 30; Neh. 1:9; Is. 55:7; Lam. 3:40; Joel 2:12](/passage/?search=Deuteronomy%204%3A29%2CDeuteronomy%204%3A30%2CNehemiah%201%3A9%2CIsaiah%2055%3A7%2CLamentations%203%3A40%2CJoel%202%3A12&version=NKJV)
+6.  [Deuteronomy 30:3](#en-NKJV-5712 "Go to Deuteronomy 30:3") : [Ps. 106:45; Jer. 29:14; Lam. 3:22, 32](/passage/?search=Psalm%20106%3A45%2CJeremiah%2029%3A14%2CLamentations%203%3A22%2CLamentations%203%3A32&version=NKJV)
+7.  [Deuteronomy 30:3](#en-NKJV-5712 "Go to Deuteronomy 30:3") : [Ps. 147:2; Jer. 32:37; Ezek. 34:13](/passage/?search=Psalm%20147%3A2%2CJeremiah%2032%3A37%2CEzekiel%2034%3A13&version=NKJV)
+8.  [Deuteronomy 30:4](#en-NKJV-5713 "Go to Deuteronomy 30:4") : [Deut. 28:64; Neh. 1:9; Is. 62:11](/passage/?search=Deuteronomy%2028%3A64%2CNehemiah%201%3A9%2CIsaiah%2062%3A11&version=NKJV)
+9.  [Deuteronomy 30:6](#en-NKJV-5715 "Go to Deuteronomy 30:6") : [Deut. 10:16; Jer. 32:39; Ezek. 11:19](/passage/?search=Deuteronomy%2010%3A16%2CJeremiah%2032%3A39%2CEzekiel%2011%3A19&version=NKJV)
+10.  [Deuteronomy 30:7](#en-NKJV-5716 "Go to Deuteronomy 30:7") : [Is. 54:15–17; Jer. 30:16, 20](/passage/?search=Isaiah%2054%3A15-Isaiah%2054%3A17%2CJeremiah%2030%3A16%2CJeremiah%2030%3A20&version=NKJV)
+11.  [Deuteronomy 30:8](#en-NKJV-5717 "Go to Deuteronomy 30:8") : [Zeph. 3:20](/passage/?search=Zephaniah%203%3A20&version=NKJV)
+12.  [Deuteronomy 30:9](#en-NKJV-5718 "Go to Deuteronomy 30:9") : [Deut. 28:11](/passage/?search=Deuteronomy%2028%3A11&version=NKJV)
+13.  [Deuteronomy 30:9](#en-NKJV-5718 "Go to Deuteronomy 30:9") : [Deut. 28:63; Jer. 32:41](/passage/?search=Deuteronomy%2028%3A63%2CJeremiah%2032%3A41&version=NKJV)
+14.  [Deuteronomy 30:11](#en-NKJV-5720 "Go to Deuteronomy 30:11") : [Is. 45:19](/passage/?search=Isaiah%2045%3A19&version=NKJV)
+15.  [Deuteronomy 30:12](#en-NKJV-5721 "Go to Deuteronomy 30:12") : [Prov. 30:4; Rom. 10:6–8](/passage/?search=Proverbs%2030%3A4%2CRomans%2010%3A6-Romans%2010%3A8&version=NKJV)
+16.  [Deuteronomy 30:14](#en-NKJV-5723 "Go to Deuteronomy 30:14") : [Rom. 10:8](/passage/?search=Romans%2010%3A8&version=NKJV)
+17.  [Deuteronomy 30:15](#en-NKJV-5724 "Go to Deuteronomy 30:15") : [Deut. 30:1, 19](/passage/?search=Deuteronomy%2030%3A1%2CDeuteronomy%2030%3A19&version=NKJV)
+18.  [Deuteronomy 30:18](#en-NKJV-5727 "Go to Deuteronomy 30:18") : [Deut. 4:26; 8:19](/passage/?search=Deuteronomy%204%3A26%2CDeuteronomy%208%3A19&version=NKJV)
+19.  [Deuteronomy 30:19](#en-NKJV-5728 "Go to Deuteronomy 30:19") : [Deut. 4:26](/passage/?search=Deuteronomy%204%3A26&version=NKJV)
+20.  [Deuteronomy 30:19](#en-NKJV-5728 "Go to Deuteronomy 30:19") : [Deut. 30:15](/passage/?search=Deuteronomy%2030%3A15&version=NKJV)
+21.  [Deuteronomy 30:20](#en-NKJV-5729 "Go to Deuteronomy 30:20") : [Ps. 27:1; \[John 11:25; 14:6; Col. 3:4\]](/passage/?search=Psalm%2027%3A1%2CJohn%2011%3A25%2CJohn%2014%3A6%2CColossians%203%3A4&version=NKJV)

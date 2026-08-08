@@ -1,0 +1,72 @@
+### The Desert Years
+
+2 “Then we turned and journeyed into the wilderness of the Way of the Red Sea, as the Lord spoke to me, and we skirted Mount Seir for many days.<p><sup>2</sup> “And the Lord spoke to me, saying: <p><sup>3</sup> ‘You have skirted this mountain long enough; turn northward. <p><sup>4</sup> And command the people, saying, “You _are about to_ pass through the territory of your brethren, the descendants of Esau, who live in Seir; and they will be afraid of you. Therefore watch yourselves carefully. <p><sup>5</sup> Do not meddle with them, for I will not give you _any_ of their land, no, not so much as one footstep, because I have given Mount Seir to Esau _as_ a possession. <p><sup>6</sup> You shall buy food from them with money, that you may eat; and you shall also buy water from them with money, that you may drink.<p><sup>7</sup> “For the Lord your God has blessed you in all the work of your hand. He knows your trudging through this great wilderness. These forty years the Lord your God _has been_ with you; you have lacked nothing.” ’<p><sup>8</sup> “And when we passed beyond our brethren, the descendants of Esau who dwell in Seir, away from the road of the plain, away from Elath and Ezion Geber, we turned and passed by way of the Wilderness of Moab. <p><sup>9</sup> Then the Lord said to me, ‘Do not harass Moab, nor contend with them in battle, for I will not give you _any_ of their land _as_ a possession, because I have given Ar to the descendants of Lot _as_ a possession.’ ”<p><sup>10</sup> (The Emim had dwelt there in times past, a people as great and numerous and tall as the Anakim. <p><sup>11</sup> They were also regarded as giants, like the Anakim, but the Moabites call them Emim. <p><sup>12</sup> The Horites formerly dwelt in Seir, but the descendants of Esau dispossessed them and destroyed them from before them, and dwelt in their place, just as Israel did to the land of their possession which the Lord gave them.)<p><sup>13</sup> “ ‘Now rise and cross over the Valley of the Zered.’ So we crossed over the Valley of the Zered. <p><sup>14</sup> And the time we took to come from Kadesh Barnea until we crossed over the Valley of the Zered _was_ thirty-eight years, until all the generation of the men of war was consumed from the midst of the camp, just as the Lord had sworn to them. <p><sup>15</sup> For indeed the hand of the Lord was against them, to destroy them from the midst of the camp until they were consumed.<p><sup>16</sup> “So it was, when all the men of war had finally perished from among the people, <p><sup>17</sup> that the Lord spoke to me, saying: <p><sup>18</sup> ‘This day you are to cross over at Ar, the boundary of Moab. <p><sup>19</sup> And _when_ you come near the people of Ammon, do not harass them or meddle with them, for I will not give you _any_ of the land of the people of Ammon _as_ a possession, because I have given it to the descendants of Lot _as_ a possession.’ ”<p><sup>20</sup> (That was also regarded as a land of giants; giants formerly dwelt there. But the Ammonites call them Zamzummim, <p><sup>21</sup> a people as great and numerous and tall as the Anakim. But the Lord destroyed them before them, and they dispossessed them and dwelt in their place, <p><sup>22</sup> just as He had done for the descendants of Esau, who dwelt in Seir, when He destroyed the Horites from before them. They dispossessed them and dwelt in their place, even to this day. <p><sup>23</sup> And the Avim, who dwelt in villages as far as Gaza—the Caphtorim, who came from Caphtor, destroyed them and dwelt in their place.)<p><sup>24</sup> “ ‘Rise, take your journey, and cross over the River Arnon. Look, I have given into your hand Sihon the Amorite, king of Heshbon, and his land. Begin to possess _it,_ and engage him in battle. <p><sup>25</sup> This day I will begin to put the dread and fear of you upon the nations under the whole heaven, who shall hear the report of you, and shall tremble and be in anguish because of you.’
+
+### King Sihon Defeated
+
+<p><sup>26</sup> “And I sent messengers from the Wilderness of Kedemoth to Sihon king of Heshbon, with words of peace, saying, <p><sup>27</sup> ‘Let me pass through your land; I will keep strictly to the road, and I will turn neither to the right nor to the left. <p><sup>28</sup> You shall sell me food for money, that I may eat, and give me water for money, that I may drink; only let me pass through on foot, <p><sup>29</sup> just as the descendants of Esau who dwell in Seir and the Moabites who dwell in Ar did for me, until I cross the Jordan to the land which the Lord our God is giving us.’<p><sup>30</sup> “But Sihon king of Heshbon would not let us pass through, for the Lord your God hardened his spirit and made his heart obstinate, that He might deliver him into your hand, as _it is_ this day.<p><sup>31</sup> “And the Lord said to me, ‘See, I have begun to give Sihon and his land over to you. Begin to possess _it,_ that you may inherit his land.’ <p><sup>32</sup> Then Sihon and all his people came out against us to fight at Jahaz. <p><sup>33</sup> And the Lord our God delivered him over to us; so we defeated him, his sons, and all his people. <p><sup>34</sup> We took all his cities at that time, and we utterly destroyed the men, women, and little ones of every city; we left none remaining. <p><sup>35</sup> We took only the livestock as plunder for ourselves, with the spoil of the cities which we took. <p><sup>36</sup> From Aroer, which _is_ on the bank of the River Arnon, and _from_ the city that _is_ in the ravine, as far as Gilead, there was not one city too strong for us; the Lord our God delivered all to us. <p><sup>37</sup> Only you did not go near the land of the people of Ammon—anywhere along the River Jabbok, or to the cities of the mountains, or wherever the Lord our God had forbidden us.
+
+#### Footnotes
+
+1.  [Deuteronomy 2:1](#en-NKJV-4940 "Go to Deuteronomy 2:1") _circled around_
+2.  [Deuteronomy 2:7](#en-NKJV-4946 "Go to Deuteronomy 2:7") Lit. _goings_
+3.  [Deuteronomy 2:11](#en-NKJV-4950 "Go to Deuteronomy 2:11") Heb. _rephaim_
+4.  [Deuteronomy 2:12](#en-NKJV-4951 "Go to Deuteronomy 2:12") _stead_
+5.  [Deuteronomy 2:13](#en-NKJV-4952 "Go to Deuteronomy 2:13") _Wadi_ or _Brook_
+6.  [Deuteronomy 2:14](#en-NKJV-4953 "Go to Deuteronomy 2:14") _perished_
+7.  [Deuteronomy 2:15](#en-NKJV-4954 "Go to Deuteronomy 2:15") _perished_
+8.  [Deuteronomy 2:20](#en-NKJV-4959 "Go to Deuteronomy 2:20") Heb. _rephaim_
+9.  [Deuteronomy 2:24](#en-NKJV-4963 "Go to Deuteronomy 2:24") _to take possession_
+10.  [Deuteronomy 2:25](#en-NKJV-4964 "Go to Deuteronomy 2:25") _everywhere under the heavens_
+11.  [Deuteronomy 2:33](#en-NKJV-4972 "Go to Deuteronomy 2:33") Lit. _before us_
+
+#### Cross references
+
+1.  [Deuteronomy 2:1](#en-NKJV-4940 "Go to Deuteronomy 2:1") : [Deut. 1:40](/passage/?search=Deuteronomy%201%3A40&version=NKJV)
+2.  [Deuteronomy 2:1](#en-NKJV-4940 "Go to Deuteronomy 2:1") : [Num. 14:25](/passage/?search=Numbers%2014%3A25&version=NKJV)
+3.  [Deuteronomy 2:3](#en-NKJV-4942 "Go to Deuteronomy 2:3") : [Deut. 2:7, 14](/passage/?search=Deuteronomy%202%3A7%2CDeuteronomy%202%3A14&version=NKJV)
+4.  [Deuteronomy 2:4](#en-NKJV-4943 "Go to Deuteronomy 2:4") : [Num. 20:14–21](/passage/?search=Numbers%2020%3A14-Numbers%2020%3A21&version=NKJV)
+5.  [Deuteronomy 2:4](#en-NKJV-4943 "Go to Deuteronomy 2:4") : [Deut. 23:7](/passage/?search=Deuteronomy%2023%3A7&version=NKJV)
+6.  [Deuteronomy 2:5](#en-NKJV-4944 "Go to Deuteronomy 2:5") : [Gen. 36:8; Josh. 24:4](/passage/?search=Genesis%2036%3A8%2CJoshua%2024%3A4&version=NKJV)
+7.  [Deuteronomy 2:7](#en-NKJV-4946 "Go to Deuteronomy 2:7") : [Deut. 8:2–4; \[Matt. 6:8, 32\]](/passage/?search=Deuteronomy%208%3A2-Deuteronomy%208%3A4%2CMatthew%206%3A8%2CMatthew%206%3A32&version=NKJV)
+8.  [Deuteronomy 2:8](#en-NKJV-4947 "Go to Deuteronomy 2:8") : [Judg. 11:18; 1 Kin. 9:26](/passage/?search=Judges%2011%3A18%2C1%20Kings%209%3A26&version=NKJV)
+9.  [Deuteronomy 2:8](#en-NKJV-4947 "Go to Deuteronomy 2:8") : [Num. 21:4](/passage/?search=Numbers%2021%3A4&version=NKJV)
+10.  [Deuteronomy 2:9](#en-NKJV-4948 "Go to Deuteronomy 2:9") : [Num. 21:15, 28; Deut. 2:18, 29](/passage/?search=Numbers%2021%3A15%2CNumbers%2021%3A28%2CDeuteronomy%202%3A18%2CDeuteronomy%202%3A29&version=NKJV)
+11.  [Deuteronomy 2:9](#en-NKJV-4948 "Go to Deuteronomy 2:9") : [Gen. 19:36–38](/passage/?search=Genesis%2019%3A36-Genesis%2019%3A38&version=NKJV)
+12.  [Deuteronomy 2:10](#en-NKJV-4949 "Go to Deuteronomy 2:10") : [Gen. 14:5](/passage/?search=Genesis%2014%3A5&version=NKJV)
+13.  [Deuteronomy 2:10](#en-NKJV-4949 "Go to Deuteronomy 2:10") : [Num. 13:22, 33; Deut. 9:2](/passage/?search=Numbers%2013%3A22%2CNumbers%2013%3A33%2CDeuteronomy%209%3A2&version=NKJV)
+14.  [Deuteronomy 2:12](#en-NKJV-4951 "Go to Deuteronomy 2:12") : [Gen. 14:6; 36:20; Deut. 2:22](/passage/?search=Genesis%2014%3A6%2CGenesis%2036%3A20%2CDeuteronomy%202%3A22&version=NKJV)
+15.  [Deuteronomy 2:13](#en-NKJV-4952 "Go to Deuteronomy 2:13") : [Num. 21:12](/passage/?search=Numbers%2021%3A12&version=NKJV)
+16.  [Deuteronomy 2:14](#en-NKJV-4953 "Go to Deuteronomy 2:14") : [Num. 13:26](/passage/?search=Numbers%2013%3A26&version=NKJV)
+17.  [Deuteronomy 2:14](#en-NKJV-4953 "Go to Deuteronomy 2:14") : [Num. 14:33; 26:64; Deut. 1:34, 35](/passage/?search=Numbers%2014%3A33%2CNumbers%2026%3A64%2CDeuteronomy%201%3A34%2CDeuteronomy%201%3A35&version=NKJV)
+18.  [Deuteronomy 2:14](#en-NKJV-4953 "Go to Deuteronomy 2:14") : [Num. 14:35; Ezek. 20:15](/passage/?search=Numbers%2014%3A35%2CEzekiel%2020%3A15&version=NKJV)
+19.  [Deuteronomy 2:19](#en-NKJV-4958 "Go to Deuteronomy 2:19") : [Gen. 19:38; Num. 21:24](/passage/?search=Genesis%2019%3A38%2CNumbers%2021%3A24&version=NKJV)
+20.  [Deuteronomy 2:20](#en-NKJV-4959 "Go to Deuteronomy 2:20") : [Gen. 14:5](/passage/?search=Genesis%2014%3A5&version=NKJV)
+21.  [Deuteronomy 2:21](#en-NKJV-4960 "Go to Deuteronomy 2:21") : [Deut. 2:10](/passage/?search=Deuteronomy%202%3A10&version=NKJV)
+22.  [Deuteronomy 2:22](#en-NKJV-4961 "Go to Deuteronomy 2:22") : [Gen. 36:8; Deut. 2:5](/passage/?search=Genesis%2036%3A8%2CDeuteronomy%202%3A5&version=NKJV)
+23.  [Deuteronomy 2:22](#en-NKJV-4961 "Go to Deuteronomy 2:22") : [Gen. 14:6; 36:20–30](/passage/?search=Genesis%2014%3A6%2CGenesis%2036%3A20-Genesis%2036%3A30&version=NKJV)
+24.  [Deuteronomy 2:23](#en-NKJV-4962 "Go to Deuteronomy 2:23") : [Josh. 13:3](/passage/?search=Joshua%2013%3A3&version=NKJV)
+25.  [Deuteronomy 2:23](#en-NKJV-4962 "Go to Deuteronomy 2:23") : [Gen. 10:14; 1 Chr. 1:12; Jer. 47:4; Amos 9:7](/passage/?search=Genesis%2010%3A14%2C1%20Chronicles%201%3A12%2CJeremiah%2047%3A4%2CAmos%209%3A7&version=NKJV)
+26.  [Deuteronomy 2:24](#en-NKJV-4963 "Go to Deuteronomy 2:24") : [Num. 21:13, 14; Judg. 11:18](/passage/?search=Numbers%2021%3A13%2CNumbers%2021%3A14%2CJudges%2011%3A18&version=NKJV)
+27.  [Deuteronomy 2:24](#en-NKJV-4963 "Go to Deuteronomy 2:24") : [Deut. 1:4](/passage/?search=Deuteronomy%201%3A4&version=NKJV)
+28.  [Deuteronomy 2:25](#en-NKJV-4964 "Go to Deuteronomy 2:25") : [Ex. 23:27; Deut. 11:25; Josh. 2:9](/passage/?search=Exodus%2023%3A27%2CDeuteronomy%2011%3A25%2CJoshua%202%3A9&version=NKJV)
+29.  [Deuteronomy 2:25](#en-NKJV-4964 "Go to Deuteronomy 2:25") : [Ex. 15:14–16](/passage/?search=Exodus%2015%3A14-Exodus%2015%3A16&version=NKJV)
+30.  [Deuteronomy 2:26](#en-NKJV-4965 "Go to Deuteronomy 2:26") : [Num. 21:21–32](/passage/?search=Numbers%2021%3A21-Numbers%2021%3A32&version=NKJV)
+31.  [Deuteronomy 2:26](#en-NKJV-4965 "Go to Deuteronomy 2:26") : [Num. 21:21–32; Deut. 1:4; Judg. 11:19–21](/passage/?search=Numbers%2021%3A21-Numbers%2021%3A32%2CDeuteronomy%201%3A4%2CJudges%2011%3A19-Judges%2011%3A21&version=NKJV)
+32.  [Deuteronomy 2:26](#en-NKJV-4965 "Go to Deuteronomy 2:26") : [Deut. 20:10](/passage/?search=Deuteronomy%2020%3A10&version=NKJV)
+33.  [Deuteronomy 2:27](#en-NKJV-4966 "Go to Deuteronomy 2:27") : [Num. 21:21, 22; Judg. 11:19](/passage/?search=Numbers%2021%3A21%2CNumbers%2021%3A22%2CJudges%2011%3A19&version=NKJV)
+34.  [Deuteronomy 2:28](#en-NKJV-4967 "Go to Deuteronomy 2:28") : [Num. 20:19](/passage/?search=Numbers%2020%3A19&version=NKJV)
+35.  [Deuteronomy 2:29](#en-NKJV-4968 "Go to Deuteronomy 2:29") : [Num. 20:18; Deut. 23:3, 4; Judg. 11:17](/passage/?search=Numbers%2020%3A18%2CDeuteronomy%2023%3A3%2CDeuteronomy%2023%3A4%2CJudges%2011%3A17&version=NKJV)
+36.  [Deuteronomy 2:30](#en-NKJV-4969 "Go to Deuteronomy 2:30") : [Num. 21:23](/passage/?search=Numbers%2021%3A23&version=NKJV)
+37.  [Deuteronomy 2:30](#en-NKJV-4969 "Go to Deuteronomy 2:30") : [Josh. 11:20](/passage/?search=Joshua%2011%3A20&version=NKJV)
+38.  [Deuteronomy 2:30](#en-NKJV-4969 "Go to Deuteronomy 2:30") : [Ex. 4:21](/passage/?search=Exodus%204%3A21&version=NKJV)
+39.  [Deuteronomy 2:31](#en-NKJV-4970 "Go to Deuteronomy 2:31") : [Deut. 1:3, 8](/passage/?search=Deuteronomy%201%3A3%2CDeuteronomy%201%3A8&version=NKJV)
+40.  [Deuteronomy 2:32](#en-NKJV-4971 "Go to Deuteronomy 2:32") : [Num. 21:23](/passage/?search=Numbers%2021%3A23&version=NKJV)
+41.  [Deuteronomy 2:33](#en-NKJV-4972 "Go to Deuteronomy 2:33") : [Ex. 23:31; Deut. 7:2](/passage/?search=Exodus%2023%3A31%2CDeuteronomy%207%3A2&version=NKJV)
+42.  [Deuteronomy 2:33](#en-NKJV-4972 "Go to Deuteronomy 2:33") : [Num. 21:24](/passage/?search=Numbers%2021%3A24&version=NKJV)
+43.  [Deuteronomy 2:34](#en-NKJV-4973 "Go to Deuteronomy 2:34") : [Lev. 27:28](/passage/?search=Leviticus%2027%3A28&version=NKJV)
+44.  [Deuteronomy 2:36](#en-NKJV-4975 "Go to Deuteronomy 2:36") : [Deut. 3:12; 4:48; Josh. 13:9](/passage/?search=Deuteronomy%203%3A12%2CDeuteronomy%204%3A48%2CJoshua%2013%3A9&version=NKJV)
+45.  [Deuteronomy 2:36](#en-NKJV-4975 "Go to Deuteronomy 2:36") : [Josh. 13:9, 16](/passage/?search=Joshua%2013%3A9%2CJoshua%2013%3A16&version=NKJV)
+46.  [Deuteronomy 2:36](#en-NKJV-4975 "Go to Deuteronomy 2:36") : [Ps. 44:3](/passage/?search=Psalm%2044%3A3&version=NKJV)
+47.  [Deuteronomy 2:37](#en-NKJV-4976 "Go to Deuteronomy 2:37") : [Gen. 32:22; Num. 21:24; Deut. 3:16](/passage/?search=Genesis%2032%3A22%2CNumbers%2021%3A24%2CDeuteronomy%203%3A16&version=NKJV)
+48.  [Deuteronomy 2:37](#en-NKJV-4976 "Go to Deuteronomy 2:37") : [Deut. 2:5, 9, 19](/passage/?search=Deuteronomy%202%3A5%2CDeuteronomy%202%3A9%2CDeuteronomy%202%3A19&version=NKJV)

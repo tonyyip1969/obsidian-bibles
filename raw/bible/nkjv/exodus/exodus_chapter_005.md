@@ -1,0 +1,29 @@
+### First Encounter with Pharaoh
+
+5 Afterward Moses and Aaron went in and told Pharaoh, “Thus says the Lord God of Israel: ‘Let My people go, that they may hold a feast to Me in the wilderness.’ ”<p><sup>2</sup> And Pharaoh said, “Who _is_ the Lord, that I should obey His voice to let Israel go? I do not know the Lord, nor will I let Israel go.”<p><sup>3</sup> So they said, “The God of the Hebrews has met with us. Please, let us go three days’ journey into the desert and sacrifice to the Lord our God, lest He fall upon us with pestilence or with the sword.”<p><sup>4</sup> Then the king of Egypt said to them, “Moses and Aaron, why do you take the people from their work? Get _back_ to your labor.” <p><sup>5</sup> And Pharaoh said, “Look, the people of the land _are_ many now, and you make them rest from their labor!”<p><sup>6</sup> So the same day Pharaoh commanded the taskmasters of the people and their officers, saying, <p><sup>7</sup> “You shall no longer give the people straw to make brick as before. Let them go and gather straw for themselves. <p><sup>8</sup> And you shall lay on them the quota of bricks which they made before. You shall not reduce it. For they are idle; therefore they cry out, saying, ‘Let us go _and_ sacrifice to our God.’ <p><sup>9</sup> Let more work be laid on the men, that they may labor in it, and let them not regard false words.”<p><sup>10</sup> And the taskmasters of the people and their officers went out and spoke to the people, saying, “Thus says Pharaoh: ‘I will not give you straw. <p><sup>11</sup> Go, get yourselves straw where you can find it; yet none of your work will be reduced.’ ” <p><sup>12</sup> So the people were scattered abroad throughout all the land of Egypt to gather stubble instead of straw. <p><sup>13</sup> And the taskmasters forced _them_ to hurry, saying, “Fulfill your work, _your_ daily quota, as when there was straw.” <p><sup>14</sup> Also the officers of the children of Israel, whom Pharaoh’s taskmasters had set over them, were beaten _and_ were asked, “Why have you not fulfilled your task in making brick both yesterday and today, as before?”<p><sup>15</sup> Then the officers of the children of Israel came and cried out to Pharaoh, saying, “Why are you dealing thus with your servants? <p><sup>16</sup> There is no straw given to your servants, and they say to us, ‘Make brick!’ And indeed your servants _are_ beaten, but the fault _is_ in your _own_ people.”<p><sup>17</sup> But he said, “You _are_ idle! Idle! Therefore you say, ‘Let us go _and_ sacrifice to the Lord.’ <p><sup>18</sup> Therefore go now _and_ work; for no straw shall be given you, yet you shall deliver the quota of bricks.” <p><sup>19</sup> And the officers of the children of Israel saw _that_ they _were_ in trouble after it was said, “You shall not reduce _any_ bricks from your daily quota.”<p><sup>20</sup> Then, as they came out from Pharaoh, they met Moses and Aaron who stood there to meet them. <p><sup>21</sup> And they said to them, “Let the Lord look on you and judge, because you have made us abhorrent in the sight of Pharaoh and in the sight of his servants, to put a sword in their hand to kill us.”
+
+### Israel’s Deliverance Assured
+
+<p><sup>22</sup> So Moses returned to the Lord and said, “Lord, why have You brought trouble on this people? Why _is_ it You have sent me? <p><sup>23</sup> For since I came to Pharaoh to speak in Your name, he has done evil to this people; neither have You delivered Your people at all.”
+
+#### Footnotes
+
+1.  [Exodus 5:1](#en-NKJV-1634 "Go to Exodus 5:1") _keep a pilgrim-feast_
+2.  [Exodus 5:21](#en-NKJV-1654 "Go to Exodus 5:21") Lit. _our scent to stink before_
+
+#### Cross references
+
+1.  [Exodus 5:1](#en-NKJV-1634 "Go to Exodus 5:1") : [Ex. 3:18; 7:16; 10:9](/passage/?search=Exodus%203%3A18%2CExodus%207%3A16%2CExodus%2010%3A9&version=NKJV)
+2.  [Exodus 5:2](#en-NKJV-1635 "Go to Exodus 5:2") : [2 Kin. 18:35; 2 Chr. 32:14; Job 21:15](/passage/?search=2%20Kings%2018%3A35%2C2%20Chronicles%2032%3A14%2CJob%2021%3A15&version=NKJV)
+3.  [Exodus 5:2](#en-NKJV-1635 "Go to Exodus 5:2") : [Ex. 3:19; 7:14](/passage/?search=Exodus%203%3A19%2CExodus%207%3A14&version=NKJV)
+4.  [Exodus 5:3](#en-NKJV-1636 "Go to Exodus 5:3") : [Ex. 3:18; 7:16](/passage/?search=Exodus%203%3A18%2CExodus%207%3A16&version=NKJV)
+5.  [Exodus 5:3](#en-NKJV-1636 "Go to Exodus 5:3") : [Ex. 4:24; Num. 23:3](/passage/?search=Exodus%204%3A24%2CNumbers%2023%3A3&version=NKJV)
+6.  [Exodus 5:3](#en-NKJV-1636 "Go to Exodus 5:3") : [Ex. 9:15](/passage/?search=Exodus%209%3A15&version=NKJV)
+7.  [Exodus 5:4](#en-NKJV-1637 "Go to Exodus 5:4") : [Ex. 1:11; 2:11; 6:6](/passage/?search=Exodus%201%3A11%2CExodus%202%3A11%2CExodus%206%3A6&version=NKJV)
+8.  [Exodus 5:5](#en-NKJV-1638 "Go to Exodus 5:5") : [Ex. 1:7, 9](/passage/?search=Exodus%201%3A7%2CExodus%201%3A9&version=NKJV)
+9.  [Exodus 5:6](#en-NKJV-1639 "Go to Exodus 5:6") : [Ex. 1:11; 3:7; 5:10, 13, 14](/passage/?search=Exodus%201%3A11%2CExodus%203%3A7%2CExodus%205%3A10%2CExodus%205%3A13%2CExodus%205%3A14&version=NKJV)
+10.  [Exodus 5:7](#en-NKJV-1640 "Go to Exodus 5:7") : [Ex. 1:14](/passage/?search=Exodus%201%3A14&version=NKJV)
+11.  [Exodus 5:14](#en-NKJV-1647 "Go to Exodus 5:14") : [Ex. 5:6](/passage/?search=Exodus%205%3A6&version=NKJV)
+12.  [Exodus 5:14](#en-NKJV-1647 "Go to Exodus 5:14") : [Is. 10:24](/passage/?search=Isaiah%2010%3A24&version=NKJV)
+13.  [Exodus 5:21](#en-NKJV-1654 "Go to Exodus 5:21") : [Ex. 6:9; 14:11; 15:24; 16:2](/passage/?search=Exodus%206%3A9%2CExodus%2014%3A11%2CExodus%2015%3A24%2CExodus%2016%3A2&version=NKJV)
+14.  [Exodus 5:22](#en-NKJV-1655 "Go to Exodus 5:22") : [Ex. 3:1—4:17](/passage/?search=Exodus%203%3A1-Exodus%204%3A17&version=NKJV)

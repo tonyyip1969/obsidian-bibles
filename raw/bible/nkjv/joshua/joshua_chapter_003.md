@@ -1,0 +1,41 @@
+### Israel Crosses the Jordan
+
+3 Then Joshua rose early in the morning; and they set out from Acacia Grove and came to the Jordan, he and all the children of Israel, and lodged there before they crossed over. <p><sup>2</sup> So it was, after three days, that the officers went through the camp; <p><sup>3</sup> and they commanded the people, saying, “When you see the ark of the covenant of the Lord your God, and the priests, the Levites, bearing it, then you shall set out from your place and go after it. <p><sup>4</sup> Yet there shall be a space between you and it, about two thousand cubits by measure. Do not come near it, that you may know the way by which you must go, for you have not passed _this_ way before.”<p><sup>5</sup> And Joshua said to the people, “Sanctify yourselves, for tomorrow the Lord will do wonders among you.” <p><sup>6</sup> Then Joshua spoke to the priests, saying, “Take up the ark of the covenant and cross over before the people.”So they took up the ark of the covenant and went before the people.<p><sup>7</sup> And the Lord said to Joshua, “This day I will begin to exalt you in the sight of all Israel, that they may know that, as I was with Moses, _so_ I will be with you. <p><sup>8</sup> You shall command the priests who bear the ark of the covenant, saying, ‘When you have come to the edge of the water of the Jordan, you shall stand in the Jordan.’ ”<p><sup>9</sup> So Joshua said to the children of Israel, “Come here, and hear the words of the Lord your God.” <p><sup>10</sup> And Joshua said, “By this you shall know that the living God _is_ among you, and _that_ He will without fail drive out from before you the Canaanites and the Hittites and the Hivites and the Perizzites and the Girgashites and the Amorites and the Jebusites: <p><sup>11</sup> Behold, the ark of the covenant of the Lord of all the earth is crossing over before you into the Jordan. <p><sup>12</sup> Now therefore, take for yourselves twelve men from the tribes of Israel, one man from every tribe. <p><sup>13</sup> And it shall come to pass, as soon as the soles of the feet of the priests who bear the ark of the Lord, the Lord of all the earth, shall rest in the waters of the Jordan, _that_ the waters of the Jordan shall be cut off, the waters that come down from upstream, and they shall stand as a heap.”<p><sup>14</sup> So it was, when the people set out from their camp to cross over the Jordan, with the priests bearing the ark of the covenant before the people, <p><sup>15</sup> and as those who bore the ark came to the Jordan, and the feet of the priests who bore the ark dipped in the edge of the water (for the Jordan overflows all its banks during the whole time of harvest), <p><sup>16</sup> that the waters which came down from upstream stood _still, and_ rose in a heap very far away at Adam, the city that _is_ beside Zaretan. So the waters that went down into the Sea of the Arabah, the Salt Sea, failed, _and_ were cut off; and the people crossed over opposite Jericho. <p><sup>17</sup> Then the priests who bore the ark of the covenant of the Lord stood firm on dry ground in the midst of the Jordan; and all Israel crossed over on dry ground, until all the people had crossed completely over the Jordan.
+
+#### Footnotes
+
+1.  [Joshua 3:1](#en-NKJV-5895 "Go to Joshua 3:1") Heb. _Shittim_
+2.  [Joshua 3:3](#en-NKJV-5897 "Go to Joshua 3:3") _carrying_
+3.  [Joshua 3:5](#en-NKJV-5899 "Go to Joshua 3:5") _Consecrate_
+4.  [Joshua 3:7](#en-NKJV-5901 "Go to Joshua 3:7") _make you great_
+5.  [Joshua 3:16](#en-NKJV-5910 "Go to Joshua 3:16") Qr., many mss. and vss. _from Adam_
+
+#### Cross references
+
+1.  [Joshua 3:1](#en-NKJV-5895 "Go to Joshua 3:1") : [Josh. 2:1](/passage/?search=Joshua%202%3A1&version=NKJV)
+2.  [Joshua 3:2](#en-NKJV-5896 "Go to Joshua 3:2") : [Josh. 1:10, 11](/passage/?search=Joshua%201%3A10%2CJoshua%201%3A11&version=NKJV)
+3.  [Joshua 3:3](#en-NKJV-5897 "Go to Joshua 3:3") : [Num. 10:33](/passage/?search=Numbers%2010%3A33&version=NKJV)
+4.  [Joshua 3:3](#en-NKJV-5897 "Go to Joshua 3:3") : [Deut. 31:9, 25](/passage/?search=Deuteronomy%2031%3A9%2CDeuteronomy%2031%3A25&version=NKJV)
+5.  [Joshua 3:4](#en-NKJV-5898 "Go to Joshua 3:4") : [Ex. 19:12](/passage/?search=Exodus%2019%3A12&version=NKJV)
+6.  [Joshua 3:5](#en-NKJV-5899 "Go to Joshua 3:5") : [Ex. 19:10, 14, 15; Lev. 20:7; Num. 11:18; Josh. 7:13; 1 Sam. 16:5; Job 1:5; Joel 2:16](/passage/?search=Exodus%2019%3A10%2CExodus%2019%3A14%2CExodus%2019%3A15%2CLeviticus%2020%3A7%2CNumbers%2011%3A18%2CJoshua%207%3A13%2C1%20Samuel%2016%3A5%2CJob%201%3A5%2CJoel%202%3A16&version=NKJV)
+7.  [Joshua 3:6](#en-NKJV-5900 "Go to Joshua 3:6") : [Num. 4:15](/passage/?search=Numbers%204%3A15&version=NKJV)
+8.  [Joshua 3:7](#en-NKJV-5901 "Go to Joshua 3:7") : [Josh. 4:14; 1 Chr. 29:25; 2 Chr. 1:1](/passage/?search=Joshua%204%3A14%2C1%20Chronicles%2029%3A25%2C2%20Chronicles%201%3A1&version=NKJV)
+9.  [Joshua 3:7](#en-NKJV-5901 "Go to Joshua 3:7") : [Josh. 1:5, 9](/passage/?search=Joshua%201%3A5%2CJoshua%201%3A9&version=NKJV)
+10.  [Joshua 3:8](#en-NKJV-5902 "Go to Joshua 3:8") : [Josh. 3:3](/passage/?search=Joshua%203%3A3&version=NKJV)
+11.  [Joshua 3:8](#en-NKJV-5902 "Go to Joshua 3:8") : [Josh. 3:17](/passage/?search=Joshua%203%3A17&version=NKJV)
+12.  [Joshua 3:10](#en-NKJV-5904 "Go to Joshua 3:10") : [Deut. 5:26; Josh. 11:23; 1 Sam. 17:26; 2 Kin. 19:4; Hos. 1:10; Matt. 16:16; 1 Thess. 1:9](/passage/?search=Deuteronomy%205%3A26%2CJoshua%2011%3A23%2C1%20Samuel%2017%3A26%2C2%20Kings%2019%3A4%2CHosea%201%3A10%2CMatthew%2016%3A16%2C1%20Thessalonians%201%3A9&version=NKJV)
+13.  [Joshua 3:10](#en-NKJV-5904 "Go to Joshua 3:10") : [Ex. 33:2; Deut. 7:1; 18:12; Ps. 44:2](/passage/?search=Exodus%2033%3A2%2CDeuteronomy%207%3A1%2CDeuteronomy%2018%3A12%2CPsalm%2044%3A2&version=NKJV)
+14.  [Joshua 3:10](#en-NKJV-5904 "Go to Joshua 3:10") : [Acts 13:19](/passage/?search=Acts%2013%3A19&version=NKJV)
+15.  [Joshua 3:11](#en-NKJV-5905 "Go to Joshua 3:11") : [Josh. 3:13; Job 41:11; Ps. 24:1; Mic. 4:13; Zech. 4:14; 6:5](/passage/?search=Joshua%203%3A13%2CJob%2041%3A11%2CPsalm%2024%3A1%2CMicah%204%3A13%2CZechariah%204%3A14%2CZechariah%206%3A5&version=NKJV)
+16.  [Joshua 3:12](#en-NKJV-5906 "Go to Joshua 3:12") : [Josh. 4:2, 4](/passage/?search=Joshua%204%3A2%2CJoshua%204%3A4&version=NKJV)
+17.  [Joshua 3:13](#en-NKJV-5907 "Go to Joshua 3:13") : [Josh. 3:15, 16](/passage/?search=Joshua%203%3A15%2CJoshua%203%3A16&version=NKJV)
+18.  [Joshua 3:13](#en-NKJV-5907 "Go to Joshua 3:13") : [Josh. 3:11](/passage/?search=Joshua%203%3A11&version=NKJV)
+19.  [Joshua 3:13](#en-NKJV-5907 "Go to Joshua 3:13") : [Ps. 78:13; 114:3](/passage/?search=Psalm%2078%3A13%2CPsalm%20114%3A3&version=NKJV)
+20.  [Joshua 3:14](#en-NKJV-5908 "Go to Joshua 3:14") : [Ps. 132:8; Acts 7:44, 45](/passage/?search=Psalm%20132%3A8%2CActs%207%3A44%2CActs%207%3A45&version=NKJV)
+21.  [Joshua 3:15](#en-NKJV-5909 "Go to Joshua 3:15") : [Josh. 3:13](/passage/?search=Joshua%203%3A13&version=NKJV)
+22.  [Joshua 3:15](#en-NKJV-5909 "Go to Joshua 3:15") : [1 Chr. 12:15; Jer. 12:5; 49:19](/passage/?search=1%20Chronicles%2012%3A15%2CJeremiah%2012%3A5%2CJeremiah%2049%3A19&version=NKJV)
+23.  [Joshua 3:15](#en-NKJV-5909 "Go to Joshua 3:15") : [Josh. 4:18; 5:10, 12](/passage/?search=Joshua%204%3A18%2CJoshua%205%3A10%2CJoshua%205%3A12&version=NKJV)
+24.  [Joshua 3:16](#en-NKJV-5910 "Go to Joshua 3:16") : [1 Kin. 4:12; 7:46](/passage/?search=1%20Kings%204%3A12%2C1%20Kings%207%3A46&version=NKJV)
+25.  [Joshua 3:16](#en-NKJV-5910 "Go to Joshua 3:16") : [Deut. 3:17](/passage/?search=Deuteronomy%203%3A17&version=NKJV)
+26.  [Joshua 3:16](#en-NKJV-5910 "Go to Joshua 3:16") : [Gen. 14:3; Num. 34:3](/passage/?search=Genesis%2014%3A3%2CNumbers%2034%3A3&version=NKJV)
+27.  [Joshua 3:17](#en-NKJV-5911 "Go to Joshua 3:17") : [Gen. 50:24; Ex. 3:8; 6:1–8; 14:21, 22, 29; 33:1; Deut. 6:10; Heb. 11:29](/passage/?search=Genesis%2050%3A24%2CExodus%203%3A8%2CExodus%206%3A1-Exodus%206%3A8%2CExodus%2014%3A21%2CExodus%2014%3A22%2CExodus%2014%3A29%2CExodus%2033%3A1%2CDeuteronomy%206%3A10%2CHebrews%2011%3A29&version=NKJV)

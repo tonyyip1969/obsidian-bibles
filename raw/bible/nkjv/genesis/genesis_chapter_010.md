@@ -1,0 +1,38 @@
+### Nations Descended from Noah
+
+10 Now this _is_ the genealogy of the sons of Noah: Shem, Ham, and Japheth. And sons were born to them after the flood.<p><sup>2</sup> The sons of Japheth _were_ Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras. <p><sup>3</sup> The sons of Gomer _were_ Ashkenaz, Riphath, and Togarmah. <p><sup>4</sup> The sons of Javan _were_ Elishah, Tarshish, Kittim, and Dodanim. <p><sup>5</sup> From these the coastland _peoples_ of the Gentiles were separated into their lands, everyone according to his language, according to their families, into their nations.<p><sup>6</sup> The sons of Ham _were_ Cush, Mizraim, Put, and Canaan. <p><sup>7</sup> The sons of Cush _were_ Seba, Havilah, Sabtah, Raamah, and Sabtechah; and the sons of Raamah _were_ Sheba and Dedan.<p><sup>8</sup> Cush begot Nimrod; he began to be a mighty one on the earth. <p><sup>9</sup> He was a mighty hunter before the Lord; therefore it is said, “Like Nimrod the mighty hunter before the Lord.” <p><sup>10</sup> And the beginning of his kingdom was Babel, Erech, Accad, and Calneh, in the land of Shinar. <p><sup>11</sup> From that land he went to Assyria and built Nineveh, Rehoboth Ir, Calah, <p><sup>12</sup> and Resen between Nineveh and Calah (that _is_ the principal city).<p><sup>13</sup> Mizraim begot Ludim, Anamim, Lehabim, Naphtuhim, <p><sup>14</sup> Pathrusim, and Casluhim (from whom came the Philistines and Caphtorim).<p><sup>15</sup> Canaan begot Sidon his firstborn, and Heth; <p><sup>16</sup> the Jebusite, the Amorite, and the Girgashite; <p><sup>17</sup> the Hivite, the Arkite, and the Sinite; <p><sup>18</sup> the Arvadite, the Zemarite, and the Hamathite. Afterward the families of the Canaanites were dispersed. <p><sup>19</sup> And the border of the Canaanites was from Sidon as you go toward Gerar, as far as Gaza; then as you go toward Sodom, Gomorrah, Admah, and Zeboiim, as far as Lasha. <p><sup>20</sup> These _were_ the sons of Ham, according to their families, according to their languages, in their lands _and_ in their nations.<p><sup>21</sup> And _children_ were born also to Shem, the father of all the children of Eber, the brother of Japheth the elder. <p><sup>22</sup> The sons of Shem _were_ Elam, Asshur, Arphaxad, Lud, and Aram. <p><sup>23</sup> The sons of Aram _were_ Uz, Hul, Gether, and Mash. <p><sup>24</sup> Arphaxad begot Salah, and Salah begot Eber. <p><sup>25</sup> To Eber were born two sons: the name of one _was_ Peleg, for in his days the earth was divided; and his brother’s name _was_ Joktan. <p><sup>26</sup> Joktan begot Almodad, Sheleph, Hazarmaveth, Jerah, <p><sup>27</sup> Hadoram, Uzal, Diklah, <p><sup>28</sup> Obal, Abimael, Sheba, <p><sup>29</sup> Ophir, Havilah, and Jobab. All these _were_ the sons of Joktan. <p><sup>30</sup> And their dwelling place was from Mesha as you go toward Sephar, the mountain of the east. <p><sup>31</sup> These _were_ the sons of Shem, according to their families, according to their languages, in their lands, according to their nations.<p><sup>32</sup> These _were_ the families of the sons of Noah, according to their generations, in their nations; and from these the nations were divided on the earth after the flood.
+
+#### Footnotes
+
+1.  [Genesis 10:3](#en-NKJV-238 "Go to Genesis 10:3") _Diphath,_ [1 Chr. 1:6](/passage/?search=1Chr.1.6&version=NKJV)
+2.  [Genesis 10:4](#en-NKJV-239 "Go to Genesis 10:4") Sam. _Rodanim_ and [1 Chr. 1:7](/passage/?search=1Chr.1.7&version=NKJV)
+3.  [Genesis 10:6](#en-NKJV-241 "Go to Genesis 10:6") Or _Phut_
+4.  [Genesis 10:21](#en-NKJV-256 "Go to Genesis 10:21") Or _the older brother of Japheth_
+5.  [Genesis 10:23](#en-NKJV-258 "Go to Genesis 10:23") LXX _Meshech_ and [1 Chr. 1:17](/passage/?search=1Chr.1.17&version=NKJV)
+6.  [Genesis 10:24](#en-NKJV-259 "Go to Genesis 10:24") So with MT, Vg., Tg.; LXX _Arphaxad begot Cainan, and Cainan begot Salah_ (cf. [Luke 3:35](/passage/?search=Luke.3.35&version=NKJV), [36](/passage/?search=Luke.3.36&version=NKJV))
+7.  [Genesis 10:25](#en-NKJV-260 "Go to Genesis 10:25") Lit. _Division_
+8.  [Genesis 10:28](#en-NKJV-263 "Go to Genesis 10:28") _Ebal,_ [1 Chr. 1:22](/passage/?search=1Chr.1.22&version=NKJV)
+
+#### Cross references
+
+1.  [Genesis 10:1](#en-NKJV-236 "Go to Genesis 10:1") : [1 Chr. 1:5–27](/passage/?search=1%20Chronicles%201%3A5-1%20Chronicles%201%3A27&version=NKJV)
+2.  [Genesis 10:1](#en-NKJV-236 "Go to Genesis 10:1") : [Gen. 9:1, 7, 19](/passage/?search=Genesis%209%3A1%2CGenesis%209%3A7%2CGenesis%209%3A19&version=NKJV)
+3.  [Genesis 10:2](#en-NKJV-237 "Go to Genesis 10:2") : [1 Chr. 1:5–7](/passage/?search=1%20Chronicles%201%3A5-1%20Chronicles%201%3A7&version=NKJV)
+4.  [Genesis 10:5](#en-NKJV-240 "Go to Genesis 10:5") : [Gen. 11:8; Ps. 72:10; Jer. 2:10; 25:22](/passage/?search=Genesis%2011%3A8%2CPsalm%2072%3A10%2CJeremiah%202%3A10%2CJeremiah%2025%3A22&version=NKJV)
+5.  [Genesis 10:6](#en-NKJV-241 "Go to Genesis 10:6") : [1 Chr. 1:8–16](/passage/?search=1%20Chronicles%201%3A8-1%20Chronicles%201%3A16&version=NKJV)
+6.  [Genesis 10:8](#en-NKJV-243 "Go to Genesis 10:8") : [Mic. 5:6](/passage/?search=Micah%205%3A6&version=NKJV)
+7.  [Genesis 10:9](#en-NKJV-244 "Go to Genesis 10:9") : [Jer. 16:16; Mic. 7:2](/passage/?search=Jeremiah%2016%3A16%2CMicah%207%3A2&version=NKJV)
+8.  [Genesis 10:9](#en-NKJV-244 "Go to Genesis 10:9") : [Gen. 21:20](/passage/?search=Genesis%2021%3A20&version=NKJV)
+9.  [Genesis 10:10](#en-NKJV-245 "Go to Genesis 10:10") : [Mic. 5:6](/passage/?search=Micah%205%3A6&version=NKJV)
+10.  [Genesis 10:10](#en-NKJV-245 "Go to Genesis 10:10") : [Gen. 11:9](/passage/?search=Genesis%2011%3A9&version=NKJV)
+11.  [Genesis 10:11](#en-NKJV-246 "Go to Genesis 10:11") : [Gen. 25:18; 2 Kin. 19:36; Mic. 5:6](/passage/?search=Genesis%2025%3A18%2C2%20Kings%2019%3A36%2CMicah%205%3A6&version=NKJV)
+12.  [Genesis 10:14](#en-NKJV-249 "Go to Genesis 10:14") : [1 Chr. 1:12](/passage/?search=1%20Chronicles%201%3A12&version=NKJV)
+13.  [Genesis 10:15](#en-NKJV-250 "Go to Genesis 10:15") : [Gen. 23:3](/passage/?search=Genesis%2023%3A3&version=NKJV)
+14.  [Genesis 10:16](#en-NKJV-251 "Go to Genesis 10:16") : [Gen. 14:7; 15:19–21; Deut. 7:1; Neh. 9:8](/passage/?search=Genesis%2014%3A7%2CGenesis%2015%3A19-Genesis%2015%3A21%2CDeuteronomy%207%3A1%2CNehemiah%209%3A8&version=NKJV)
+15.  [Genesis 10:19](#en-NKJV-254 "Go to Genesis 10:19") : [Gen. 13:12, 14, 15, 17; 15:18–21; Num. 34:2–12](/passage/?search=Genesis%2013%3A12%2CGenesis%2013%3A14%2CGenesis%2013%3A15%2CGenesis%2013%3A17%2CGenesis%2015%3A18-Genesis%2015%3A21%2CNumbers%2034%3A2-Numbers%2034%3A12&version=NKJV)
+16.  [Genesis 10:22](#en-NKJV-257 "Go to Genesis 10:22") : [Gen. 11:10–26; 1 Chr. 1:17–28](/passage/?search=Genesis%2011%3A10-Genesis%2011%3A26%2C1%20Chronicles%201%3A17-1%20Chronicles%201%3A28&version=NKJV)
+17.  [Genesis 10:22](#en-NKJV-257 "Go to Genesis 10:22") : [Gen. 10:24; 11:10; Luke 3:36](/passage/?search=Genesis%2010%3A24%2CGenesis%2011%3A10%2CLuke%203%3A36&version=NKJV)
+18.  [Genesis 10:24](#en-NKJV-259 "Go to Genesis 10:24") : [Gen. 11:12; Luke 3:35](/passage/?search=Genesis%2011%3A12%2CLuke%203%3A35&version=NKJV)
+19.  [Genesis 10:25](#en-NKJV-260 "Go to Genesis 10:25") : [1 Chr. 1:19](/passage/?search=1%20Chronicles%201%3A19&version=NKJV)
+20.  [Genesis 10:32](#en-NKJV-267 "Go to Genesis 10:32") : [Gen. 10:1](/passage/?search=Genesis%2010%3A1&version=NKJV)
+21.  [Genesis 10:32](#en-NKJV-267 "Go to Genesis 10:32") : [Gen. 9:19; 11:8](/passage/?search=Genesis%209%3A19%2CGenesis%2011%3A8&version=NKJV)

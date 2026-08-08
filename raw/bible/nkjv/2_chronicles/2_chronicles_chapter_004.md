@@ -1,0 +1,39 @@
+### Furnishings of the Temple
+
+4 Moreover he made a bronze altar: twenty cubits was its length, twenty cubits its width, and ten cubits its height.<p><sup>2</sup> Then he made the Sea of cast _bronze,_ ten cubits from one brim to the other; _it was_ completely round. Its height _was_ five cubits, and a line of thirty cubits measured its circumference. <p><sup>3</sup> And under it _was_ the likeness of oxen encircling it all around, ten to a cubit, all the way around the Sea. The oxen _were_ cast in two rows, when it was cast. <p><sup>4</sup> It stood on twelve oxen: three looking toward the north, three looking toward the west, three looking toward the south, and three looking toward the east; the Sea _was set_ upon them, and all their back parts _pointed_ inward. <p><sup>5</sup> It _was_ a handbreadth thick; and its brim was shaped like the brim of a cup, _like_ a lily blossom. It contained three thousand baths.<p><sup>6</sup> He also made ten lavers, and put five on the right side and five on the left, to wash in them; such things as they offered for the burnt offering they would wash in them, but the Sea _was_ for the priests to wash in. <p><sup>7</sup> And he made ten lampstands of gold according to their design, and set _them_ in the temple, five on the right side and five on the left. <p><sup>8</sup> He also made ten tables, and placed _them_ in the temple, five on the right side and five on the left. And he made one hundred bowls of gold.<p><sup>9</sup> Furthermore he made the court of the priests, and the great court and doors for the court; and he overlaid these doors with bronze. <p><sup>10</sup> He set the Sea on the right side, toward the southeast.<p><sup>11</sup> Then Huram made the pots and the shovels and the bowls. So Huram finished doing the work that he was to do for King Solomon for the house of God: <p><sup>12</sup> the two pillars and the bowl-shaped capitals _that were_ on top of the two pillars; the two networks covering the two bowl-shaped capitals which _were_ on top of the pillars; <p><sup>13</sup> four hundred pomegranates for the two networks (two rows of pomegranates for each network, to cover the two bowl-shaped capitals that _were_ on the pillars); <p><sup>14</sup> he also made carts and the lavers on the carts; <p><sup>15</sup> one Sea and twelve oxen under it; <p><sup>16</sup> also the pots, the shovels, the forks—and all their articles Huram his master _craftsman_ made of burnished bronze for King Solomon for the house of the Lord.<p><sup>17</sup> In the plain of Jordan the king had them cast in clay molds, between Succoth and Zeredah. <p><sup>18</sup> And Solomon had all these articles made in such great abundance that the weight of the bronze was not determined.<p><sup>19</sup> Thus Solomon had all the furnishings made for the house of God: the altar of gold and the tables on which _was_ the showbread; <p><sup>20</sup> the lampstands with their lamps of pure gold, to burn in the prescribed manner in front of the inner sanctuary, <p><sup>21</sup> with the flowers and the lamps and the wick-trimmers of gold, of purest gold; <p><sup>22</sup> the trimmers, the bowls, the ladles, and the censers of pure gold. As for the entry of the sanctuary, its inner doors to the Most Holy _Place,_ and the doors of the main hall of the temple, _were_ gold.
+
+#### Footnotes
+
+1.  [2 Chronicles 4:2](#en-NKJV-11249 "Go to 2 Chronicles 4:2") Great laver or basin
+2.  [2 Chronicles 4:5](#en-NKJV-11252 "Go to 2 Chronicles 4:5") About 8,000 gallons; _two thousand,_ [1 Kin. 7:26](/passage/?search=1Kgs.7.26&version=NKJV)
+3.  [2 Chronicles 4:6](#en-NKJV-11253 "Go to 2 Chronicles 4:6") Great basin
+4.  [2 Chronicles 4:16](#en-NKJV-11263 "Go to 2 Chronicles 4:16") Lit. _father_
+5.  [2 Chronicles 4:17](#en-NKJV-11264 "Go to 2 Chronicles 4:17") _Zaretan,_ [1 Kin. 7:46](/passage/?search=1Kgs.7.46&version=NKJV)
+6.  [2 Chronicles 4:22](#en-NKJV-11269 "Go to 2 Chronicles 4:22") Lit. _house_
+
+#### Cross references
+
+1.  [2 Chronicles 4:1](#en-NKJV-11248 "Go to 2 Chronicles 4:1") : [1 Kin. 6:23–38; 7:13–51](/passage/?search=1%20Kings%206%3A23-1%20Kings%206%3A38%2C1%20Kings%207%3A13-1%20Kings%207%3A51&version=NKJV)
+2.  [2 Chronicles 4:1](#en-NKJV-11248 "Go to 2 Chronicles 4:1") : [Ex. 27:1, 2; 2 Kin. 16:14; Ezek. 43:13, 16](/passage/?search=Exodus%2027%3A1%2CExodus%2027%3A2%2C2%20Kings%2016%3A14%2CEzekiel%2043%3A13%2CEzekiel%2043%3A16&version=NKJV)
+3.  [2 Chronicles 4:2](#en-NKJV-11249 "Go to 2 Chronicles 4:2") : [Ex. 30:17–21; 1 Kin. 7:23–26](/passage/?search=Exodus%2030%3A17-Exodus%2030%3A21%2C1%20Kings%207%3A23-1%20Kings%207%3A26&version=NKJV)
+4.  [2 Chronicles 4:3](#en-NKJV-11250 "Go to 2 Chronicles 4:3") : [1 Kin. 7:24–26](/passage/?search=1%20Kings%207%3A24-1%20Kings%207%3A26&version=NKJV)
+5.  [2 Chronicles 4:4](#en-NKJV-11251 "Go to 2 Chronicles 4:4") : [1 Kin. 7:25](/passage/?search=1%20Kings%207%3A25&version=NKJV)
+6.  [2 Chronicles 4:6](#en-NKJV-11253 "Go to 2 Chronicles 4:6") : [1 Kin. 7:38, 40](/passage/?search=1%20Kings%207%3A38%2C1%20Kings%207%3A40&version=NKJV)
+7.  [2 Chronicles 4:6](#en-NKJV-11253 "Go to 2 Chronicles 4:6") : [Ex. 30:19–21](/passage/?search=Exodus%2030%3A19-Exodus%2030%3A21&version=NKJV)
+8.  [2 Chronicles 4:7](#en-NKJV-11254 "Go to 2 Chronicles 4:7") : [1 Kin. 7:49](/passage/?search=1%20Kings%207%3A49&version=NKJV)
+9.  [2 Chronicles 4:7](#en-NKJV-11254 "Go to 2 Chronicles 4:7") : [Ex. 25:31; 1 Chr. 28:12, 19](/passage/?search=Exodus%2025%3A31%2C1%20Chronicles%2028%3A12%2C1%20Chronicles%2028%3A19&version=NKJV)
+10.  [2 Chronicles 4:8](#en-NKJV-11255 "Go to 2 Chronicles 4:8") : [1 Kin. 7:48](/passage/?search=1%20Kings%207%3A48&version=NKJV)
+11.  [2 Chronicles 4:8](#en-NKJV-11255 "Go to 2 Chronicles 4:8") : [1 Chr. 28:17](/passage/?search=1%20Chronicles%2028%3A17&version=NKJV)
+12.  [2 Chronicles 4:9](#en-NKJV-11256 "Go to 2 Chronicles 4:9") : [1 Kin. 6:36](/passage/?search=1%20Kings%206%3A36&version=NKJV)
+13.  [2 Chronicles 4:9](#en-NKJV-11256 "Go to 2 Chronicles 4:9") : [2 Kin. 21:5](/passage/?search=2%20Kings%2021%3A5&version=NKJV)
+14.  [2 Chronicles 4:10](#en-NKJV-11257 "Go to 2 Chronicles 4:10") : [1 Kin. 7:39](/passage/?search=1%20Kings%207%3A39&version=NKJV)
+15.  [2 Chronicles 4:11](#en-NKJV-11258 "Go to 2 Chronicles 4:11") : [1 Kin. 7:40–51](/passage/?search=1%20Kings%207%3A40-1%20Kings%207%3A51&version=NKJV)
+16.  [2 Chronicles 4:12](#en-NKJV-11259 "Go to 2 Chronicles 4:12") : [1 Kin. 7:41](/passage/?search=1%20Kings%207%3A41&version=NKJV)
+17.  [2 Chronicles 4:13](#en-NKJV-11260 "Go to 2 Chronicles 4:13") : [1 Kin. 7:20](/passage/?search=1%20Kings%207%3A20&version=NKJV)
+18.  [2 Chronicles 4:14](#en-NKJV-11261 "Go to 2 Chronicles 4:14") : [1 Kin. 7:27, 43](/passage/?search=1%20Kings%207%3A27%2C1%20Kings%207%3A43&version=NKJV)
+19.  [2 Chronicles 4:16](#en-NKJV-11263 "Go to 2 Chronicles 4:16") : [1 Kin. 7:45; 2 Chr. 2:13](/passage/?search=1%20Kings%207%3A45%2C2%20Chronicles%202%3A13&version=NKJV)
+20.  [2 Chronicles 4:18](#en-NKJV-11265 "Go to 2 Chronicles 4:18") : [1 Kin. 7:47](/passage/?search=1%20Kings%207%3A47&version=NKJV)
+21.  [2 Chronicles 4:19](#en-NKJV-11266 "Go to 2 Chronicles 4:19") : [1 Kin. 7:48–50](/passage/?search=1%20Kings%207%3A48-1%20Kings%207%3A50&version=NKJV)
+22.  [2 Chronicles 4:19](#en-NKJV-11266 "Go to 2 Chronicles 4:19") : [Ex. 25:30](/passage/?search=Exodus%2025%3A30&version=NKJV)
+23.  [2 Chronicles 4:20](#en-NKJV-11267 "Go to 2 Chronicles 4:20") : [Ex. 27:20, 21](/passage/?search=Exodus%2027%3A20%2CExodus%2027%3A21&version=NKJV)
+24.  [2 Chronicles 4:21](#en-NKJV-11268 "Go to 2 Chronicles 4:21") : [Ex. 25:31](/passage/?search=Exodus%2025%3A31&version=NKJV)

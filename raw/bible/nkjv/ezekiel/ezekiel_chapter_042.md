@@ -1,0 +1,30 @@
+### The Chambers for the Priests
+
+42 Then he brought me out into the outer court, by the way toward the north; and he brought me into the chamber which _was_ opposite the separating courtyard, and which _was_ opposite the building toward the north. <p><sup>2</sup> Facing the length, _which was_ one hundred cubits (the width was fifty cubits), was the north door. <p><sup>3</sup> Opposite the inner court of twenty _cubits,_ and opposite the pavement of the outer court, _was_ gallery against gallery in three _stories._ <p><sup>4</sup> In front of the chambers, toward the inside, _was_ a walk ten cubits wide, at a distance of one cubit; and their doors faced north. <p><sup>5</sup> Now the upper chambers _were_ shorter, because the galleries took away _space_ from them more than from the lower and middle stories of the building. <p><sup>6</sup> For they _were_ in three _stories_ and did not have pillars like the pillars of the courts; therefore _the upper level_ was shortened more than the lower and middle levels from the ground up. <p><sup>7</sup> And a wall which _was_ outside ran parallel to the chambers, at the front of the chambers, toward the outer court; its length _was_ fifty cubits. <p><sup>8</sup> The length of the chambers toward the outer court _was_ fifty cubits, whereas that facing the temple _was_ one hundred cubits. <p><sup>9</sup> At the lower chambers _was_ the entrance on the east side, as one goes into them from the outer court.<p><sup>10</sup> Also _there were_ chambers in the thickness of the wall of the court toward the east, opposite the separating courtyard and opposite the building. <p><sup>11</sup> _There was_ a walk in front of them also, and their appearance _was_ like the chambers which _were_ toward the north; they _were_ as long and as wide as the others, and all their exits and entrances _were_ according to plan. <p><sup>12</sup> And corresponding to the doors of the chambers that _were_ facing south, as one enters them, _there was_ a door in front of the walk, the way directly in front of the wall toward the east.<p><sup>13</sup> Then he said to me, “The north chambers _and_ the south chambers, which _are_ opposite the separating courtyard, _are_ the holy chambers where the priests who approach the Lord shall eat the most holy offerings. There they shall lay the most holy offerings—the grain offering, the sin offering, and the trespass offering—for the place _is_ holy. <p><sup>14</sup> When the priests enter them, they shall not go out of the holy _chamber_ into the outer court; but there they shall leave their garments in which they minister, for they _are_ holy. They shall put on other garments; then they may approach _that_ which _is_ for the people.”
+
+### Outer Dimensions of the Temple
+
+<p><sup>15</sup> Now when he had finished measuring the inner temple, he brought me out through the gateway that faces toward the east, and measured it all around. <p><sup>16</sup> He measured the east side with the measuring rod, five hundred rods by the measuring rod all around. <p><sup>17</sup> He measured the north side, five hundred rods by the measuring rod all around. <p><sup>18</sup> He measured the south side, five hundred rods by the measuring rod. <p><sup>19</sup> He came around to the west side _and_ measured five hundred rods by the measuring rod. <p><sup>20</sup> He measured it on the four sides; it had a wall all around, five hundred _cubits_ long and five hundred wide, to separate the holy areas from the common.
+
+#### Footnotes
+
+1.  [Ezekiel 42:6](#en-NKJV-21559 "Go to Ezekiel 42:6") Or _narrowed_
+2.  [Ezekiel 42:15](#en-NKJV-21568 "Go to Ezekiel 42:15") Lit. _house_
+3.  [Ezekiel 42:16](#en-NKJV-21569 "Go to Ezekiel 42:16") About 10.5 feet, [Ezek. 40:5](/passage/?search=Ezek.40.5&version=NKJV)
+4.  [Ezekiel 42:20](#en-NKJV-21573 "Go to Ezekiel 42:20") Or _profane_
+
+#### Cross references
+
+1.  [Ezekiel 42:1](#en-NKJV-21554 "Go to Ezekiel 42:1") : [Ezek. 41:1](/passage/?search=Ezekiel%2041%3A1&version=NKJV)
+2.  [Ezekiel 42:1](#en-NKJV-21554 "Go to Ezekiel 42:1") : [Ezek. 40:20](/passage/?search=Ezekiel%2040%3A20&version=NKJV)
+3.  [Ezekiel 42:1](#en-NKJV-21554 "Go to Ezekiel 42:1") : [Ezek. 41:12, 15](/passage/?search=Ezekiel%2041%3A12%2CEzekiel%2041%3A15&version=NKJV)
+4.  [Ezekiel 42:3](#en-NKJV-21556 "Go to Ezekiel 42:3") : [Ezek. 40:17](/passage/?search=Ezekiel%2040%3A17&version=NKJV)
+5.  [Ezekiel 42:3](#en-NKJV-21556 "Go to Ezekiel 42:3") : [Ezek. 41:15, 16; 42:5](/passage/?search=Ezekiel%2041%3A15%2CEzekiel%2041%3A16%2CEzekiel%2042%3A5&version=NKJV)
+6.  [Ezekiel 42:8](#en-NKJV-21561 "Go to Ezekiel 42:8") : [Ezek. 41:13, 14](/passage/?search=Ezekiel%2041%3A13%2CEzekiel%2041%3A14&version=NKJV)
+7.  [Ezekiel 42:11](#en-NKJV-21564 "Go to Ezekiel 42:11") : [Ezek. 42:4](/passage/?search=Ezekiel%2042%3A4&version=NKJV)
+8.  [Ezekiel 42:13](#en-NKJV-21566 "Go to Ezekiel 42:13") : [Lev. 6:16, 26; 24:9; Ezek. 43:19](/passage/?search=Leviticus%206%3A16%2CLeviticus%206%3A26%2CLeviticus%2024%3A9%2CEzekiel%2043%3A19&version=NKJV)
+9.  [Ezekiel 42:13](#en-NKJV-21566 "Go to Ezekiel 42:13") : [Lev. 2:3, 10; 6:14, 17, 25](/passage/?search=Leviticus%202%3A3%2CLeviticus%202%3A10%2CLeviticus%206%3A14%2CLeviticus%206%3A17%2CLeviticus%206%3A25&version=NKJV)
+10.  [Ezekiel 42:14](#en-NKJV-21567 "Go to Ezekiel 42:14") : [Ezek. 44:19](/passage/?search=Ezekiel%2044%3A19&version=NKJV)
+11.  [Ezekiel 42:15](#en-NKJV-21568 "Go to Ezekiel 42:15") : [Ezek. 40:6; 43:1](/passage/?search=Ezekiel%2040%3A6%2CEzekiel%2043%3A1&version=NKJV)
+12.  [Ezekiel 42:20](#en-NKJV-21573 "Go to Ezekiel 42:20") : [\[Is. 60:18\]; Ezek. 40:5; Zech. 2:5](/passage/?search=Isaiah%2060%3A18%2CEzekiel%2040%3A5%2CZechariah%202%3A5&version=NKJV)
+13.  [Ezekiel 42:20](#en-NKJV-21573 "Go to Ezekiel 42:20") : [Ezek. 45:2; Rev. 21:16](/passage/?search=Ezekiel%2045%3A2%2CRevelation%2021%3A16&version=NKJV)

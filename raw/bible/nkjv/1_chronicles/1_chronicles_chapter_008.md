@@ -1,0 +1,33 @@
+### The Family Tree of King Saul of Benjamin
+
+8 Now Benjamin begot Bela his firstborn, Ashbel the second, Aharah the third, <p><sup>2</sup> Nohah the fourth, and Rapha the fifth. <p><sup>3</sup> The sons of Bela _were_ Addar, Gera, Abihud, <p><sup>4</sup> Abishua, Naaman, Ahoah, <p><sup>5</sup> Gera, Shephuphan, and Huram.<p><sup>6</sup> These _are_ the sons of Ehud, who were the heads of the fathers’ _houses_ of the inhabitants of Geba, and who forced them to move to Manahath: <p><sup>7</sup> Naaman, Ahijah, and Gera who forced them to move. He begot Uzza and Ahihud.<p><sup>8</sup> Also Shaharaim had children in the country of Moab, after he had sent away Hushim and Baara his wives. <p><sup>9</sup> By Hodesh his wife he begot Jobab, Zibia, Mesha, Malcam, <p><sup>10</sup> Jeuz, Sachiah, and Mirmah. These _were_ his sons, heads of their fathers’ _houses._<p><sup>11</sup> And by Hushim he begot Abitub and Elpaal. <p><sup>12</sup> The sons of Elpaal _were_ Eber, Misham, and Shemed, who built Ono and Lod with its towns; <p><sup>13</sup> and Beriah and Shema, who _were_ heads of their fathers’ _houses_ of the inhabitants of Aijalon, who drove out the inhabitants of Gath. <p><sup>14</sup> Ahio, Shashak, Jeremoth, <p><sup>15</sup> Zebadiah, Arad, Eder, <p><sup>16</sup> Michael, Ispah, and Joha _were_ the sons of Beriah. <p><sup>17</sup> Zebadiah, Meshullam, Hizki, Heber, <p><sup>18</sup> Ishmerai, Jizliah, and Jobab _were_ the sons of Elpaal. <p><sup>19</sup> Jakim, Zichri, Zabdi, <p><sup>20</sup> Elienai, Zillethai, Eliel, <p><sup>21</sup> Adaiah, Beraiah, and Shimrath _were_ the sons of Shimei. <p><sup>22</sup> Ishpan, Eber, Eliel, <p><sup>23</sup> Abdon, Zichri, Hanan, <p><sup>24</sup> Hananiah, Elam, Antothijah, <p><sup>25</sup> Iphdeiah, and Penuel _were_ the sons of Shashak. <p><sup>26</sup> Shamsherai, Shehariah, Athaliah, <p><sup>27</sup> Jaareshiah, Elijah, and Zichri _were_ the sons of Jeroham.<p><sup>28</sup> These _were_ heads of the fathers’ _houses_ by their generations, chief men. These dwelt in Jerusalem.<p><sup>29</sup> Now the father of Gibeon, whose wife’s name _was_ Maacah, dwelt at Gibeon. <p><sup>30</sup> And his firstborn son _was_ Abdon, then Zur, Kish, Baal, Nadab, <p><sup>31</sup> Gedor, Ahio, Zecher, <p><sup>32</sup> and Mikloth, _who_ begot Shimeah. They also dwelt alongside their relatives in Jerusalem, with their brethren. <p><sup>33</sup> Ner begot Kish, Kish begot Saul, and Saul begot Jonathan, Malchishua, Abinadab, and Esh-Baal. <p><sup>34</sup> The son of Jonathan _was_ Merib-Baal, and Merib-Baal begot Micah. <p><sup>35</sup> The sons of Micah _were_ Pithon, Melech, Tarea, and Ahaz. <p><sup>36</sup> And Ahaz begot Jehoaddah; Jehoaddah begot Alemeth, Azmaveth, and Zimri; and Zimri begot Moza. <p><sup>37</sup> Moza begot Binea, Raphah his son, Eleasah his son, _and_ Azel his son.<p><sup>38</sup> Azel had six sons whose names _were_ these: Azrikam, Bocheru, Ishmael, Sheariah, Obadiah, and Hanan. All these _were_ the sons of Azel. <p><sup>39</sup> And the sons of Eshek his brother _were_ Ulam his firstborn, Jeush the second, and Eliphelet the third.<p><sup>40</sup> The sons of Ulam were mighty men of valor—archers. _They_ had many sons and grandsons, one hundred and fifty _in all._ These _were_ all sons of Benjamin.
+
+#### Footnotes
+
+1.  [1 Chronicles 8:1](#en-NKJV-10577 "Go to 1 Chronicles 8:1") _Ahiram,_ [Num. 26:38](/passage/?search=Num.26.38&version=NKJV)
+2.  [1 Chronicles 8:3](#en-NKJV-10579 "Go to 1 Chronicles 8:3") _Ard,_ [Num. 26:40](/passage/?search=Num.26.40&version=NKJV)
+3.  [1 Chronicles 8:5](#en-NKJV-10581 "Go to 1 Chronicles 8:5") _Shupham,_ [Num. 26:39](/passage/?search=Num.26.39&version=NKJV), or _Shuppim,_ [1 Chr. 7:12](/passage/?search=1Chr.7.12&version=NKJV)
+4.  [1 Chronicles 8:21](#en-NKJV-10597 "Go to 1 Chronicles 8:21") _Shema,_ [1 Chr. 7:13](/passage/?search=1Chr.7.13&version=NKJV)
+5.  [1 Chronicles 8:29](#en-NKJV-10605 "Go to 1 Chronicles 8:29") _Jeiel,_ [1 Chr. 9:35](/passage/?search=1Chr.9.35&version=NKJV)
+6.  [1 Chronicles 8:31](#en-NKJV-10607 "Go to 1 Chronicles 8:31") _Zechariah,_ [1 Chr. 9:37](/passage/?search=1Chr.9.37&version=NKJV)
+7.  [1 Chronicles 8:32](#en-NKJV-10608 "Go to 1 Chronicles 8:32") _Shimeam,_ [1 Chr. 9:38](/passage/?search=1Chr.9.38&version=NKJV)
+8.  [1 Chronicles 8:32](#en-NKJV-10608 "Go to 1 Chronicles 8:32") Lit. _opposite_
+9.  [1 Chronicles 8:32](#en-NKJV-10608 "Go to 1 Chronicles 8:32") _brethren_
+10.  [1 Chronicles 8:33](#en-NKJV-10609 "Go to 1 Chronicles 8:33") Also the son of Gibeon, [1 Chr. 9:36](/passage/?search=1Chr.9.36&version=NKJV), [39](/passage/?search=1Chr.9.39&version=NKJV)
+11.  [1 Chronicles 8:33](#en-NKJV-10609 "Go to 1 Chronicles 8:33") _Jishui,_ [1 Sam. 14:49](/passage/?search=1Sam.14.49&version=NKJV)
+12.  [1 Chronicles 8:33](#en-NKJV-10609 "Go to 1 Chronicles 8:33") _Ishbosheth,_ [2 Sam. 2:8](/passage/?search=2Sam.2.8&version=NKJV)
+13.  [1 Chronicles 8:34](#en-NKJV-10610 "Go to 1 Chronicles 8:34") _Mephibosheth,_ [2 Sam. 4:4](/passage/?search=2Sam.4.4&version=NKJV)
+14.  [1 Chronicles 8:35](#en-NKJV-10611 "Go to 1 Chronicles 8:35") _Tahrea,_ [1 Chr. 9:41](/passage/?search=1Chr.9.41&version=NKJV)
+15.  [1 Chronicles 8:36](#en-NKJV-10612 "Go to 1 Chronicles 8:36") _Jarah,_ [1 Chr. 9:42](/passage/?search=1Chr.9.42&version=NKJV)
+16.  [1 Chronicles 8:37](#en-NKJV-10613 "Go to 1 Chronicles 8:37") _Raphaiah,_ [1 Chr. 9:43](/passage/?search=1Chr.9.43&version=NKJV)
+
+#### Cross references
+
+1.  [1 Chronicles 8:1](#en-NKJV-10577 "Go to 1 Chronicles 8:1") : [Gen. 46:21](/passage/?search=Genesis%2046%3A21&version=NKJV)
+2.  [1 Chronicles 8:1](#en-NKJV-10577 "Go to 1 Chronicles 8:1") : [Gen. 46:21; Num. 26:38; 1 Chr. 7:6](/passage/?search=Genesis%2046%3A21%2CNumbers%2026%3A38%2C1%20Chronicles%207%3A6&version=NKJV)
+3.  [1 Chronicles 8:6](#en-NKJV-10582 "Go to 1 Chronicles 8:6") : [1 Chr. 6:60](/passage/?search=1%20Chronicles%206%3A60&version=NKJV)
+4.  [1 Chronicles 8:6](#en-NKJV-10582 "Go to 1 Chronicles 8:6") : [1 Chr. 2:52](/passage/?search=1%20Chronicles%202%3A52&version=NKJV)
+5.  [1 Chronicles 8:13](#en-NKJV-10589 "Go to 1 Chronicles 8:13") : [1 Chr. 8:21](/passage/?search=1%20Chronicles%208%3A21&version=NKJV)
+6.  [1 Chronicles 8:29](#en-NKJV-10605 "Go to 1 Chronicles 8:29") : [1 Chr. 9:35–38](/passage/?search=1%20Chronicles%209%3A35-1%20Chronicles%209%3A38&version=NKJV)
+7.  [1 Chronicles 8:33](#en-NKJV-10609 "Go to 1 Chronicles 8:33") : [1 Sam. 14:51](/passage/?search=1%20Samuel%2014%3A51&version=NKJV)
+8.  [1 Chronicles 8:34](#en-NKJV-10610 "Go to 1 Chronicles 8:34") : [2 Sam. 9:12](/passage/?search=2%20Samuel%209%3A12&version=NKJV)

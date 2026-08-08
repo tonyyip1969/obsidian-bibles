@@ -1,0 +1,53 @@
+### The Family of Judah
+
+4 The sons of Judah _were_ Perez, Hezron, Carmi, Hur, and Shobal. <p><sup>2</sup> And Reaiah the son of Shobal begot Jahath, and Jahath begot Ahumai and Lahad. These _were_ the families of the Zorathites. <p><sup>3</sup> These _were the sons of_ the father of Etam: Jezreel, Ishma, and Idbash; and the name of their sister _was_ Hazelelponi; <p><sup>4</sup> and Penuel _was_ the father of Gedor, and Ezer _was the_ father of Hushah.These _were_ the sons of Hur, the firstborn of Ephrathah the father of Bethlehem.<p><sup>5</sup> And Ashhur the father of Tekoa had two wives, Helah and Naarah. <p><sup>6</sup> Naarah bore him Ahuzzam, Hepher, Temeni, and Haahashtari. These _were_ the sons of Naarah. <p><sup>7</sup> The sons of Helah _were_ Zereth, Zohar, and Ethnan; <p><sup>8</sup> and Koz begot Anub, Zobebah, and the families of Aharhel the son of Harum.<p><sup>9</sup> Now Jabez was more honorable than his brothers, and his mother called his name Jabez, saying, “Because I bore _him_ in pain.” <p><sup>10</sup> And Jabez called on the God of Israel saying, “Oh, that You would bless me indeed, and enlarge my territory, that Your hand would be with me, and that You would keep _me_ from evil, that I may not cause pain!” So God granted him what he requested.<p><sup>11</sup> Chelub the brother of Shuhah begot Mehir, who _was_ the father of Eshton. <p><sup>12</sup> And Eshton begot Beth-Rapha, Paseah, and Tehinnah the father of Ir-Nahash. These _were_ the men of Rechah.<p><sup>13</sup> The sons of Kenaz _were_ Othniel and Seraiah. The sons of Othniel _were_ Hathath, <p><sup>14</sup> and Meonothai _who_ begot Ophrah. Seraiah begot Joab the father of Ge Harashim, for they were craftsmen. <p><sup>15</sup> The sons of Caleb the son of Jephunneh _were_ Iru, Elah, and Naam. The son of Elah _was_ Kenaz. <p><sup>16</sup> The sons of Jehallelel _were_ Ziph, Ziphah, Tiria, and Asarel. <p><sup>17</sup> The sons of Ezrah _were_ Jether, Mered, Epher, and Jalon. And _Mered’s wife_ bore Miriam, Shammai, and Ishbah the father of Eshtemoa. <p><sup>18</sup> (His wife Jehudijah bore Jered the father of Gedor, Heber the father of Sochoh, and Jekuthiel the father of Zanoah.) And these were the sons of Bithiah the daughter of Pharaoh, whom Mered took.<p><sup>19</sup> The sons of Hodiah’s wife, the sister of Naham, _were_ the fathers of Keilah the Garmite and of Eshtemoa the Maachathite. <p><sup>20</sup> And the sons of Shimon _were_ Amnon, Rinnah, Ben-Hanan, and Tilon. And the sons of Ishi _were_ Zoheth and Ben-Zoheth.<p><sup>21</sup> The sons of Shelah the son of Judah _were_ Er the father of Lecah, Laadah the father of Mareshah, and the families of the house of the linen workers of the house of Ashbea; <p><sup>22</sup> also Jokim, the men of Chozeba, and Joash; Saraph, who ruled in Moab, and Jashubi-Lehem. Now the records are ancient. <p><sup>23</sup> These _were_ the potters and those who dwell at Netaim and Gederah; there they dwelt with the king for his work.
+
+### The Family of Simeon
+
+<p><sup>24</sup> The sons of Simeon _were_ Nemuel, Jamin, Jarib, Zerah, _and_ Shaul, <p><sup>25</sup> Shallum his son, Mibsam his son, and Mishma his son. <p><sup>26</sup> And the sons of Mishma _were_ Hamuel his son, Zacchur his son, and Shimei his son. <p><sup>27</sup> Shimei had sixteen sons and six daughters; but his brothers did not have many children, nor did any of their families multiply as much as the children of Judah.<p><sup>28</sup> They dwelt at Beersheba, Moladah, Hazar Shual, <p><sup>29</sup> Bilhah, Ezem, Tolad, <p><sup>30</sup> Bethuel, Hormah, Ziklag, <p><sup>31</sup> Beth Marcaboth, Hazar Susim, Beth Biri, and at Shaaraim. These _were_ their cities until the reign of David. <p><sup>32</sup> And their villages _were_ Etam, Ain, Rimmon, Tochen, and Ashan—five cities— <p><sup>33</sup> and all the villages that _were_ around these cities as far as Baal. These _were_ their dwelling places, and they maintained their genealogy: <p><sup>34</sup> Meshobab, Jamlech, and Joshah the son of Amaziah; <p><sup>35</sup> Joel, and Jehu the son of Joshibiah, the son of Seraiah, the son of Asiel; <p><sup>36</sup> Elioenai, Jaakobah, Jeshohaiah, Asaiah, Adiel, Jesimiel, and Benaiah; <p><sup>37</sup> Ziza the son of Shiphi, the son of Allon, the son of Jedaiah, the son of Shimri, the son of Shemaiah— <p><sup>38</sup> these mentioned by name _were_ leaders in their families, and their father’s house increased greatly.<p><sup>39</sup> So they went to the entrance of Gedor, as far as the east side of the valley, to seek pasture for their flocks. <p><sup>40</sup> And they found rich, good pasture, and the land _was_ broad, quiet, and peaceful; for some Hamites formerly lived there.<p><sup>41</sup> These recorded by name came in the days of Hezekiah king of Judah; and they attacked their tents and the Meunites who were found there, and utterly destroyed them, as it is to this day. So they dwelt in their place, because _there was_ pasture for their flocks there. <p><sup>42</sup> Now _some_ of them, five hundred men of the sons of Simeon, went to Mount Seir, having as their captains Pelatiah, Neariah, Rephaiah, and Uzziel, the sons of Ishi. <p><sup>43</sup> And they defeated the rest of the Amalekites who had escaped. They have dwelt there to this day.
+
+#### Footnotes
+
+1.  [1 Chronicles 4:1](#en-NKJV-10387 "Go to 1 Chronicles 4:1") _Chelubai,_ [1 Chr. 2:9](/passage/?search=1Chr.2.9&version=NKJV) or _Caleb,_ [1 Chr. 2:18](/passage/?search=1Chr.2.18&version=NKJV)
+2.  [1 Chronicles 4:2](#en-NKJV-10388 "Go to 1 Chronicles 4:2") _Haroeh,_ [1 Chr. 2:52](/passage/?search=1Chr.2.52&version=NKJV)
+3.  [1 Chronicles 4:9](#en-NKJV-10395 "Go to 1 Chronicles 4:9") Lit. _He Will Cause Pain_
+4.  [1 Chronicles 4:10](#en-NKJV-10396 "Go to 1 Chronicles 4:10") _border_
+5.  [1 Chronicles 4:12](#en-NKJV-10398 "Go to 1 Chronicles 4:12") Lit. _City of Nahash_
+6.  [1 Chronicles 4:13](#en-NKJV-10399 "Go to 1 Chronicles 4:13") LXX, Vg. add _and Meonothai_
+7.  [1 Chronicles 4:14](#en-NKJV-10400 "Go to 1 Chronicles 4:14") Lit. _Valley of Craftsmen_
+8.  [1 Chronicles 4:15](#en-NKJV-10401 "Go to 1 Chronicles 4:15") Or _Uknaz_
+9.  [1 Chronicles 4:17](#en-NKJV-10403 "Go to 1 Chronicles 4:17") Lit. _she_
+10.  [1 Chronicles 4:18](#en-NKJV-10404 "Go to 1 Chronicles 4:18") Or _His Judean wife_
+11.  [1 Chronicles 4:22](#en-NKJV-10408 "Go to 1 Chronicles 4:22") Lit. _words_
+12.  [1 Chronicles 4:23](#en-NKJV-10409 "Go to 1 Chronicles 4:23") Lit. _Plants_
+13.  [1 Chronicles 4:23](#en-NKJV-10409 "Go to 1 Chronicles 4:23") Lit. _Hedges_
+14.  [1 Chronicles 4:24](#en-NKJV-10410 "Go to 1 Chronicles 4:24") _Jemuel,_ [Gen. 46:10](/passage/?search=Gen.46.10&version=NKJV); [Ex. 6:15](/passage/?search=Exod.6.15&version=NKJV); [Num. 26:12](/passage/?search=Num.26.12&version=NKJV)
+15.  [1 Chronicles 4:24](#en-NKJV-10410 "Go to 1 Chronicles 4:24") _Jachin,_ [Gen. 46:10](/passage/?search=Gen.46.10&version=NKJV); [Num. 26:12](/passage/?search=Num.26.12&version=NKJV)
+16.  [1 Chronicles 4:24](#en-NKJV-10410 "Go to 1 Chronicles 4:24") _Zohar,_ [Gen. 46:10](/passage/?search=Gen.46.10&version=NKJV); [Ex. 6:15](/passage/?search=Exod.6.15&version=NKJV)
+17.  [1 Chronicles 4:29](#en-NKJV-10415 "Go to 1 Chronicles 4:29") _Balah,_ [Josh. 19:3](/passage/?search=Josh.19.3&version=NKJV)
+18.  [1 Chronicles 4:29](#en-NKJV-10415 "Go to 1 Chronicles 4:29") _Eltolad,_ [Josh. 19:4](/passage/?search=Josh.19.4&version=NKJV)
+19.  [1 Chronicles 4:31](#en-NKJV-10417 "Go to 1 Chronicles 4:31") _Hazar Susah,_ [Josh. 19:5](/passage/?search=Josh.19.5&version=NKJV)
+20.  [1 Chronicles 4:32](#en-NKJV-10418 "Go to 1 Chronicles 4:32") _Ether,_ [Josh. 19:7](/passage/?search=Josh.19.7&version=NKJV)
+21.  [1 Chronicles 4:33](#en-NKJV-10419 "Go to 1 Chronicles 4:33") _Baalath Beer,_ [Josh. 19:8](/passage/?search=Josh.19.8&version=NKJV)
+22.  [1 Chronicles 4:41](#en-NKJV-10427 "Go to 1 Chronicles 4:41") Lit. _struck_
+23.  [1 Chronicles 4:43](#en-NKJV-10429 "Go to 1 Chronicles 4:43") Lit. _struck_
+
+#### Cross references
+
+1.  [1 Chronicles 4:1](#en-NKJV-10387 "Go to 1 Chronicles 4:1") : [Gen. 38:29; 46:12](/passage/?search=Genesis%2038%3A29%2CGenesis%2046%3A12&version=NKJV)
+2.  [1 Chronicles 4:4](#en-NKJV-10390 "Go to 1 Chronicles 4:4") : [Ex. 31:2; 1 Chr. 2:50](/passage/?search=Exodus%2031%3A2%2C1%20Chronicles%202%3A50&version=NKJV)
+3.  [1 Chronicles 4:5](#en-NKJV-10391 "Go to 1 Chronicles 4:5") : [1 Chr. 2:24](/passage/?search=1%20Chronicles%202%3A24&version=NKJV)
+4.  [1 Chronicles 4:9](#en-NKJV-10395 "Go to 1 Chronicles 4:9") : [Gen. 34:19](/passage/?search=Genesis%2034%3A19&version=NKJV)
+5.  [1 Chronicles 4:11](#en-NKJV-10397 "Go to 1 Chronicles 4:11") : [Job 8:1](/passage/?search=Job%208%3A1&version=NKJV)
+6.  [1 Chronicles 4:13](#en-NKJV-10399 "Go to 1 Chronicles 4:13") : [Josh. 15:17; Judg. 3:9, 11](/passage/?search=Joshua%2015%3A17%2CJudges%203%3A9%2CJudges%203%3A11&version=NKJV)
+7.  [1 Chronicles 4:14](#en-NKJV-10400 "Go to 1 Chronicles 4:14") : [Neh. 11:35](/passage/?search=Nehemiah%2011%3A35&version=NKJV)
+8.  [1 Chronicles 4:15](#en-NKJV-10401 "Go to 1 Chronicles 4:15") : [Josh. 14:6, 14; 15:13, 17; 1 Chr. 6:56](/passage/?search=Joshua%2014%3A6%2CJoshua%2014%3A14%2CJoshua%2015%3A13%2CJoshua%2015%3A17%2C1%20Chronicles%206%3A56&version=NKJV)
+9.  [1 Chronicles 4:19](#en-NKJV-10405 "Go to 1 Chronicles 4:19") : [2 Kin. 25:23](/passage/?search=2%20Kings%2025%3A23&version=NKJV)
+10.  [1 Chronicles 4:21](#en-NKJV-10407 "Go to 1 Chronicles 4:21") : [Gen. 38:11, 14](/passage/?search=Genesis%2038%3A11%2CGenesis%2038%3A14&version=NKJV)
+11.  [1 Chronicles 4:21](#en-NKJV-10407 "Go to 1 Chronicles 4:21") : [Gen. 38:1–5; 46:12](/passage/?search=Genesis%2038%3A1-Genesis%2038%3A5%2CGenesis%2046%3A12&version=NKJV)
+12.  [1 Chronicles 4:24](#en-NKJV-10410 "Go to 1 Chronicles 4:24") : [Gen. 46:10](/passage/?search=Genesis%2046%3A10&version=NKJV)
+13.  [1 Chronicles 4:24](#en-NKJV-10410 "Go to 1 Chronicles 4:24") : [Num. 26:12–14](/passage/?search=Numbers%2026%3A12-Numbers%2026%3A14&version=NKJV)
+14.  [1 Chronicles 4:27](#en-NKJV-10413 "Go to 1 Chronicles 4:27") : [Num. 2:9](/passage/?search=Numbers%202%3A9&version=NKJV)
+15.  [1 Chronicles 4:41](#en-NKJV-10427 "Go to 1 Chronicles 4:41") : [2 Kin. 18:8](/passage/?search=2%20Kings%2018%3A8&version=NKJV)
+16.  [1 Chronicles 4:41](#en-NKJV-10427 "Go to 1 Chronicles 4:41") : [2 Kin. 19:11](/passage/?search=2%20Kings%2019%3A11&version=NKJV)
+17.  [1 Chronicles 4:43](#en-NKJV-10429 "Go to 1 Chronicles 4:43") : [Ex. 17:14; 1 Sam. 15:8; 30:17](/passage/?search=Exodus%2017%3A14%2C1%20Samuel%2015%3A8%2C1%20Samuel%2030%3A17&version=NKJV)

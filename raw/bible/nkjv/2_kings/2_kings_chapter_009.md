@@ -1,0 +1,63 @@
+### Jehu Anointed King of Israel
+
+9 And Elisha the prophet called one of the sons of the prophets, and said to him, “Get yourself ready, take this flask of oil in your hand, and go to Ramoth Gilead. <p><sup>2</sup> Now when you arrive at that place, look there for Jehu the son of Jehoshaphat, the son of Nimshi, and go in and make him rise up from among his associates, and take him to an inner room. <p><sup>3</sup> Then take the flask of oil, and pour _it_ on his head, and say, ‘Thus says the Lord: “I have anointed you king over Israel.” ’ Then open the door and flee, and do not delay.”<p><sup>4</sup> So the young man, the servant of the prophet, went to Ramoth Gilead. <p><sup>5</sup> And when he arrived, there _were_ the captains of the army sitting; and he said, “I have a message for you, Commander.”Jehu said, “For which _one_ of us?”And he said, “For you, Commander.” <p><sup>6</sup> Then he arose and went into the house. And he poured the oil on his head, and said to him, “Thus says the Lord God of Israel: ‘I have anointed you king over the people of the Lord, over Israel. <p><sup>7</sup> You shall strike down the house of Ahab your master, that I may avenge the blood of My servants the prophets, and the blood of all the servants of the Lord, at the hand of Jezebel. <p><sup>8</sup> For the whole house of Ahab shall perish; and I will cut off from Ahab all the males in Israel, both bond and free. <p><sup>9</sup> So I will make the house of Ahab like the house of Jeroboam the son of Nebat, and like the house of Baasha the son of Ahijah. <p><sup>10</sup> The dogs shall eat Jezebel on the plot _of ground_ at Jezreel, and _there shall be_ none to bury _her._’ ” And he opened the door and fled.<p><sup>11</sup> Then Jehu came out to the servants of his master, and _one_ said to him, “_Is_ all well? Why did this madman come to you?”And he said to them, “You know the man and his babble.”<p><sup>12</sup> And they said, “A lie! Tell us now.”So he said, “Thus and thus he spoke to me, saying, ‘Thus says the Lord: “I have anointed you king over Israel.” ’ ”<p><sup>13</sup> Then each man hastened to take his garment and put _it_ under him on the top of the steps; and they blew trumpets, saying, “Jehu is king!”
+
+### Joram of Israel Killed
+
+<p><sup>14</sup> So Jehu the son of Jehoshaphat, the son of Nimshi, conspired against Joram. (Now Joram had been defending Ramoth Gilead, he and all Israel, against Hazael king of Syria. <p><sup>15</sup> But King Joram had returned to Jezreel to recover from the wounds which the Syrians had inflicted on him when he fought with Hazael king of Syria.) And Jehu said, “If you are so minded, let no one leave _or_ escape from the city to go and tell _it_ in Jezreel.” <p><sup>16</sup> So Jehu rode in a chariot and went to Jezreel, for Joram was laid up there; and Ahaziah king of Judah had come down to see Joram.<p><sup>17</sup> Now a watchman stood on the tower in Jezreel, and he saw the company of Jehu as he came, and said, “I see a company of men.”And Joram said, “Get a horseman and send him to meet them, and let him say, ‘_Is it_ peace?’ ”<p><sup>18</sup> So the horseman went to meet him, and said, “Thus says the king: ‘_Is it_ peace?’ ”And Jehu said, “What have you to do with peace? Turn around and follow me.”So the watchman reported, saying, “The messenger went to them, but is not coming back.”<p><sup>19</sup> Then he sent out a second horseman who came to them, and said, “Thus says the king: ‘_Is it_ peace?’ ”And Jehu answered, “What have you to do with peace? Turn around and follow me.”<p><sup>20</sup> So the watchman reported, saying, “He went up to them and is not coming back; and the driving _is_ like the driving of Jehu the son of Nimshi, for he drives furiously!”<p><sup>21</sup> Then Joram said, “Make ready.” And his chariot was made ready. Then Joram king of Israel and Ahaziah king of Judah went out, each in his chariot; and they went out to meet Jehu, and met him on the property of Naboth the Jezreelite. <p><sup>22</sup> Now it happened, when Joram saw Jehu, that he said, “_Is it_ peace, Jehu?”So he answered, “What peace, as long as the harlotries of your mother Jezebel and her witchcraft _are so_ many?”<p><sup>23</sup> Then Joram turned around and fled, and said to Ahaziah, “Treachery, Ahaziah!” <p><sup>24</sup> Now Jehu drew his bow with full strength and shot Jehoram between his arms; and the arrow came out at his heart, and he sank down in his chariot. <p><sup>25</sup> Then _Jehu_ said to Bidkar his captain, “Pick _him_ up, _and_ throw him into the tract of the field of Naboth the Jezreelite; for remember, when you and I were riding together behind Ahab his father, that the Lord laid this burden upon him: <p><sup>26</sup> ‘Surely I saw yesterday the blood of Naboth and the blood of his sons,’ says the Lord, ‘and I will repay you in this plot,’ says the Lord. Now therefore, take _and_ throw him on the plot _of ground,_ according to the word of the Lord.”
+
+### Ahaziah of Judah Killed
+
+<p><sup>27</sup> But when Ahaziah king of Judah saw _this,_ he fled by the road to Beth Haggan. So Jehu pursued him, and said, “Shoot him also in the chariot.” _And they shot him_ at the Ascent of Gur, which is by Ibleam. Then he fled to Megiddo, and died there. <p><sup>28</sup> And his servants carried him in the chariot to Jerusalem, and buried him in his tomb with his fathers in the City of David. <p><sup>29</sup> In the eleventh year of Joram the son of Ahab, Ahaziah had become king over Judah.
+
+### Jezebel’s Violent Death
+
+<p><sup>30</sup> Now when Jehu had come to Jezreel, Jezebel heard _of it;_ and she put paint on her eyes and adorned her head, and looked through a window. <p><sup>31</sup> Then, as Jehu entered at the gate, she said, “_Is it_ peace, Zimri, murderer of your master?”<p><sup>32</sup> And he looked up at the window, and said, “Who _is_ on my side? Who?” So two _or_ three eunuchs looked out at him. <p><sup>33</sup> Then he said, “Throw her down.” So they threw her down, and _some_ of her blood spattered on the wall and on the horses; and he trampled her underfoot. <p><sup>34</sup> And when he had gone in, he ate and drank. Then he said, “Go now, see to this accursed _woman,_ and bury her, for she was a king’s daughter.” <p><sup>35</sup> So they went to bury her, but they found no more of her than the skull and the feet and the palms of _her_ hands. <p><sup>36</sup> Therefore they came back and told him. And he said, “This _is_ the word of the Lord, which He spoke by His servant Elijah the Tishbite, saying, ‘On the plot _of ground_ at Jezreel dogs shall eat the flesh of Jezebel; <p><sup>37</sup> and the corpse of Jezebel shall be as refuse on the surface of the field, in the plot at Jezreel, so that they shall not say, “Here _lies_ Jezebel.” ’ ”
+
+#### Footnotes
+
+1.  [2 Kings 9:1](#en-NKJV-9758 "Go to 2 Kings 9:1") Lit. _Gird up your loins_
+2.  [2 Kings 9:13](#en-NKJV-9770 "Go to 2 Kings 9:13") Lit. _under his feet_
+3.  [2 Kings 9:15](#en-NKJV-9772 "Go to 2 Kings 9:15") _Jehoram,_ v. [24](/passage/?search=2Kgs.9.24&version=NKJV)
+4.  [2 Kings 9:17](#en-NKJV-9774 "Go to 2 Kings 9:17") Are you peaceful?
+5.  [2 Kings 9:18](#en-NKJV-9775 "Go to 2 Kings 9:18") Lit. _Turn behind me_
+6.  [2 Kings 9:21](#en-NKJV-9778 "Go to 2 Kings 9:21") _Harness up_
+7.  [2 Kings 9:21](#en-NKJV-9778 "Go to 2 Kings 9:21") Lit. _found_
+8.  [2 Kings 9:24](#en-NKJV-9781 "Go to 2 Kings 9:24") Lit. _filled his hand_
+9.  [2 Kings 9:26](#en-NKJV-9783 "Go to 2 Kings 9:26") _on this property_
+10.  [2 Kings 9:27](#en-NKJV-9784 "Go to 2 Kings 9:27") Lit. _The Garden House_
+11.  [2 Kings 9:27](#en-NKJV-9784 "Go to 2 Kings 9:27") Lit. _Strike_
+
+#### Cross references
+
+1.  [2 Kings 9:1](#en-NKJV-9758 "Go to 2 Kings 9:1") : [1 Kin. 20:35](/passage/?search=1%20Kings%2020%3A35&version=NKJV)
+2.  [2 Kings 9:1](#en-NKJV-9758 "Go to 2 Kings 9:1") : [2 Kin. 4:29; Jer. 1:17](/passage/?search=2%20Kings%204%3A29%2CJeremiah%201%3A17&version=NKJV)
+3.  [2 Kings 9:1](#en-NKJV-9758 "Go to 2 Kings 9:1") : [2 Kin. 8:28, 29](/passage/?search=2%20Kings%208%3A28%2C2%20Kings%208%3A29&version=NKJV)
+4.  [2 Kings 9:2](#en-NKJV-9759 "Go to 2 Kings 9:2") : [2 Kin. 9:5, 11](/passage/?search=2%20Kings%209%3A5%2C2%20Kings%209%3A11&version=NKJV)
+5.  [2 Kings 9:3](#en-NKJV-9760 "Go to 2 Kings 9:3") : [1 Kin. 19:16](/passage/?search=1%20Kings%2019%3A16&version=NKJV)
+6.  [2 Kings 9:6](#en-NKJV-9763 "Go to 2 Kings 9:6") : [1 Sam. 2:7, 8; 1 Kin. 19:16; 2 Kin. 9:3; 2 Chr. 22:7](/passage/?search=1%20Samuel%202%3A7%2C1%20Samuel%202%3A8%2C1%20Kings%2019%3A16%2C2%20Kings%209%3A3%2C2%20Chronicles%2022%3A7&version=NKJV)
+7.  [2 Kings 9:7](#en-NKJV-9764 "Go to 2 Kings 9:7") : [\[Deut. 32:35, 41\]](/passage/?search=Deuteronomy%2032%3A35%2CDeuteronomy%2032%3A41&version=NKJV)
+8.  [2 Kings 9:7](#en-NKJV-9764 "Go to 2 Kings 9:7") : [1 Kin. 18:4; 21:15](/passage/?search=1%20Kings%2018%3A4%2C1%20Kings%2021%3A15&version=NKJV)
+9.  [2 Kings 9:8](#en-NKJV-9765 "Go to 2 Kings 9:8") : [1 Kin. 14:10; 21:21; 2 Kin. 10:17](/passage/?search=1%20Kings%2014%3A10%2C1%20Kings%2021%3A21%2C2%20Kings%2010%3A17&version=NKJV)
+10.  [2 Kings 9:8](#en-NKJV-9765 "Go to 2 Kings 9:8") : [1 Sam. 25:22](/passage/?search=1%20Samuel%2025%3A22&version=NKJV)
+11.  [2 Kings 9:8](#en-NKJV-9765 "Go to 2 Kings 9:8") : [Deut. 32:36; 2 Kin. 14:26](/passage/?search=Deuteronomy%2032%3A36%2C2%20Kings%2014%3A26&version=NKJV)
+12.  [2 Kings 9:9](#en-NKJV-9766 "Go to 2 Kings 9:9") : [1 Kin. 14:10; 15:29; 21:22](/passage/?search=1%20Kings%2014%3A10%2C1%20Kings%2015%3A29%2C1%20Kings%2021%3A22&version=NKJV)
+13.  [2 Kings 9:9](#en-NKJV-9766 "Go to 2 Kings 9:9") : [1 Kin. 16:3, 11](/passage/?search=1%20Kings%2016%3A3%2C1%20Kings%2016%3A11&version=NKJV)
+14.  [2 Kings 9:10](#en-NKJV-9767 "Go to 2 Kings 9:10") : [1 Kin. 21:23; 2 Kin. 9:35, 36](/passage/?search=1%20Kings%2021%3A23%2C2%20Kings%209%3A35%2C2%20Kings%209%3A36&version=NKJV)
+15.  [2 Kings 9:11](#en-NKJV-9768 "Go to 2 Kings 9:11") : [Jer. 29:26; Hos. 9:7; Mark 3:21; John 10:20; Acts 26:24; \[1 Cor. 4:10\]](/passage/?search=Jeremiah%2029%3A26%2CHosea%209%3A7%2CMark%203%3A21%2CJohn%2010%3A20%2CActs%2026%3A24%2C1%20Corinthians%204%3A10&version=NKJV)
+16.  [2 Kings 9:13](#en-NKJV-9770 "Go to 2 Kings 9:13") : [Matt. 21:7, 8; Mark 11:7, 8](/passage/?search=Matthew%2021%3A7%2CMatthew%2021%3A8%2CMark%2011%3A7%2CMark%2011%3A8&version=NKJV)
+17.  [2 Kings 9:14](#en-NKJV-9771 "Go to 2 Kings 9:14") : [2 Kin. 8:28](/passage/?search=2%20Kings%208%3A28&version=NKJV)
+18.  [2 Kings 9:15](#en-NKJV-9772 "Go to 2 Kings 9:15") : [2 Kin. 8:29](/passage/?search=2%20Kings%208%3A29&version=NKJV)
+19.  [2 Kings 9:16](#en-NKJV-9773 "Go to 2 Kings 9:16") : [2 Kin. 8:29](/passage/?search=2%20Kings%208%3A29&version=NKJV)
+20.  [2 Kings 9:21](#en-NKJV-9778 "Go to 2 Kings 9:21") : [1 Kin. 19:17; 2 Chr. 22:7](/passage/?search=1%20Kings%2019%3A17%2C2%20Chronicles%2022%3A7&version=NKJV)
+21.  [2 Kings 9:21](#en-NKJV-9778 "Go to 2 Kings 9:21") : [1 Kin. 21:1–14](/passage/?search=1%20Kings%2021%3A1-1%20Kings%2021%3A14&version=NKJV)
+22.  [2 Kings 9:25](#en-NKJV-9782 "Go to 2 Kings 9:25") : [1 Kin. 21:19, 24–29](/passage/?search=1%20Kings%2021%3A19%2C1%20Kings%2021%3A24-1%20Kings%2021%3A29&version=NKJV)
+23.  [2 Kings 9:25](#en-NKJV-9782 "Go to 2 Kings 9:25") : [Is. 13:1](/passage/?search=Isaiah%2013%3A1&version=NKJV)
+24.  [2 Kings 9:26](#en-NKJV-9783 "Go to 2 Kings 9:26") : [1 Kin. 21:13, 19](/passage/?search=1%20Kings%2021%3A13%2C1%20Kings%2021%3A19&version=NKJV)
+25.  [2 Kings 9:27](#en-NKJV-9784 "Go to 2 Kings 9:27") : [2 Chr. 22:7–9](/passage/?search=2%20Chronicles%2022%3A7-2%20Chronicles%2022%3A9&version=NKJV)
+26.  [2 Kings 9:27](#en-NKJV-9784 "Go to 2 Kings 9:27") : [2 Chr. 22:7, 9](/passage/?search=2%20Chronicles%2022%3A7%2C2%20Chronicles%2022%3A9&version=NKJV)
+27.  [2 Kings 9:30](#en-NKJV-9787 "Go to 2 Kings 9:30") : [\[Jer. 4:30\]; Ezek. 23:40](/passage/?search=Jeremiah%204%3A30%2CEzekiel%2023%3A40&version=NKJV)
+28.  [2 Kings 9:31](#en-NKJV-9788 "Go to 2 Kings 9:31") : [1 Kin. 16:9–20; 2 Kin. 9:18–22](/passage/?search=1%20Kings%2016%3A9-1%20Kings%2016%3A20%2C2%20Kings%209%3A18-2%20Kings%209%3A22&version=NKJV)
+29.  [2 Kings 9:34](#en-NKJV-9791 "Go to 2 Kings 9:34") : [\[Ex. 22:28\]; 1 Kin. 16:31](/passage/?search=Exodus%2022%3A28%2C1%20Kings%2016%3A31&version=NKJV)
+30.  [2 Kings 9:36](#en-NKJV-9793 "Go to 2 Kings 9:36") : [1 Kin. 21:23](/passage/?search=1%20Kings%2021%3A23&version=NKJV)
+31.  [2 Kings 9:37](#en-NKJV-9794 "Go to 2 Kings 9:37") : [Ps. 83:10](/passage/?search=Psalm%2083%3A10&version=NKJV)

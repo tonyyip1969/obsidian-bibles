@@ -1,10 +1,57 @@
 # Bible Knowledge Base — Index
 
-> New Testament (NKJV) · LLM-maintained wiki
+> Old & New Testaments (NKJV · CUVS) · LLM-maintained wiki
 
 ---
 
 ## Book Summaries
+
+### Old Testament
+
+| Book | Summary Page | Chapters |
+|------|-------------|---------|
+| Genesis | [[summaries/summary-genesis]] | 50 — ✓ |
+| Exodus | [[summaries/summary-exodus]] | 40 — ✓ |
+| Leviticus | [[summaries/summary-leviticus]] | 27 — ✓ |
+| Numbers | [[summaries/summary-numbers]] | 36 — ✓ |
+| Deuteronomy | [[summaries/summary-deuteronomy]] | 34 — ✓ |
+| Joshua | [[summaries/summary-joshua]] | 24 — ✓ |
+| Judges | [[summaries/summary-judges]] | 21 — ✓ |
+| Ruth | [[summaries/summary-ruth]] | 4 — ✓ |
+| 1 Samuel | [[summaries/summary-1-samuel]] | 31 — ✓ |
+| 2 Samuel | [[summaries/summary-2-samuel]] | 24 — ✓ |
+| 1 Kings | [[summaries/summary-1-kings]] | 22 — ✓ |
+| 2 Kings | [[summaries/summary-2-kings]] | 25 — ✓ |
+| 1 Chronicles | [[summaries/summary-1-chronicles]] | 29 — ✓ |
+| 2 Chronicles | [[summaries/summary-2-chronicles]] | 36 — ✓ |
+| Ezra | [[summaries/summary-ezra]] | 10 — ✓ |
+| Nehemiah | [[summaries/summary-nehemiah]] | 13 — ✓ |
+| Esther | [[summaries/summary-esther]] | 10 — ✓ |
+| Job | [[summaries/summary-job]] | 42 — ✓ |
+| Psalms 1–75 | [[summaries/summary-psalm-1-75]] | 75 — ✓ |
+| Psalms 76–150 | [[summaries/summary-psalm-76-150]] | 75 — ✓ |
+| Proverbs | [[summaries/summary-proverbs]] | 31 — ✓ |
+| Ecclesiastes | [[summaries/summary-ecclesiastes]] | 12 — ✓ |
+| Song of Solomon | [[summaries/summary-song-of-solomon]] | 8 — ✓ |
+| Isaiah | [[summaries/summary-isaiah]] | 66 — ✓ |
+| Jeremiah | [[summaries/summary-jeremiah]] | 52 — ✓ |
+| Lamentations | [[summaries/summary-lamentations]] | 5 — ✓ |
+| Ezekiel | [[summaries/summary-ezekiel]] | 48 — ✓ |
+| Daniel | [[summaries/summary-daniel]] | 12 — ✓ |
+| Hosea | [[summaries/summary-hosea]] | 14 — ✓ |
+| Joel | [[summaries/summary-joel]] | 3 — ✓ |
+| Amos | [[summaries/summary-amos]] | 9 — ✓ |
+| Obadiah | [[summaries/summary-obadiah]] | 1 — ✓ |
+| Jonah | [[summaries/summary-jonah]] | 4 — ✓ |
+| Micah | [[summaries/summary-micah]] | 7 — ✓ |
+| Nahum | [[summaries/summary-nahum]] | 3 — ✓ |
+| Habakkuk | [[summaries/summary-habakkuk]] | 3 — ✓ |
+| Zephaniah | [[summaries/summary-zephaniah]] | 3 — ✓ |
+| Haggai | [[summaries/summary-haggai]] | 2 — ✓ |
+| Zechariah | [[summaries/summary-zechariah]] | 14 — ✓ |
+| Malachi | [[summaries/summary-malachi]] | 4 — ✓ |
+
+### New Testament
 
 | Book | Summary Page | Chapters |
 |------|-------------|---------|
@@ -143,16 +190,9 @@
 
 ---
 
-## Sermon Topics
+## Sermons
 
-- [[sermons/sermon-on-grace]] — What the NT teaches on grace
-- [[sermons/sermon-on-faith]] — Faith in action across the NT
-- [[sermons/sermon-on-love]] — The greatest commandment and 1 Corinthians 13
-- [[sermons/sermon-on-the-holy-spirit]] — The person and work of the Spirit
-- [[sermons/sermon-on-prayer]] — Models and teaching on prayer
-- [[sermons/sermon-on-the-resurrection]] — The hope of resurrection
-- [[sermons/sermon-on-suffering]] — NT perspective on trials and suffering
-- [[sermons/sermon-on-the-kingdom-of-god]] — What Jesus taught about the Kingdom
+- [[sermons/new-life-in-christ]] — Foundational sermon for new converts covering identity, security, and the walk in the Spirit.
 
 ---
 
@@ -168,4 +208,4 @@
 
 ---
 
-*Last updated: 2026-05-02 — All 27 NT books complete*
+*Last updated: 2026-08-03 — NT complete; OT complete (all 39 books, bilingual NKJV + CUVS)*

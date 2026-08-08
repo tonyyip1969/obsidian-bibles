@@ -1,0 +1,43 @@
+### Saul’s Unlawful Sacrifice
+
+13 Saul reigned one year; and when he had reigned two years over Israel, <p><sup>2</sup> Saul chose for himself three thousand _men_ of Israel. Two thousand were with Saul in Michmash and in the mountains of Bethel, and a thousand were with Jonathan in Gibeah of Benjamin. The rest of the people he sent away, every man to his tent.<p><sup>3</sup> And Jonathan attacked the garrison of the Philistines that _was_ in Geba, and the Philistines heard _of it._ Then Saul blew the trumpet throughout all the land, saying, “Let the Hebrews hear!” <p><sup>4</sup> Now all Israel heard it said _that_ Saul had attacked a garrison of the Philistines, and _that_ Israel had also become an abomination to the Philistines. And the people were called together to Saul at Gilgal.<p><sup>5</sup> Then the Philistines gathered together to fight with Israel, thirty thousand chariots and six thousand horsemen, and people as the sand which _is_ on the seashore in multitude. And they came up and encamped in Michmash, to the east of Beth Aven. <p><sup>6</sup> When the men of Israel saw that they were in danger (for the people were distressed), then the people hid in caves, in thickets, in rocks, in holes, and in pits. <p><sup>7</sup> And _some of_ the Hebrews crossed over the Jordan to the land of Gad and Gilead.As for Saul, he _was_ still in Gilgal, and all the people followed him trembling. <p><sup>8</sup> Then he waited seven days, according to the time set by Samuel. But Samuel did not come to Gilgal; and the people were scattered from him. <p><sup>9</sup> So Saul said, “Bring a burnt offering and peace offerings here to me.” And he offered the burnt offering. <p><sup>10</sup> Now it happened, as soon as he had finished presenting the burnt offering, that Samuel came; and Saul went out to meet him, that he might greet him.<p><sup>11</sup> And Samuel said, “What have you done?”Saul said, “When I saw that the people were scattered from me, and _that_ you did not come within the days appointed, and _that_ the Philistines gathered together at Michmash, <p><sup>12</sup> then I said, ‘The Philistines will now come down on me at Gilgal, and I have not made supplication to the Lord.’ Therefore I felt compelled, and offered a burnt offering.”<p><sup>13</sup> And Samuel said to Saul, “You have done foolishly. You have not kept the commandment of the Lord your God, which He commanded you. For now the Lord would have established your kingdom over Israel forever. <p><sup>14</sup> But now your kingdom shall not continue. The Lord has sought for Himself a man after His own heart, and the Lord has commanded him _to be_ commander over His people, because you have not kept what the Lord commanded you.”<p><sup>15</sup> Then Samuel arose and went up from Gilgal to Gibeah of Benjamin. And Saul numbered the people present with him, about six hundred men.
+
+### No Weapons for the Army
+
+<p><sup>16</sup> Saul, Jonathan his son, and the people present with them remained in Gibeah of Benjamin. But the Philistines encamped in Michmash. <p><sup>17</sup> Then raiders came out of the camp of the Philistines in three companies. One company turned onto the road to Ophrah, to the land of Shual, <p><sup>18</sup> another company turned to the road _to_ Beth Horon, and another company turned _to_ the road of the border that overlooks the Valley of Zeboim toward the wilderness.<p><sup>19</sup> Now there was no blacksmith to be found throughout all the land of Israel, for the Philistines said, “Lest the Hebrews make swords or spears.” <p><sup>20</sup> But all the Israelites would go down to the Philistines to sharpen each man’s plowshare, his mattock, his ax, and his sickle; <p><sup>21</sup> and the charge for a sharpening was a pim for the plowshares, the mattocks, the forks, and the axes, and to set the points of the goads. <p><sup>22</sup> So it came about, on the day of battle, that there was neither sword nor spear found in the hand of any of the people who _were_ with Saul and Jonathan. But they were found with Saul and Jonathan his son.<p><sup>23</sup> And the garrison of the Philistines went out to the pass of Michmash.
+
+#### Footnotes
+
+1.  [1 Samuel 13:1](#en-NKJV-7487 "Go to 1 Samuel 13:1") Heb. is difficult; cf. [2 Sam. 5:4](/passage/?search=2Sam.5.4&version=NKJV); [2 Kin. 14:2](/passage/?search=2Kgs.14.2&version=NKJV); see also [2 Sam. 2:10](/passage/?search=2Sam.2.10&version=NKJV); [Acts 13:21](/passage/?search=Acts.13.21&version=NKJV)
+2.  [1 Samuel 13:4](#en-NKJV-7490 "Go to 1 Samuel 13:4") _odious_
+3.  [1 Samuel 13:5](#en-NKJV-7491 "Go to 1 Samuel 13:5") So with MT, LXX, Tg., Vg.; Syr. and some mss. of LXX _three thousand_
+4.  [1 Samuel 13:10](#en-NKJV-7496 "Go to 1 Samuel 13:10") Lit. _bless him_
+5.  [1 Samuel 13:15](#en-NKJV-7501 "Go to 1 Samuel 13:15") So with MT, Tg.; LXX, Vg. add _And the rest of the people went up after Saul to meet the people who fought against them, going from Gilgal to Gibeah in the hill of Benjamin._
+6.  [1 Samuel 13:16](#en-NKJV-7502 "Go to 1 Samuel 13:16") Heb. _Geba_
+7.  [1 Samuel 13:21](#en-NKJV-7507 "Go to 1 Samuel 13:21") About two-thirds shekel weight
+
+#### Cross references
+
+1.  [1 Samuel 13:2](#en-NKJV-7488 "Go to 1 Samuel 13:2") : [1 Sam. 14:5, 31](/passage/?search=1%20Samuel%2014%3A5%2C1%20Samuel%2014%3A31&version=NKJV)
+2.  [1 Samuel 13:2](#en-NKJV-7488 "Go to 1 Samuel 13:2") : [1 Sam. 14:1](/passage/?search=1%20Samuel%2014%3A1&version=NKJV)
+3.  [1 Samuel 13:2](#en-NKJV-7488 "Go to 1 Samuel 13:2") : [1 Sam. 10:26](/passage/?search=1%20Samuel%2010%3A26&version=NKJV)
+4.  [1 Samuel 13:3](#en-NKJV-7489 "Go to 1 Samuel 13:3") : [1 Sam. 10:5](/passage/?search=1%20Samuel%2010%3A5&version=NKJV)
+5.  [1 Samuel 13:3](#en-NKJV-7489 "Go to 1 Samuel 13:3") : [2 Sam. 5:25](/passage/?search=2%20Samuel%205%3A25&version=NKJV)
+6.  [1 Samuel 13:5](#en-NKJV-7491 "Go to 1 Samuel 13:5") : [Judg. 7:12](/passage/?search=Judges%207%3A12&version=NKJV)
+7.  [1 Samuel 13:5](#en-NKJV-7491 "Go to 1 Samuel 13:5") : [Josh. 7:2; 1 Sam. 14:23](/passage/?search=Joshua%207%3A2%2C1%20Samuel%2014%3A23&version=NKJV)
+8.  [1 Samuel 13:6](#en-NKJV-7492 "Go to 1 Samuel 13:6") : [Judg. 6:2; 1 Sam. 14:11](/passage/?search=Judges%206%3A2%2C1%20Samuel%2014%3A11&version=NKJV)
+9.  [1 Samuel 13:7](#en-NKJV-7493 "Go to 1 Samuel 13:7") : [Num. 32:1–42](/passage/?search=Numbers%2032&version=NKJV)
+10.  [1 Samuel 13:8](#en-NKJV-7494 "Go to 1 Samuel 13:8") : [1 Sam. 10:8](/passage/?search=1%20Samuel%2010%3A8&version=NKJV)
+11.  [1 Samuel 13:13](#en-NKJV-7499 "Go to 1 Samuel 13:13") : [2 Chr. 16:9](/passage/?search=2%20Chronicles%2016%3A9&version=NKJV)
+12.  [1 Samuel 13:13](#en-NKJV-7499 "Go to 1 Samuel 13:13") : [1 Sam. 15:11, 22, 28](/passage/?search=1%20Samuel%2015%3A11%2C1%20Samuel%2015%3A22%2C1%20Samuel%2015%3A28&version=NKJV)
+13.  [1 Samuel 13:14](#en-NKJV-7500 "Go to 1 Samuel 13:14") : [1 Sam. 15:28; 31:6](/passage/?search=1%20Samuel%2015%3A28%2C1%20Samuel%2031%3A6&version=NKJV)
+14.  [1 Samuel 13:14](#en-NKJV-7500 "Go to 1 Samuel 13:14") : [1 Sam. 16:1](/passage/?search=1%20Samuel%2016%3A1&version=NKJV)
+15.  [1 Samuel 13:14](#en-NKJV-7500 "Go to 1 Samuel 13:14") : [Ps. 89:20; Acts 7:46; 13:22](/passage/?search=Psalm%2089%3A20%2CActs%207%3A46%2CActs%2013%3A22&version=NKJV)
+16.  [1 Samuel 13:14](#en-NKJV-7500 "Go to 1 Samuel 13:14") : [1 Sam. 15:11, 19](/passage/?search=1%20Samuel%2015%3A11%2C1%20Samuel%2015%3A19&version=NKJV)
+17.  [1 Samuel 13:15](#en-NKJV-7501 "Go to 1 Samuel 13:15") : [1 Sam. 13:2, 6, 7; 14:2](/passage/?search=1%20Samuel%2013%3A2%2C1%20Samuel%2013%3A6%2C1%20Samuel%2013%3A7%2C1%20Samuel%2014%3A2&version=NKJV)
+18.  [1 Samuel 13:17](#en-NKJV-7503 "Go to 1 Samuel 13:17") : [Josh. 18:23](/passage/?search=Joshua%2018%3A23&version=NKJV)
+19.  [1 Samuel 13:18](#en-NKJV-7504 "Go to 1 Samuel 13:18") : [Josh. 16:3; 18:13, 14](/passage/?search=Joshua%2016%3A3%2CJoshua%2018%3A13%2CJoshua%2018%3A14&version=NKJV)
+20.  [1 Samuel 13:18](#en-NKJV-7504 "Go to 1 Samuel 13:18") : [Gen. 14:2; Neh. 11:34](/passage/?search=Genesis%2014%3A2%2CNehemiah%2011%3A34&version=NKJV)
+21.  [1 Samuel 13:19](#en-NKJV-7505 "Go to 1 Samuel 13:19") : [Judg. 5:8; 2 Kin. 24:14; Jer. 24:1; 29:2](/passage/?search=Judges%205%3A8%2C2%20Kings%2024%3A14%2CJeremiah%2024%3A1%2CJeremiah%2029%3A2&version=NKJV)
+22.  [1 Samuel 13:22](#en-NKJV-7508 "Go to 1 Samuel 13:22") : [Judg. 5:8](/passage/?search=Judges%205%3A8&version=NKJV)
+23.  [1 Samuel 13:23](#en-NKJV-7509 "Go to 1 Samuel 13:23") : [1 Sam. 14:1, 4](/passage/?search=1%20Samuel%2014%3A1%2C1%20Samuel%2014%3A4&version=NKJV)

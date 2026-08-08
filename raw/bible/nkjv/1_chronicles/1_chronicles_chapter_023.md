@@ -1,0 +1,57 @@
+### The Divisions of the Levites
+
+23 So when David was old and full of days, he made his son Solomon king over Israel.<p><sup>2</sup> And he gathered together all the leaders of Israel, with the priests and the Levites. <p><sup>3</sup> Now the Levites were numbered from the age of thirty years and above; and the number of individual males was thirty-eight thousand. <p><sup>4</sup> Of these, twenty-four thousand _were_ to look after the work of the house of the Lord, six thousand _were_ officers and judges, <p><sup>5</sup> four thousand _were_ gatekeepers, and four thousand praised the Lord with _musical_ instruments, “which I made,” _said David,_ “for giving praise.”<p><sup>6</sup> Also David separated them into divisions among the sons of Levi: Gershon, Kohath, and Merari.<p><sup>7</sup> Of the Gershonites: Laadan and Shimei. <p><sup>8</sup> The sons of Laadan: the first Jehiel, then Zetham and Joel—three _in all._ <p><sup>9</sup> The sons of Shimei: Shelomith, Haziel, and Haran—three _in all._ These were the heads of the fathers’ _houses_ of Laadan. <p><sup>10</sup> And the sons of Shimei: Jahath, Zina, Jeush, and Beriah. These _were_ the four sons of Shimei. <p><sup>11</sup> Jahath was the first and Zizah the second. But Jeush and Beriah did not have many sons; therefore they were assigned as one father’s house.<p><sup>12</sup> The sons of Kohath: Amram, Izhar, Hebron, and Uzziel—four _in all._ <p><sup>13</sup> The sons of Amram: Aaron and Moses; and Aaron was set apart, he and his sons forever, that he should sanctify the most holy things, to burn incense before the Lord, to minister to Him, and to give the blessing in His name forever. <p><sup>14</sup> Now the sons of Moses the man of God were reckoned to the tribe of Levi. <p><sup>15</sup> The sons of Moses _were_ Gershon and Eliezer. <p><sup>16</sup> Of the sons of Gershon, Shebuel _was_ the first. <p><sup>17</sup> Of the descendants of Eliezer, Rehabiah was the first. And Eliezer had no other sons, but the sons of Rehabiah were very many. <p><sup>18</sup> Of the sons of Izhar, Shelomith _was_ the first. <p><sup>19</sup> Of the sons of Hebron, Jeriah _was_ the first, Amariah the second, Jahaziel the third, and Jekameam the fourth. <p><sup>20</sup> Of the sons of Uzziel, Michah _was_ the first and Jesshiah the second.<p><sup>21</sup> The sons of Merari _were_ Mahli and Mushi. The sons of Mahli _were_ Eleazar and Kish. <p><sup>22</sup> And Eleazar died, and had no sons, but only daughters; and their brethren, the sons of Kish, took them _as wives._ <p><sup>23</sup> The sons of Mushi _were_ Mahli, Eder, and Jeremoth—three _in all._<p><sup>24</sup> These _were_ the sons of Levi by their fathers’ houses—the heads of the fathers’ _houses_ as they were counted individually by the number of their names, who did the work for the service of the house of the Lord, from the age of twenty years and above.<p><sup>25</sup> For David said, “The Lord God of Israel has given rest to His people, that they may dwell in Jerusalem forever”; <p><sup>26</sup> and also to the Levites, “They shall no longer carry the tabernacle, or any of the articles for its service.” <p><sup>27</sup> For by the last words of David the Levites _were_ numbered from twenty years old and above; <p><sup>28</sup> because their duty _was_ to help the sons of Aaron in the service of the house of the Lord, in the courts and in the chambers, in the purifying of all holy things and the work of the service of the house of God, <p><sup>29</sup> both with the showbread and the fine flour for the grain offering, with the unleavened cakes and _what is baked in_ the pan, with what is mixed and with all kinds of measures and sizes; <p><sup>30</sup> to stand every morning to thank and praise the Lord, and likewise at evening; <p><sup>31</sup> and at every presentation of a burnt offering to the Lord on the Sabbaths and on the New Moons and on the set feasts, by number according to the ordinance governing them, regularly before the Lord; <p><sup>32</sup> and that they should attend to the needs of the tabernacle of meeting, the needs of the holy _place,_ and the needs of the sons of Aaron their brethren in the work of the house of the Lord.
+
+#### Footnotes
+
+1.  [1 Chronicles 23:6](#en-NKJV-10990 "Go to 1 Chronicles 23:6") _groups_
+2.  [1 Chronicles 23:7](#en-NKJV-10991 "Go to 1 Chronicles 23:7") _Libni,_ [Ex. 6:17](/passage/?search=Exod.6.17&version=NKJV)
+3.  [1 Chronicles 23:10](#en-NKJV-10994 "Go to 1 Chronicles 23:10") LXX, Vg. _Zizah_ and v. [11](/passage/?search=1Chr.23.11&version=NKJV)
+4.  [1 Chronicles 23:13](#en-NKJV-10997 "Go to 1 Chronicles 23:13") _consecrate_
+5.  [1 Chronicles 23:15](#en-NKJV-10999 "Go to 1 Chronicles 23:15") Heb. _Gershom,_ [1 Chr. 6:16](/passage/?search=1Chr.6.16&version=NKJV)
+6.  [1 Chronicles 23:16](#en-NKJV-11000 "Go to 1 Chronicles 23:16") _Shubael,_ [1 Chr. 24:20](/passage/?search=1Chr.24.20&version=NKJV)
+7.  [1 Chronicles 23:22](#en-NKJV-11006 "Go to 1 Chronicles 23:22") _kinsmen_
+8.  [1 Chronicles 23:31](#en-NKJV-11015 "Go to 1 Chronicles 23:31") _appointed feasts_
+
+#### Cross references
+
+1.  [1 Chronicles 23:1](#en-NKJV-10985 "Go to 1 Chronicles 23:1") : [1 Kin. 1:33–40; 1 Chr. 28:4, 5](/passage/?search=1%20Kings%201%3A33-1%20Kings%201%3A40%2C1%20Chronicles%2028%3A4%2C1%20Chronicles%2028%3A5&version=NKJV)
+2.  [1 Chronicles 23:3](#en-NKJV-10987 "Go to 1 Chronicles 23:3") : [Num. 4:1–3](/passage/?search=Numbers%204%3A1-Numbers%204%3A3&version=NKJV)
+3.  [1 Chronicles 23:4](#en-NKJV-10988 "Go to 1 Chronicles 23:4") : [2 Chr. 2:2, 18; Ezra 3:8, 9](/passage/?search=2%20Chronicles%202%3A2%2C2%20Chronicles%202%3A18%2CEzra%203%3A8%2CEzra%203%3A9&version=NKJV)
+4.  [1 Chronicles 23:4](#en-NKJV-10988 "Go to 1 Chronicles 23:4") : [Deut. 16:18–20](/passage/?search=Deuteronomy%2016%3A18-Deuteronomy%2016%3A20&version=NKJV)
+5.  [1 Chronicles 23:5](#en-NKJV-10989 "Go to 1 Chronicles 23:5") : [1 Chr. 15:16](/passage/?search=1%20Chronicles%2015%3A16&version=NKJV)
+6.  [1 Chronicles 23:5](#en-NKJV-10989 "Go to 1 Chronicles 23:5") : [2 Chr. 29:25–27](/passage/?search=2%20Chronicles%2029%3A25-2%20Chronicles%2029%3A27&version=NKJV)
+7.  [1 Chronicles 23:6](#en-NKJV-10990 "Go to 1 Chronicles 23:6") : [Ex. 6:16; Num. 26:57; 2 Chr. 8:14](/passage/?search=Exodus%206%3A16%2CNumbers%2026%3A57%2C2%20Chronicles%208%3A14&version=NKJV)
+8.  [1 Chronicles 23:7](#en-NKJV-10991 "Go to 1 Chronicles 23:7") : [1 Chr. 26:21](/passage/?search=1%20Chronicles%2026%3A21&version=NKJV)
+9.  [1 Chronicles 23:12](#en-NKJV-10996 "Go to 1 Chronicles 23:12") : [Ex. 6:18](/passage/?search=Exodus%206%3A18&version=NKJV)
+10.  [1 Chronicles 23:13](#en-NKJV-10997 "Go to 1 Chronicles 23:13") : [Ex. 6:20](/passage/?search=Exodus%206%3A20&version=NKJV)
+11.  [1 Chronicles 23:13](#en-NKJV-10997 "Go to 1 Chronicles 23:13") : [Ex. 28:1; Heb. 5:4](/passage/?search=Exodus%2028%3A1%2CHebrews%205%3A4&version=NKJV)
+12.  [1 Chronicles 23:13](#en-NKJV-10997 "Go to 1 Chronicles 23:13") : [Ex. 30:7; 1 Sam. 2:28](/passage/?search=Exodus%2030%3A7%2C1%20Samuel%202%3A28&version=NKJV)
+13.  [1 Chronicles 23:13](#en-NKJV-10997 "Go to 1 Chronicles 23:13") : [\[Deut. 21:5\]](/passage/?search=Deuteronomy%2021%3A5&version=NKJV)
+14.  [1 Chronicles 23:13](#en-NKJV-10997 "Go to 1 Chronicles 23:13") : [Num. 6:23](/passage/?search=Numbers%206%3A23&version=NKJV)
+15.  [1 Chronicles 23:14](#en-NKJV-10998 "Go to 1 Chronicles 23:14") : [1 Chr. 26:20–24](/passage/?search=1%20Chronicles%2026%3A20-1%20Chronicles%2026%3A24&version=NKJV)
+16.  [1 Chronicles 23:15](#en-NKJV-10999 "Go to 1 Chronicles 23:15") : [Ex. 18:3, 4](/passage/?search=Exodus%2018%3A3%2CExodus%2018%3A4&version=NKJV)
+17.  [1 Chronicles 23:16](#en-NKJV-11000 "Go to 1 Chronicles 23:16") : [1 Chr. 26:24](/passage/?search=1%20Chronicles%2026%3A24&version=NKJV)
+18.  [1 Chronicles 23:17](#en-NKJV-11001 "Go to 1 Chronicles 23:17") : [1 Chr. 26:25](/passage/?search=1%20Chronicles%2026%3A25&version=NKJV)
+19.  [1 Chronicles 23:18](#en-NKJV-11002 "Go to 1 Chronicles 23:18") : [1 Chr. 24:22](/passage/?search=1%20Chronicles%2024%3A22&version=NKJV)
+20.  [1 Chronicles 23:19](#en-NKJV-11003 "Go to 1 Chronicles 23:19") : [1 Chr. 24:23](/passage/?search=1%20Chronicles%2024%3A23&version=NKJV)
+21.  [1 Chronicles 23:21](#en-NKJV-11005 "Go to 1 Chronicles 23:21") : [1 Chr. 24:26](/passage/?search=1%20Chronicles%2024%3A26&version=NKJV)
+22.  [1 Chronicles 23:21](#en-NKJV-11005 "Go to 1 Chronicles 23:21") : [1 Chr. 24:29](/passage/?search=1%20Chronicles%2024%3A29&version=NKJV)
+23.  [1 Chronicles 23:22](#en-NKJV-11006 "Go to 1 Chronicles 23:22") : [1 Chr. 24:28](/passage/?search=1%20Chronicles%2024%3A28&version=NKJV)
+24.  [1 Chronicles 23:22](#en-NKJV-11006 "Go to 1 Chronicles 23:22") : [Num. 36:6](/passage/?search=Numbers%2036%3A6&version=NKJV)
+25.  [1 Chronicles 23:23](#en-NKJV-11007 "Go to 1 Chronicles 23:23") : [1 Chr. 24:30](/passage/?search=1%20Chronicles%2024%3A30&version=NKJV)
+26.  [1 Chronicles 23:24](#en-NKJV-11008 "Go to 1 Chronicles 23:24") : [Num. 10:17, 21](/passage/?search=Numbers%2010%3A17%2CNumbers%2010%3A21&version=NKJV)
+27.  [1 Chronicles 23:24](#en-NKJV-11008 "Go to 1 Chronicles 23:24") : [Num. 1:3; Ezra 3:8](/passage/?search=Numbers%201%3A3%2CEzra%203%3A8&version=NKJV)
+28.  [1 Chronicles 23:25](#en-NKJV-11009 "Go to 1 Chronicles 23:25") : [1 Chr. 22:18](/passage/?search=1%20Chronicles%2022%3A18&version=NKJV)
+29.  [1 Chronicles 23:26](#en-NKJV-11010 "Go to 1 Chronicles 23:26") : [Num. 4:5, 15; 7:9; Deut. 10:8](/passage/?search=Numbers%204%3A5%2CNumbers%204%3A15%2CNumbers%207%3A9%2CDeuteronomy%2010%3A8&version=NKJV)
+30.  [1 Chronicles 23:27](#en-NKJV-11011 "Go to 1 Chronicles 23:27") : [2 Sam. 23:1](/passage/?search=2%20Samuel%2023%3A1&version=NKJV)
+31.  [1 Chronicles 23:29](#en-NKJV-11013 "Go to 1 Chronicles 23:29") : [Ex. 25:30](/passage/?search=Exodus%2025%3A30&version=NKJV)
+32.  [1 Chronicles 23:29](#en-NKJV-11013 "Go to 1 Chronicles 23:29") : [Lev. 6:20](/passage/?search=Leviticus%206%3A20&version=NKJV)
+33.  [1 Chronicles 23:29](#en-NKJV-11013 "Go to 1 Chronicles 23:29") : [Lev. 2:1, 4](/passage/?search=Leviticus%202%3A1%2CLeviticus%202%3A4&version=NKJV)
+34.  [1 Chronicles 23:29](#en-NKJV-11013 "Go to 1 Chronicles 23:29") : [Lev. 2:5, 7](/passage/?search=Leviticus%202%3A5%2CLeviticus%202%3A7&version=NKJV)
+35.  [1 Chronicles 23:29](#en-NKJV-11013 "Go to 1 Chronicles 23:29") : [Lev. 19:35](/passage/?search=Leviticus%2019%3A35&version=NKJV)
+36.  [1 Chronicles 23:31](#en-NKJV-11015 "Go to 1 Chronicles 23:31") : [Num. 10:10](/passage/?search=Numbers%2010%3A10&version=NKJV)
+37.  [1 Chronicles 23:31](#en-NKJV-11015 "Go to 1 Chronicles 23:31") : [Lev. 23:2–4](/passage/?search=Leviticus%2023%3A2-Leviticus%2023%3A4&version=NKJV)
+38.  [1 Chronicles 23:32](#en-NKJV-11016 "Go to 1 Chronicles 23:32") : [2 Chr. 13:10, 11](/passage/?search=2%20Chronicles%2013%3A10%2C2%20Chronicles%2013%3A11&version=NKJV)
+39.  [1 Chronicles 23:32](#en-NKJV-11016 "Go to 1 Chronicles 23:32") : [\[Num. 1:53\]; 1 Chr. 9:27](/passage/?search=Numbers%201%3A53%2C1%20Chronicles%209%3A27&version=NKJV)
+40.  [1 Chronicles 23:32](#en-NKJV-11016 "Go to 1 Chronicles 23:32") : [Num. 3:6–9, 38](/passage/?search=Numbers%203%3A6-Numbers%203%3A9%2CNumbers%203%3A38&version=NKJV)

@@ -1,0 +1,25 @@
+### The Sign of Two Baskets of Figs
+
+24 The Lord showed me, and there were two baskets of figs set before the temple of the Lord, after Nebuchadnezzar king of Babylon had carried away captive Jeconiah the son of Jehoiakim, king of Judah, and the princes of Judah with the craftsmen and smiths, from Jerusalem, and had brought them to Babylon. <p><sup>2</sup> One basket _had_ very good figs, like the figs _that are_ first ripe; and the other basket _had_ very bad figs which could not be eaten, they were so bad. <p><sup>3</sup> Then the Lord said to me, “What do you see, Jeremiah?”And I said, “Figs, the good figs, very good; and the bad, very bad, which cannot be eaten, they are so bad.”<p><sup>4</sup> Again the word of the Lord came to me, saying, <p><sup>5</sup> “Thus says the Lord, the God of Israel: ‘Like these good figs, so will I acknowledge those who are carried away captive from Judah, whom I have sent out of this place for _their own_ good, into the land of the Chaldeans. <p><sup>6</sup> For I will set My eyes on them for good, and I will bring them back to this land; I will build them and not pull _them_ down, and I will plant them and not pluck _them_ up. <p><sup>7</sup> Then I will give them a heart to know Me, that I _am_ the Lord; and they shall be My people, and I will be their God, for they shall return to Me with their whole heart.<p><sup>8</sup> ‘And as the bad figs which cannot be eaten, they are so bad’—surely thus says the Lord—‘so will I give up Zedekiah the king of Judah, his princes, the residue of Jerusalem who remain in this land, and those who dwell in the land of Egypt. <p><sup>9</sup> I will deliver them to trouble into all the kingdoms of the earth, for _their_ harm, _to be_ a reproach and a byword, a taunt and a curse, in all places where I shall drive them. <p><sup>10</sup> And I will send the sword, the famine, and the pestilence among them, till they are consumed from the land that I gave to them and their fathers.’ ”
+
+#### Footnotes
+
+1.  [Jeremiah 24:5](#en-NKJV-19530 "Go to Jeremiah 24:5") _regard_
+2.  [Jeremiah 24:10](#en-NKJV-19535 "Go to Jeremiah 24:10") _destroyed_
+
+#### Cross references
+
+1.  [Jeremiah 24:1](#en-NKJV-19526 "Go to Jeremiah 24:1") : [Amos 7:1, 4; 8:1](/passage/?search=Amos%207%3A1%2CAmos%207%3A4%2CAmos%208%3A1&version=NKJV)
+2.  [Jeremiah 24:1](#en-NKJV-19526 "Go to Jeremiah 24:1") : [2 Kin. 24:12–16; 2 Chr. 36:10](/passage/?search=2%20Kings%2024%3A12-2%20Kings%2024%3A16%2C2%20Chronicles%2036%3A10&version=NKJV)
+3.  [Jeremiah 24:1](#en-NKJV-19526 "Go to Jeremiah 24:1") : [Jer. 22:24–28; 29:2](/passage/?search=Jeremiah%2022%3A24-Jeremiah%2022%3A28%2CJeremiah%2029%3A2&version=NKJV)
+4.  [Jeremiah 24:2](#en-NKJV-19527 "Go to Jeremiah 24:2") : [Is. 5:4, 7; Jer. 29:17](/passage/?search=Isaiah%205%3A4%2CIsaiah%205%3A7%2CJeremiah%2029%3A17&version=NKJV)
+5.  [Jeremiah 24:6](#en-NKJV-19531 "Go to Jeremiah 24:6") : [Jer. 12:15; 29:10; Ezek. 11:17](/passage/?search=Jeremiah%2012%3A15%2CJeremiah%2029%3A10%2CEzekiel%2011%3A17&version=NKJV)
+6.  [Jeremiah 24:6](#en-NKJV-19531 "Go to Jeremiah 24:6") : [Jer. 32:41; 33:7; 42:10](/passage/?search=Jeremiah%2032%3A41%2CJeremiah%2033%3A7%2CJeremiah%2042%3A10&version=NKJV)
+7.  [Jeremiah 24:7](#en-NKJV-19532 "Go to Jeremiah 24:7") : [\[Deut. 30:6; Jer. 32:39; Ezek. 11:19; 36:26, 27\]](/passage/?search=Deuteronomy%2030%3A6%2CJeremiah%2032%3A39%2CEzekiel%2011%3A19%2CEzekiel%2036%3A26%2CEzekiel%2036%3A27&version=NKJV)
+8.  [Jeremiah 24:7](#en-NKJV-19532 "Go to Jeremiah 24:7") : [Is. 51:16; Jer. 30:22; 31:33; 32:38; Ezek. 14:11; Zech. 8:8; \[Heb. 8:10\]](/passage/?search=Isaiah%2051%3A16%2CJeremiah%2030%3A22%2CJeremiah%2031%3A33%2CJeremiah%2032%3A38%2CEzekiel%2014%3A11%2CZechariah%208%3A8%2CHebrews%208%3A10&version=NKJV)
+9.  [Jeremiah 24:7](#en-NKJV-19532 "Go to Jeremiah 24:7") : [1 Sam. 7:3; Ps. 119:2; Jer. 29:13](/passage/?search=1%20Samuel%207%3A3%2CPsalm%20119%3A2%2CJeremiah%2029%3A13&version=NKJV)
+10.  [Jeremiah 24:8](#en-NKJV-19533 "Go to Jeremiah 24:8") : [Jer. 29:17](/passage/?search=Jeremiah%2029%3A17&version=NKJV)
+11.  [Jeremiah 24:8](#en-NKJV-19533 "Go to Jeremiah 24:8") : [Jer. 39:9](/passage/?search=Jeremiah%2039%3A9&version=NKJV)
+12.  [Jeremiah 24:8](#en-NKJV-19533 "Go to Jeremiah 24:8") : [Jer. 44:1, 26–30](/passage/?search=Jeremiah%2044%3A1%2CJeremiah%2044%3A26-Jeremiah%2044%3A30&version=NKJV)
+13.  [Jeremiah 24:9](#en-NKJV-19534 "Go to Jeremiah 24:9") : [Deut. 28:25, 37; 1 Kin. 9:7; 2 Chr. 7:20; Jer. 15:4; 29:18; 34:17](/passage/?search=Deuteronomy%2028%3A25%2CDeuteronomy%2028%3A37%2C1%20Kings%209%3A7%2C2%20Chronicles%207%3A20%2CJeremiah%2015%3A4%2CJeremiah%2029%3A18%2CJeremiah%2034%3A17&version=NKJV)
+14.  [Jeremiah 24:9](#en-NKJV-19534 "Go to Jeremiah 24:9") : [Ps. 44:13, 14](/passage/?search=Psalm%2044%3A13%2CPsalm%2044%3A14&version=NKJV)

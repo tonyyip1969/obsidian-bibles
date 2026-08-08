@@ -1,0 +1,39 @@
+### The People Dwelling in Jerusalem
+
+11 Now the leaders of the people dwelt at Jerusalem; the rest of the people cast lots to bring one out of ten to dwell in Jerusalem, the holy city, and nine-tenths _were to dwell_ in _other_ cities. <p><sup>2</sup> And the people blessed all the men who willingly offered themselves to dwell at Jerusalem.<p><sup>3</sup> These _are_ the heads of the province who dwelt in Jerusalem. (But in the cities of Judah everyone dwelt in his own possession in their cities—Israelites, priests, Levites, Nethinim, and descendants of Solomon’s servants.) <p><sup>4</sup> Also in Jerusalem dwelt _some_ of the children of Judah and of the children of Benjamin.The children of Judah: Athaiah the son of Uzziah, the son of Zechariah, the son of Amariah, the son of Shephatiah, the son of Mahalalel, of the children of Perez; <p><sup>5</sup> and Maaseiah the son of Baruch, the son of Col-Hozeh, the son of Hazaiah, the son of Adaiah, the son of Joiarib, the son of Zechariah, the son of Shiloni. <p><sup>6</sup> All the sons of Perez who dwelt at Jerusalem _were_ four hundred and sixty-eight valiant men.<p><sup>7</sup> And these are the sons of Benjamin: Sallu the son of Meshullam, the son of Joed, the son of Pedaiah, the son of Kolaiah, the son of Maaseiah, the son of Ithiel, the son of Jeshaiah; <p><sup>8</sup> and after him Gabbai _and_ Sallai, nine hundred and twenty-eight. <p><sup>9</sup> Joel the son of Zichri _was_ their overseer, and Judah the son of Senuah _was_ second over the city.<p><sup>10</sup> Of the priests: Jedaiah the son of Joiarib, and Jachin; <p><sup>11</sup> Seraiah the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub, _was_ the leader of the house of God. <p><sup>12</sup> Their brethren who did the work of the house _were_ eight hundred and twenty-two; and Adaiah the son of Jeroham, the son of Pelaliah, the son of Amzi, the son of Zechariah, the son of Pashhur, the son of Malchijah, <p><sup>13</sup> and his brethren, heads of the fathers’ _houses, were_ two hundred and forty-two; and Amashai the son of Azarel, the son of Ahzai, the son of Meshillemoth, the son of Immer, <p><sup>14</sup> and their brethren, mighty men of valor, _were_ one hundred and twenty-eight. Their overseer _was_ Zabdiel the son of _one of_ the great men.<p><sup>15</sup> Also of the Levites: Shemaiah the son of Hasshub, the son of Azrikam, the son of Hashabiah, the son of Bunni; <p><sup>16</sup> Shabbethai and Jozabad, of the heads of the Levites, _had_ the oversight of the business outside of the house of God; <p><sup>17</sup> Mattaniah the son of Micha, the son of Zabdi, the son of Asaph, the leader _who_ began the thanksgiving with prayer; Bakbukiah, the second among his brethren; and Abda the son of Shammua, the son of Galal, the son of Jeduthun. <p><sup>18</sup> All the Levites in the holy city _were_ two hundred and eighty-four.<p><sup>19</sup> Moreover the gatekeepers, Akkub, Talmon, and their brethren who kept the gates, _were_ one hundred and seventy-two.<p><sup>20</sup> And the rest of Israel, of the priests _and_ Levites, _were_ in all the cities of Judah, everyone in his inheritance. <p><sup>21</sup> But the Nethinim dwelt in Ophel. And Ziha and Gishpa _were_ over the Nethinim.<p><sup>22</sup> Also the overseer of the Levites at Jerusalem _was_ Uzzi the son of Bani, the son of Hashabiah, the son of Mattaniah, the son of Micha, of the sons of Asaph, the singers in charge of the service of the house of God. <p><sup>23</sup> For _it was_ the king’s command concerning them that a certain portion should be for the singers, a quota day by day. <p><sup>24</sup> Pethahiah the son of Meshezabel, of the children of Zerah the son of Judah, _was_ the king’s deputy in all matters concerning the people.
+
+### The People Dwelling Outside Jerusalem
+
+<p><sup>25</sup> And as for the villages with their fields, _some_ of the children of Judah dwelt in Kirjath Arba and its villages, Dibon and its villages, Jekabzeel and its villages; <p><sup>26</sup> in Jeshua, Moladah, Beth Pelet, <p><sup>27</sup> Hazar Shual, and Beersheba and its villages; <p><sup>28</sup> in Ziklag and Meconah and its villages; <p><sup>29</sup> in En Rimmon, Zorah, Jarmuth, <p><sup>30</sup> Zanoah, Adullam, and their villages; in Lachish and its fields; in Azekah and its villages. They dwelt from Beersheba to the Valley of Hinnom.<p><sup>31</sup> Also the children of Benjamin from Geba _dwelt_ in Michmash, Aija, and Bethel, and their villages; <p><sup>32</sup> in Anathoth, Nob, Ananiah; <p><sup>33</sup> in Hazor, Ramah, Gittaim; <p><sup>34</sup> in Hadid, Zeboim, Neballat; <p><sup>35</sup> in Lod, Ono, _and_ the Valley of Craftsmen. <p><sup>36</sup> Some of the Judean divisions of Levites _were_ in Benjamin.
+
+#### Footnotes
+
+1.  [Nehemiah 11:9](#en-NKJV-12598 "Go to Nehemiah 11:9") Or _Hassenuah_
+2.  [Nehemiah 11:14](#en-NKJV-12603 "Go to Nehemiah 11:14") Or _the son of Haggedolim_
+3.  [Nehemiah 11:16](#en-NKJV-12605 "Go to Nehemiah 11:16") Temple
+4.  [Nehemiah 11:17](#en-NKJV-12606 "Go to Nehemiah 11:17") Or _Michah_
+5.  [Nehemiah 11:22](#en-NKJV-12611 "Go to Nehemiah 11:22") _work_
+6.  [Nehemiah 11:22](#en-NKJV-12611 "Go to Nehemiah 11:22") Temple
+7.  [Nehemiah 11:23](#en-NKJV-12612 "Go to Nehemiah 11:23") _fixed share_
+8.  [Nehemiah 11:24](#en-NKJV-12613 "Go to Nehemiah 11:24") Lit. _at the king’s hand_
+
+#### Cross references
+
+1.  [Nehemiah 11:1](#en-NKJV-12590 "Go to Nehemiah 11:1") : [Neh. 10:18; Matt. 4:5; 5:35; 27:53](/passage/?search=Nehemiah%2010%3A18%2CMatthew%204%3A5%2CMatthew%205%3A35%2CMatthew%2027%3A53&version=NKJV)
+2.  [Nehemiah 11:2](#en-NKJV-12591 "Go to Nehemiah 11:2") : [Judg. 5:9; 2 Chr. 17:16](/passage/?search=Judges%205%3A9%2C2%20Chronicles%2017%3A16&version=NKJV)
+3.  [Nehemiah 11:3](#en-NKJV-12592 "Go to Nehemiah 11:3") : [1 Chr. 9:2, 3](/passage/?search=1%20Chronicles%209%3A2%2C1%20Chronicles%209%3A3&version=NKJV)
+4.  [Nehemiah 11:3](#en-NKJV-12592 "Go to Nehemiah 11:3") : [Ezra 2:43](/passage/?search=Ezra%202%3A43&version=NKJV)
+5.  [Nehemiah 11:3](#en-NKJV-12592 "Go to Nehemiah 11:3") : [Ezra 2:55](/passage/?search=Ezra%202%3A55&version=NKJV)
+6.  [Nehemiah 11:4](#en-NKJV-12593 "Go to Nehemiah 11:4") : [1 Chr. 9:3](/passage/?search=1%20Chronicles%209%3A3&version=NKJV)
+7.  [Nehemiah 11:4](#en-NKJV-12593 "Go to Nehemiah 11:4") : [Gen. 38:29](/passage/?search=Genesis%2038%3A29&version=NKJV)
+8.  [Nehemiah 11:10](#en-NKJV-12599 "Go to Nehemiah 11:10") : [1 Chr. 9:10](/passage/?search=1%20Chronicles%209%3A10&version=NKJV)
+9.  [Nehemiah 11:16](#en-NKJV-12605 "Go to Nehemiah 11:16") : [Ezra 10:15](/passage/?search=Ezra%2010%3A15&version=NKJV)
+10.  [Nehemiah 11:16](#en-NKJV-12605 "Go to Nehemiah 11:16") : [Ezra 8:33](/passage/?search=Ezra%208%3A33&version=NKJV)
+11.  [Nehemiah 11:16](#en-NKJV-12605 "Go to Nehemiah 11:16") : [1 Chr. 26:29](/passage/?search=1%20Chronicles%2026%3A29&version=NKJV)
+12.  [Nehemiah 11:18](#en-NKJV-12607 "Go to Nehemiah 11:18") : [Neh. 11:1](/passage/?search=Nehemiah%2011%3A1&version=NKJV)
+13.  [Nehemiah 11:21](#en-NKJV-12610 "Go to Nehemiah 11:21") : [2 Chr. 27:3; Neh. 3:26](/passage/?search=2%20Chronicles%2027%3A3%2CNehemiah%203%3A26&version=NKJV)
+14.  [Nehemiah 11:23](#en-NKJV-12612 "Go to Nehemiah 11:23") : [Ezra 6:8, 9; 7:20](/passage/?search=Ezra%206%3A8%2CEzra%206%3A9%2CEzra%207%3A20&version=NKJV)
+15.  [Nehemiah 11:24](#en-NKJV-12613 "Go to Nehemiah 11:24") : [Gen. 38:30](/passage/?search=Genesis%2038%3A30&version=NKJV)
+16.  [Nehemiah 11:24](#en-NKJV-12613 "Go to Nehemiah 11:24") : [1 Chr. 18:17](/passage/?search=1%20Chronicles%2018%3A17&version=NKJV)
+17.  [Nehemiah 11:25](#en-NKJV-12614 "Go to Nehemiah 11:25") : [Josh. 14:15](/passage/?search=Joshua%2014%3A15&version=NKJV)
+18.  [Nehemiah 11:35](#en-NKJV-12624 "Go to Nehemiah 11:35") : [1 Chr. 4:14](/passage/?search=1%20Chronicles%204%3A14&version=NKJV)

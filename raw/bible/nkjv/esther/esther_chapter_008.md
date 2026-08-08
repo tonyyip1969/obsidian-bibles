@@ -1,0 +1,37 @@
+### Esther Saves the Jews
+
+8 On that day King Ahasuerus gave Queen Esther the house of Haman, the enemy of the Jews. And Mordecai came before the king, for Esther had told how he _was related_ to her. <p><sup>2</sup> So the king took off his signet ring, which he had taken from Haman, and gave it to Mordecai; and Esther appointed Mordecai over the house of Haman.<p><sup>3</sup> Now Esther spoke again to the king, fell down at his feet, and implored him with tears to counteract the evil of Haman the Agagite, and the scheme which he had devised against the Jews. <p><sup>4</sup> And the king held out the golden scepter toward Esther. So Esther arose and stood before the king, <p><sup>5</sup> and said, “If it pleases the king, and if I have found favor in his sight and the thing _seems_ right to the king and I am pleasing in his eyes, let it be written to revoke the letters devised by Haman, the son of Hammedatha the Agagite, which he wrote to annihilate the Jews who _are_ in all the king’s provinces. <p><sup>6</sup> For how can I endure to see the evil that will come to my people? Or how can I endure to see the destruction of my countrymen?”<p><sup>7</sup> Then King Ahasuerus said to Queen Esther and Mordecai the Jew, “Indeed, I have given Esther the house of Haman, and they have hanged him on the gallows because he _tried to_ lay his hand on the Jews. <p><sup>8</sup> You yourselves write _a decree_ concerning the Jews, as you please, in the king’s name, and seal _it_ with the king’s signet ring; for whatever is written in the king’s name and sealed with the king’s signet ring no one can revoke.”<p><sup>9</sup> So the king’s scribes were called at that time, in the third month, which _is_ the month of Sivan, on the twenty-third _day;_ and it was written, according to all that Mordecai commanded, to the Jews, the satraps, the governors, and the princes of the provinces from India to Ethiopia, one hundred and twenty-seven provinces _in all,_ to every province in its own script, to every people in their own language, and to the Jews in their own script and language. <p><sup>10</sup> And he wrote in the name of King Ahasuerus, sealed _it_ with the king’s signet ring, and sent letters by couriers on horseback, riding on royal horses bred from swift steeds.<p><sup>11</sup> By these letters the king permitted the Jews who _were_ in every city to gather together and protect their lives—to destroy, kill, and annihilate all the forces of any people or province that would assault them, _both_ little children and women, and to plunder their possessions, <p><sup>12</sup> on one day in all the provinces of King Ahasuerus, on the thirteenth _day_ of the twelfth month, which _is_ the month of Adar. <p><sup>13</sup> A copy of the document was to be issued as a decree in every province and published for all people, so that the Jews would be ready on that day to avenge themselves on their enemies. <p><sup>14</sup> The couriers who rode on royal horses went out, hastened and pressed on by the king’s command. And the decree was issued in Shushan the citadel.<p><sup>15</sup> So Mordecai went out from the presence of the king in royal apparel of blue and white, with a great crown of gold and a garment of fine linen and purple; and the city of Shushan rejoiced and was glad. <p><sup>16</sup> The Jews had light and gladness, joy and honor. <p><sup>17</sup> And in every province and city, wherever the king’s command and decree came, the Jews had joy and gladness, a feast and a holiday. Then many of the people of the land became Jews, because fear of the Jews fell upon them.
+
+#### Footnotes
+
+1.  [Esther 8:8](#en-NKJV-12826 "Go to Esther 8:8") Lit. _as is good in your eyes_
+2.  [Esther 8:10](#en-NKJV-12828 "Go to Esther 8:10") Lit. _sons of the swift horses_
+3.  [Esther 8:12](#en-NKJV-12830 "Go to Esther 8:12") LXX adds the text of the letter here
+4.  [Esther 8:14](#en-NKJV-12832 "Go to Esther 8:14") Or _Susa_
+5.  [Esther 8:14](#en-NKJV-12832 "Go to Esther 8:14") _palace_
+6.  [Esther 8:15](#en-NKJV-12833 "Go to Esther 8:15") _violet_
+7.  [Esther 8:15](#en-NKJV-12833 "Go to Esther 8:15") Or _Susa_
+
+#### Cross references
+
+1.  [Esther 8:1](#en-NKJV-12819 "Go to Esther 8:1") : [Esth. 7:6](/passage/?search=Esther%207%3A6&version=NKJV)
+2.  [Esther 8:1](#en-NKJV-12819 "Go to Esther 8:1") : [Esth. 2:7, 15](/passage/?search=Esther%202%3A7%2CEsther%202%3A15&version=NKJV)
+3.  [Esther 8:2](#en-NKJV-12820 "Go to Esther 8:2") : [Esth. 3:10](/passage/?search=Esther%203%3A10&version=NKJV)
+4.  [Esther 8:4](#en-NKJV-12822 "Go to Esther 8:4") : [Esth. 4:11, 5:2](/passage/?search=Esther%204%3A11%2CEsther%205%3A2&version=NKJV)
+5.  [Esther 8:5](#en-NKJV-12823 "Go to Esther 8:5") : [Esth. 3:13](/passage/?search=Esther%203%3A13&version=NKJV)
+6.  [Esther 8:6](#en-NKJV-12824 "Go to Esther 8:6") : [Neh. 2:3; Esth. 7:4, 9:1](/passage/?search=Nehemiah%202%3A3%2CEsther%207%3A4%2CEsther%209%3A1&version=NKJV)
+7.  [Esther 8:7](#en-NKJV-12825 "Go to Esther 8:7") : [Esth. 8:1; Prov. 13:22](/passage/?search=Esther%208%3A1%2CProverbs%2013%3A22&version=NKJV)
+8.  [Esther 8:8](#en-NKJV-12826 "Go to Esther 8:8") : [Esth. 1:19; Dan. 6:8, 12, 15](/passage/?search=Esther%201%3A19%2CDaniel%206%3A8%2CDaniel%206%3A12%2CDaniel%206%3A15&version=NKJV)
+9.  [Esther 8:9](#en-NKJV-12827 "Go to Esther 8:9") : [Esth. 3:12](/passage/?search=Esther%203%3A12&version=NKJV)
+10.  [Esther 8:9](#en-NKJV-12827 "Go to Esther 8:9") : [Esth. 1:1](/passage/?search=Esther%201%3A1&version=NKJV)
+11.  [Esther 8:9](#en-NKJV-12827 "Go to Esther 8:9") : [Esth. 1:22, 3:12](/passage/?search=Esther%201%3A22%2CEsther%203%3A12&version=NKJV)
+12.  [Esther 8:10](#en-NKJV-12828 "Go to Esther 8:10") : [1 Kin. 21:8; Esth. 3:12, 13](/passage/?search=1%20Kings%2021%3A8%2CEsther%203%3A12%2CEsther%203%3A13&version=NKJV)
+13.  [Esther 8:11](#en-NKJV-12829 "Go to Esther 8:11") : [Esth. 9:2](/passage/?search=Esther%209%3A2&version=NKJV)
+14.  [Esther 8:11](#en-NKJV-12829 "Go to Esther 8:11") : [Esth. 9:10, 15, 16](/passage/?search=Esther%209%3A10%2CEsther%209%3A15%2CEsther%209%3A16&version=NKJV)
+15.  [Esther 8:12](#en-NKJV-12830 "Go to Esther 8:12") : [Esth. 3:13, 9:1](/passage/?search=Esther%203%3A13%2CEsther%209%3A1&version=NKJV)
+16.  [Esther 8:13](#en-NKJV-12831 "Go to Esther 8:13") : [Esth. 3:14, 15](/passage/?search=Esther%203%3A14%2CEsther%203%3A15&version=NKJV)
+17.  [Esther 8:15](#en-NKJV-12833 "Go to Esther 8:15") : [Esth. 3:15; Prov. 29:2](/passage/?search=Esther%203%3A15%2CProverbs%2029%3A2&version=NKJV)
+18.  [Esther 8:16](#en-NKJV-12834 "Go to Esther 8:16") : [Ps. 97:11; 112:4](/passage/?search=Psalm%2097%3A11%2CPsalm%20112%3A4&version=NKJV)
+19.  [Esther 8:17](#en-NKJV-12835 "Go to Esther 8:17") : [1 Sam. 25:8; Esth. 9:19](/passage/?search=1%20Samuel%2025%3A8%2CEsther%209%3A19&version=NKJV)
+20.  [Esther 8:17](#en-NKJV-12835 "Go to Esther 8:17") : [Ps. 18:43](/passage/?search=Psalm%2018%3A43&version=NKJV)
+21.  [Esther 8:17](#en-NKJV-12835 "Go to Esther 8:17") : [Gen. 35:5; Ex. 15:16; Deut. 2:25; 11:25; 1 Chr. 14:17; Esth. 9:2](/passage/?search=Genesis%2035%3A5%2CExodus%2015%3A16%2CDeuteronomy%202%3A25%2CDeuteronomy%2011%3A25%2C1%20Chronicles%2014%3A17%2CEsther%209%3A2&version=NKJV)

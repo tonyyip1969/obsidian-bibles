@@ -1,0 +1,39 @@
+### Deborah
+
+4 When Ehud was dead, the children of Israel again did evil in the sight of the Lord. <p><sup>2</sup> So the Lord sold them into the hand of Jabin king of Canaan, who reigned in Hazor. The commander of his army _was_ Sisera, who dwelt in Harosheth Hagoyim. <p><sup>3</sup> And the children of Israel cried out to the Lord; for Jabin had nine hundred chariots of iron, and for twenty years he had harshly oppressed the children of Israel.<p><sup>4</sup> Now Deborah, a prophetess, the wife of Lapidoth, was judging Israel at that time. <p><sup>5</sup> And she would sit under the palm tree of Deborah between Ramah and Bethel in the mountains of Ephraim. And the children of Israel came up to her for judgment. <p><sup>6</sup> Then she sent and called for Barak the son of Abinoam from Kedesh in Naphtali, and said to him, “Has not the Lord God of Israel commanded, ‘Go and deploy _troops_ at Mount Tabor; take with you ten thousand men of the sons of Naphtali and of the sons of Zebulun; <p><sup>7</sup> and against you I will deploy Sisera, the commander of Jabin’s army, with his chariots and his multitude at the River Kishon; and I will deliver him into your hand’?”<p><sup>8</sup> And Barak said to her, “If you will go with me, then I will go; but if you will not go with me, I will not go!”<p><sup>9</sup> So she said, “I will surely go with you; nevertheless there will be no glory for you in the journey you are taking, for the Lord will sell Sisera into the hand of a woman.” Then Deborah arose and went with Barak to Kedesh. <p><sup>10</sup> And Barak called Zebulun and Naphtali to Kedesh; he went up with ten thousand men under his command, and Deborah went up with him.<p><sup>11</sup> Now Heber the Kenite, of the children of Hobab the father-in-law of Moses, had separated himself from the Kenites and pitched his tent near the terebinth tree at Zaanaim, which _is_ beside Kedesh.<p><sup>12</sup> And they reported to Sisera that Barak the son of Abinoam had gone up to Mount Tabor. <p><sup>13</sup> So Sisera gathered together all his chariots, nine hundred chariots of iron, and all the people who _were_ with him, from Harosheth Hagoyim to the River Kishon.<p><sup>14</sup> Then Deborah said to Barak, “Up! For this _is_ the day in which the Lord has delivered Sisera into your hand. Has not the Lord gone out before you?” So Barak went down from Mount Tabor with ten thousand men following him. <p><sup>15</sup> And the Lord routed Sisera and all _his_ chariots and all _his_ army with the edge of the sword before Barak; and Sisera alighted from _his_ chariot and fled away on foot. <p><sup>16</sup> But Barak pursued the chariots and the army as far as Harosheth Hagoyim, and all the army of Sisera fell by the edge of the sword; not a man was left.<p><sup>17</sup> However, Sisera had fled away on foot to the tent of Jael, the wife of Heber the Kenite; for _there was_ peace between Jabin king of Hazor and the house of Heber the Kenite. <p><sup>18</sup> And Jael went out to meet Sisera, and said to him, “Turn aside, my lord, turn aside to me; do not fear.” And when he had turned aside with her into the tent, she covered him with a blanket.<p><sup>19</sup> Then he said to her, “Please give me a little water to drink, for I am thirsty.” So she opened a jug of milk, gave him a drink, and covered him. <p><sup>20</sup> And he said to her, “Stand at the door of the tent, and if any man comes and inquires of you, and says, ‘Is there any man here?’ you shall say, ‘No.’ ”<p><sup>21</sup> Then Jael, Heber’s wife, took a tent peg and took a hammer in her hand, and went softly to him and drove the peg into his temple, and it went down into the ground; for he was fast asleep and weary. So he died. <p><sup>22</sup> And then, as Barak pursued Sisera, Jael came out to meet him, and said to him, “Come, I will show you the man whom you seek.” And when he went into her _tent,_ there lay Sisera, dead with the peg in his temple.<p><sup>23</sup> So on that day God subdued Jabin king of Canaan in the presence of the children of Israel. <p><sup>24</sup> And the hand of the children of Israel grew stronger and stronger against Jabin king of Canaan, until they had destroyed Jabin king of Canaan.
+
+#### Footnotes
+
+1.  [Judges 4:6](#en-NKJV-6606 "Go to Judges 4:6") _march_
+2.  [Judges 4:7](#en-NKJV-6607 "Go to Judges 4:7") Lit. _draw_
+3.  [Judges 4:10](#en-NKJV-6610 "Go to Judges 4:10") Lit. _at his feet_
+4.  [Judges 4:14](#en-NKJV-6614 "Go to Judges 4:14") _Arise!_
+5.  [Judges 4:18](#en-NKJV-6618 "Go to Judges 4:18") _rug_
+
+#### Cross references
+
+1.  [Judges 4:1](#en-NKJV-6601 "Go to Judges 4:1") : [Judg. 2:19](/passage/?search=Judges%202%3A19&version=NKJV)
+2.  [Judges 4:1](#en-NKJV-6601 "Go to Judges 4:1") : [Judg. 2:11](/passage/?search=Judges%202%3A11&version=NKJV)
+3.  [Judges 4:2](#en-NKJV-6602 "Go to Judges 4:2") : [Judg. 2:14](/passage/?search=Judges%202%3A14&version=NKJV)
+4.  [Judges 4:2](#en-NKJV-6602 "Go to Judges 4:2") : [Josh. 11:1, 10](/passage/?search=Joshua%2011%3A1%2CJoshua%2011%3A10&version=NKJV)
+5.  [Judges 4:2](#en-NKJV-6602 "Go to Judges 4:2") : [1 Sam. 12:9; Ps. 83:9](/passage/?search=1%20Samuel%2012%3A9%2CPsalm%2083%3A9&version=NKJV)
+6.  [Judges 4:2](#en-NKJV-6602 "Go to Judges 4:2") : [Judg. 4:13, 16](/passage/?search=Judges%204%3A13%2CJudges%204%3A16&version=NKJV)
+7.  [Judges 4:3](#en-NKJV-6603 "Go to Judges 4:3") : [Deut. 20:1; Judg. 1:19](/passage/?search=Deuteronomy%2020%3A1%2CJudges%201%3A19&version=NKJV)
+8.  [Judges 4:3](#en-NKJV-6603 "Go to Judges 4:3") : [Ps. 106:42](/passage/?search=Psalm%20106%3A42&version=NKJV)
+9.  [Judges 4:5](#en-NKJV-6605 "Go to Judges 4:5") : [Gen. 35:8](/passage/?search=Genesis%2035%3A8&version=NKJV)
+10.  [Judges 4:6](#en-NKJV-6606 "Go to Judges 4:6") : [Heb. 11:32](/passage/?search=Hebrews%2011%3A32&version=NKJV)
+11.  [Judges 4:6](#en-NKJV-6606 "Go to Judges 4:6") : [Josh. 19:37; 21:32](/passage/?search=Joshua%2019%3A37%2CJoshua%2021%3A32&version=NKJV)
+12.  [Judges 4:6](#en-NKJV-6606 "Go to Judges 4:6") : [Judg. 8:18](/passage/?search=Judges%208%3A18&version=NKJV)
+13.  [Judges 4:7](#en-NKJV-6607 "Go to Judges 4:7") : [Ex. 14:4](/passage/?search=Exodus%2014%3A4&version=NKJV)
+14.  [Judges 4:7](#en-NKJV-6607 "Go to Judges 4:7") : [Judg. 5:21; 1 Kin. 18:40; Ps. 83:9, 10](/passage/?search=Judges%205%3A21%2C1%20Kings%2018%3A40%2CPsalm%2083%3A9%2CPsalm%2083%3A10&version=NKJV)
+15.  [Judges 4:9](#en-NKJV-6609 "Go to Judges 4:9") : [Judg. 2:14](/passage/?search=Judges%202%3A14&version=NKJV)
+16.  [Judges 4:10](#en-NKJV-6610 "Go to Judges 4:10") : [Judg. 5:18](/passage/?search=Judges%205%3A18&version=NKJV)
+17.  [Judges 4:10](#en-NKJV-6610 "Go to Judges 4:10") : [Ex. 11:8; 1 Kin. 20:10](/passage/?search=Exodus%2011%3A8%2C1%20Kings%2020%3A10&version=NKJV)
+18.  [Judges 4:11](#en-NKJV-6611 "Go to Judges 4:11") : [Judg. 1:16](/passage/?search=Judges%201%3A16&version=NKJV)
+19.  [Judges 4:11](#en-NKJV-6611 "Go to Judges 4:11") : [Num. 10:29](/passage/?search=Numbers%2010%3A29&version=NKJV)
+20.  [Judges 4:11](#en-NKJV-6611 "Go to Judges 4:11") : [Judg. 4:6](/passage/?search=Judges%204%3A6&version=NKJV)
+21.  [Judges 4:14](#en-NKJV-6614 "Go to Judges 4:14") : [Deut. 9:3; 31:3; 2 Sam. 5:24; Ps. 68:7; Is. 52:12](/passage/?search=Deuteronomy%209%3A3%2CDeuteronomy%2031%3A3%2C2%20Samuel%205%3A24%2CPsalm%2068%3A7%2CIsaiah%2052%3A12&version=NKJV)
+22.  [Judges 4:16](#en-NKJV-6616 "Go to Judges 4:16") : [Ex. 14:28; Ps. 83:9](/passage/?search=Exodus%2014%3A28%2CPsalm%2083%3A9&version=NKJV)
+23.  [Judges 4:17](#en-NKJV-6617 "Go to Judges 4:17") : [Judg. 5:6](/passage/?search=Judges%205%3A6&version=NKJV)
+24.  [Judges 4:19](#en-NKJV-6619 "Go to Judges 4:19") : [Judg. 5:24–27](/passage/?search=Judges%205%3A24-Judges%205%3A27&version=NKJV)
+25.  [Judges 4:21](#en-NKJV-6621 "Go to Judges 4:21") : [Judg. 5:24–27](/passage/?search=Judges%205%3A24-Judges%205%3A27&version=NKJV)

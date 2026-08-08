@@ -1,0 +1,31 @@
+### Israel Demands a King
+
+8 Now it came to pass when Samuel was old that he made his sons judges over Israel. <p><sup>2</sup> The name of his firstborn was Joel, and the name of his second, Abijah; _they were_ judges in Beersheba. <p><sup>3</sup> But his sons did not walk in his ways; they turned aside after dishonest gain, took bribes, and perverted justice.<p><sup>4</sup> Then all the elders of Israel gathered together and came to Samuel at Ramah, <p><sup>5</sup> and said to him, “Look, you are old, and your sons do not walk in your ways. Now make us a king to judge us like all the nations.”<p><sup>6</sup> But the thing displeased Samuel when they said, “Give us a king to judge us.” So Samuel prayed to the Lord. <p><sup>7</sup> And the Lord said to Samuel, “Heed the voice of the people in all that they say to you; for they have not rejected you, but they have rejected Me, that I should not reign over them. <p><sup>8</sup> According to all the works which they have done since the day that I brought them up out of Egypt, even to this day—with which they have forsaken Me and served other gods—so they are doing to you also. <p><sup>9</sup> Now therefore, heed their voice. However, you shall solemnly forewarn them, and show them the behavior of the king who will reign over them.”<p><sup>10</sup> So Samuel told all the words of the Lord to the people who asked him for a king. <p><sup>11</sup> And he said, “This will be the behavior of the king who will reign over you: He will take your sons and appoint _them_ for his own chariots and _to be_ his horsemen, and _some_ will run before his chariots. <p><sup>12</sup> He will appoint captains over his thousands and captains over his fifties, _will set some_ to plow his ground and reap his harvest, and _some_ to make his weapons of war and equipment for his chariots. <p><sup>13</sup> He will take your daughters _to be_ perfumers, cooks, and bakers. <p><sup>14</sup> And he will take the best of your fields, your vineyards, and your olive groves, and give _them_ to his servants. <p><sup>15</sup> He will take a tenth of your grain and your vintage, and give it to his officers and servants. <p><sup>16</sup> And he will take your male servants, your female servants, your finest young men, and your donkeys, and put _them_ to his work. <p><sup>17</sup> He will take a tenth of your sheep. And you will be his servants. <p><sup>18</sup> And you will cry out in that day because of your king whom you have chosen for yourselves, and the Lord will not hear you in that day.”<p><sup>19</sup> Nevertheless the people refused to obey the voice of Samuel; and they said, “No, but we will have a king over us, <p><sup>20</sup> that we also may be like all the nations, and that our king may judge us and go out before us and fight our battles.”<p><sup>21</sup> And Samuel heard all the words of the people, and he repeated them in the hearing of the Lord. <p><sup>22</sup> So the Lord said to Samuel, “Heed their voice, and make them a king.”And Samuel said to the men of Israel, “Every man go to his city.”
+
+#### Footnotes
+
+1.  [1 Samuel 8:16](#en-NKJV-7386 "Go to 1 Samuel 8:16") LXX _cattle_
+
+#### Cross references
+
+1.  [1 Samuel 8:1](#en-NKJV-7371 "Go to 1 Samuel 8:1") : [1 Sam. 12:2](/passage/?search=1%20Samuel%2012%3A2&version=NKJV)
+2.  [1 Samuel 8:1](#en-NKJV-7371 "Go to 1 Samuel 8:1") : [Deut. 16:18, 19; 2 Chr. 19:5](/passage/?search=Deuteronomy%2016%3A18%2CDeuteronomy%2016%3A19%2C2%20Chronicles%2019%3A5&version=NKJV)
+3.  [1 Samuel 8:1](#en-NKJV-7371 "Go to 1 Samuel 8:1") : [Judg. 10:4](/passage/?search=Judges%2010%3A4&version=NKJV)
+4.  [1 Samuel 8:3](#en-NKJV-7373 "Go to 1 Samuel 8:3") : [Jer. 22:15–17](/passage/?search=Jeremiah%2022%3A15-Jeremiah%2022%3A17&version=NKJV)
+5.  [1 Samuel 8:3](#en-NKJV-7373 "Go to 1 Samuel 8:3") : [Ex. 18:21](/passage/?search=Exodus%2018%3A21&version=NKJV)
+6.  [1 Samuel 8:3](#en-NKJV-7373 "Go to 1 Samuel 8:3") : [Ex. 23:6–8; Deut. 16:19; 1 Sam. 12:3](/passage/?search=Exodus%2023%3A6-Exodus%2023%3A8%2CDeuteronomy%2016%3A19%2C1%20Samuel%2012%3A3&version=NKJV)
+7.  [1 Samuel 8:5](#en-NKJV-7375 "Go to 1 Samuel 8:5") : [Deut. 17:14, 15; Hos. 13:10, 11; Acts 13:21](/passage/?search=Deuteronomy%2017%3A14%2CDeuteronomy%2017%3A15%2CHosea%2013%3A10%2CHosea%2013%3A11%2CActs%2013%3A21&version=NKJV)
+8.  [1 Samuel 8:6](#en-NKJV-7376 "Go to 1 Samuel 8:6") : [1 Sam. 12:17](/passage/?search=1%20Samuel%2012%3A17&version=NKJV)
+9.  [1 Samuel 8:6](#en-NKJV-7376 "Go to 1 Samuel 8:6") : [1 Sam. 7:9](/passage/?search=1%20Samuel%207%3A9&version=NKJV)
+10.  [1 Samuel 8:7](#en-NKJV-7377 "Go to 1 Samuel 8:7") : [Ex. 16:8](/passage/?search=Exodus%2016%3A8&version=NKJV)
+11.  [1 Samuel 8:7](#en-NKJV-7377 "Go to 1 Samuel 8:7") : [1 Sam. 10:19](/passage/?search=1%20Samuel%2010%3A19&version=NKJV)
+12.  [1 Samuel 8:9](#en-NKJV-7379 "Go to 1 Samuel 8:9") : [1 Sam. 8:11–18](/passage/?search=1%20Samuel%208%3A11-1%20Samuel%208%3A18&version=NKJV)
+13.  [1 Samuel 8:11](#en-NKJV-7381 "Go to 1 Samuel 8:11") : [Deut. 17:14–20](/passage/?search=Deuteronomy%2017%3A14-Deuteronomy%2017%3A20&version=NKJV)
+14.  [1 Samuel 8:11](#en-NKJV-7381 "Go to 1 Samuel 8:11") : [1 Sam. 14:52](/passage/?search=1%20Samuel%2014%3A52&version=NKJV)
+15.  [1 Samuel 8:11](#en-NKJV-7381 "Go to 1 Samuel 8:11") : [2 Sam. 15:1](/passage/?search=2%20Samuel%2015%3A1&version=NKJV)
+16.  [1 Samuel 8:12](#en-NKJV-7382 "Go to 1 Samuel 8:12") : [1 Sam. 22:7](/passage/?search=1%20Samuel%2022%3A7&version=NKJV)
+17.  [1 Samuel 8:14](#en-NKJV-7384 "Go to 1 Samuel 8:14") : [1 Kin. 21:7; \[Ezek. 46:18\]](/passage/?search=1%20Kings%2021%3A7%2CEzekiel%2046%3A18&version=NKJV)
+18.  [1 Samuel 8:18](#en-NKJV-7388 "Go to 1 Samuel 8:18") : [Prov. 1:25–28; Is. 1:15; Mic. 3:4](/passage/?search=Proverbs%201%3A25-Proverbs%201%3A28%2CIsaiah%201%3A15%2CMicah%203%3A4&version=NKJV)
+19.  [1 Samuel 8:19](#en-NKJV-7389 "Go to 1 Samuel 8:19") : [Is. 66:4; Jer. 44:16](/passage/?search=Isaiah%2066%3A4%2CJeremiah%2044%3A16&version=NKJV)
+20.  [1 Samuel 8:20](#en-NKJV-7390 "Go to 1 Samuel 8:20") : [1 Sam. 8:5](/passage/?search=1%20Samuel%208%3A5&version=NKJV)
+21.  [1 Samuel 8:22](#en-NKJV-7392 "Go to 1 Samuel 8:22") : [1 Sam. 8:7; Hos. 13:11](/passage/?search=1%20Samuel%208%3A7%2CHosea%2013%3A11&version=NKJV)

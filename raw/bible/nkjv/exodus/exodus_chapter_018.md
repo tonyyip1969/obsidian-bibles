@@ -1,0 +1,54 @@
+### Jethro’s Advice
+
+18 And Jethro, the priest of Midian, Moses’ father-in-law, heard of all that God had done for Moses and for Israel His people—that the Lord had brought Israel out of Egypt. <p><sup>2</sup> Then Jethro, Moses’ father-in-law, took Zipporah, Moses’ wife, after he had sent her back, <p><sup>3</sup> with her two sons, of whom the name of one _was_ Gershom (for he said, “I have been a stranger in a foreign land”) <p><sup>4</sup> and the name of the other _was_ Eliezer (for _he said,_ “The God of my father _was_ my help, and delivered me from the sword of Pharaoh”); <p><sup>5</sup> and Jethro, Moses’ father-in-law, came with his sons and his wife to Moses in the wilderness, where he was encamped at the mountain of God. <p><sup>6</sup> Now he had said to Moses, “I, your father-in-law Jethro, am coming to you with your wife and her two sons with her.”<p><sup>7</sup> So Moses went out to meet his father-in-law, bowed down, and kissed him. And they asked each other about _their_ well-being, and they went into the tent. <p><sup>8</sup> And Moses told his father-in-law all that the Lord had done to Pharaoh and to the Egyptians for Israel’s sake, all the hardship that had come upon them on the way, and _how_ the Lord had delivered them. <p><sup>9</sup> Then Jethro rejoiced for all the good which the Lord had done for Israel, whom He had delivered out of the hand of the Egyptians. <p><sup>10</sup> And Jethro said, “Blessed _be_ the Lord, who has delivered you out of the hand of the Egyptians and out of the hand of Pharaoh, _and_ who has delivered the people from under the hand of the Egyptians. <p><sup>11</sup> Now I know that the Lord _is_ greater than all the gods; for in the very thing in which they behaved proudly, _He was_ above them.” <p><sup>12</sup> Then Jethro, Moses’ father-in-law, took a burnt offering and _other_ sacrifices _to offer_ to God. And Aaron came with all the elders of Israel to eat bread with Moses’ father-in-law before God.<p><sup>13</sup> And so it was, on the next day, that Moses sat to judge the people; and the people stood before Moses from morning until evening. <p><sup>14</sup> So when Moses’ father-in-law saw all that he did for the people, he said, “What _is_ this thing that you are doing for the people? Why do you alone sit, and all the people stand before you from morning until evening?”<p><sup>15</sup> And Moses said to his father-in-law, “Because the people come to me to inquire of God. <p><sup>16</sup> When they have a difficulty, they come to me, and I judge between one and another; and I make known the statutes of God and His laws.”<p><sup>17</sup> So Moses’ father-in-law said to him, “The thing that you do _is_ not good. <p><sup>18</sup> Both you and these people who _are_ with you will surely wear yourselves out. For this thing _is_ too much for you; you are not able to perform it by yourself. <p><sup>19</sup> Listen now to my voice; I will give you counsel, and God will be with you: Stand before God for the people, so that you may bring the difficulties to God. <p><sup>20</sup> And you shall teach them the statutes and the laws, and show them the way in which they must walk and the work they must do. <p><sup>21</sup> Moreover you shall select from all the people able men, such as fear God, men of truth, hating covetousness; and place _such_ over them _to be_ rulers of thousands, rulers of hundreds, rulers of fifties, and rulers of tens. <p><sup>22</sup> And let them judge the people at all times. Then it will be _that_ every great matter they shall bring to you, but every small matter they themselves shall judge. So it will be easier for you, for they will bear _the burden_ with you. <p><sup>23</sup> If you do this thing, and God _so_ commands you, then you will be able to endure, and all this people will also go to their place in peace.”<p><sup>24</sup> So Moses heeded the voice of his father-in-law and did all that he had said. <p><sup>25</sup> And Moses chose able men out of all Israel, and made them heads over the people: rulers of thousands, rulers of hundreds, rulers of fifties, and rulers of tens. <p><sup>26</sup> So they judged the people at all times; the hard cases they brought to Moses, but they judged every small case themselves.<p><sup>27</sup> Then Moses let his father-in-law depart, and he went his way to his own land.
+
+#### Footnotes
+
+1.  [Exodus 18:3](#en-NKJV-2003 "Go to Exodus 18:3") Lit. _Stranger There_
+2.  [Exodus 18:3](#en-NKJV-2003 "Go to Exodus 18:3") _sojourner,_ temporary resident
+3.  [Exodus 18:4](#en-NKJV-2004 "Go to Exodus 18:4") Lit. _My God Is Help_
+4.  [Exodus 18:11](#en-NKJV-2011 "Go to Exodus 18:11") _acted presumptuously_
+5.  [Exodus 18:12](#en-NKJV-2012 "Go to Exodus 18:12") So with MT, LXX; Syr., Tg., Vg. _offered_
+6.  [Exodus 18:14](#en-NKJV-2014 "Go to Exodus 18:14") Sit as judge
+7.  [Exodus 18:16](#en-NKJV-2016 "Go to Exodus 18:16") _dispute_
+8.  [Exodus 18:19](#en-NKJV-2019 "Go to Exodus 18:19") _advice_
+9.  [Exodus 18:26](#en-NKJV-2026 "Go to Exodus 18:26") _difficult matters_
+
+#### Cross references
+
+1.  [Exodus 18:1](#en-NKJV-2001 "Go to Exodus 18:1") : [Deut. 1:9–18](/passage/?search=Deuteronomy%201%3A9-Deuteronomy%201%3A18&version=NKJV)
+2.  [Exodus 18:1](#en-NKJV-2001 "Go to Exodus 18:1") : [Ex. 2:16, 18; 3:1](/passage/?search=Exodus%202%3A16%2CExodus%202%3A18%2CExodus%203%3A1&version=NKJV)
+3.  [Exodus 18:1](#en-NKJV-2001 "Go to Exodus 18:1") : [\[Ps. 106:2, 8\]](/passage/?search=Psalm%20106%3A2%2CPsalm%20106%3A8&version=NKJV)
+4.  [Exodus 18:2](#en-NKJV-2002 "Go to Exodus 18:2") : [Ex. 2:21; 4:20–26](/passage/?search=Exodus%202%3A21%2CExodus%204%3A20-Exodus%204%3A26&version=NKJV)
+5.  [Exodus 18:3](#en-NKJV-2003 "Go to Exodus 18:3") : [Ex. 2:20; 4:20; Acts 7:29](/passage/?search=Exodus%202%3A20%2CExodus%204%3A20%2CActs%207%3A29&version=NKJV)
+6.  [Exodus 18:3](#en-NKJV-2003 "Go to Exodus 18:3") : [Ex. 2:22](/passage/?search=Exodus%202%3A22&version=NKJV)
+7.  [Exodus 18:4](#en-NKJV-2004 "Go to Exodus 18:4") : [Gen. 49:25](/passage/?search=Genesis%2049%3A25&version=NKJV)
+8.  [Exodus 18:5](#en-NKJV-2005 "Go to Exodus 18:5") : [Ex. 3:1, 12; 4:27; 24:13](/passage/?search=Exodus%203%3A1%2CExodus%203%3A12%2CExodus%204%3A27%2CExodus%2024%3A13&version=NKJV)
+9.  [Exodus 18:7](#en-NKJV-2007 "Go to Exodus 18:7") : [Gen. 18:2](/passage/?search=Genesis%2018%3A2&version=NKJV)
+10.  [Exodus 18:7](#en-NKJV-2007 "Go to Exodus 18:7") : [Gen. 29:13; Ex. 4:27](/passage/?search=Genesis%2029%3A13%2CExodus%204%3A27&version=NKJV)
+11.  [Exodus 18:8](#en-NKJV-2008 "Go to Exodus 18:8") : [Ex. 15:6, 16; Ps. 81:7](/passage/?search=Exodus%2015%3A6%2CExodus%2015%3A16%2CPsalm%2081%3A7&version=NKJV)
+12.  [Exodus 18:9](#en-NKJV-2009 "Go to Exodus 18:9") : [\[Is. 63:7–14\]](/passage/?search=Isaiah%2063%3A7-Isaiah%2063%3A14&version=NKJV)
+13.  [Exodus 18:10](#en-NKJV-2010 "Go to Exodus 18:10") : [Gen. 14:20; 2 Sam. 18:28; 1 Kin. 8:56; Ps. 68:19, 20](/passage/?search=Genesis%2014%3A20%2C2%20Samuel%2018%3A28%2C1%20Kings%208%3A56%2CPsalm%2068%3A19%2CPsalm%2068%3A20&version=NKJV)
+14.  [Exodus 18:11](#en-NKJV-2011 "Go to Exodus 18:11") : [Ex. 12:12; 15:11; 2 Chr. 2:5; Ps. 95:3; 97:9; 135:5](/passage/?search=Exodus%2012%3A12%2CExodus%2015%3A11%2C2%20Chronicles%202%3A5%2CPsalm%2095%3A3%2CPsalm%2097%3A9%2CPsalm%20135%3A5&version=NKJV)
+15.  [Exodus 18:11](#en-NKJV-2011 "Go to Exodus 18:11") : [Ex. 1:10, 16, 22; 5:2, 7](/passage/?search=Exodus%201%3A10%2CExodus%201%3A16%2CExodus%201%3A22%2CExodus%205%3A2%2CExodus%205%3A7&version=NKJV)
+16.  [Exodus 18:11](#en-NKJV-2011 "Go to Exodus 18:11") : [Luke 1:51](/passage/?search=Luke%201%3A51&version=NKJV)
+17.  [Exodus 18:12](#en-NKJV-2012 "Go to Exodus 18:12") : [Ex. 24:5](/passage/?search=Exodus%2024%3A5&version=NKJV)
+18.  [Exodus 18:12](#en-NKJV-2012 "Go to Exodus 18:12") : [Gen. 31:54; Deut. 12:7](/passage/?search=Genesis%2031%3A54%2CDeuteronomy%2012%3A7&version=NKJV)
+19.  [Exodus 18:13](#en-NKJV-2013 "Go to Exodus 18:13") : [Deut. 33:4, 5; Matt. 23:2](/passage/?search=Deuteronomy%2033%3A4%2CDeuteronomy%2033%3A5%2CMatthew%2023%3A2&version=NKJV)
+20.  [Exodus 18:15](#en-NKJV-2015 "Go to Exodus 18:15") : [Lev. 24:12; Num. 9:6, 8; 27:5; Deut. 17:8–13](/passage/?search=Leviticus%2024%3A12%2CNumbers%209%3A6%2CNumbers%209%3A8%2CNumbers%2027%3A5%2CDeuteronomy%2017%3A8-Deuteronomy%2017%3A13&version=NKJV)
+21.  [Exodus 18:16](#en-NKJV-2016 "Go to Exodus 18:16") : [Ex. 24:14; Deut. 19:17](/passage/?search=Exodus%2024%3A14%2CDeuteronomy%2019%3A17&version=NKJV)
+22.  [Exodus 18:18](#en-NKJV-2018 "Go to Exodus 18:18") : [Num. 11:14, 17; Deut. 1:12](/passage/?search=Numbers%2011%3A14%2CNumbers%2011%3A17%2CDeuteronomy%201%3A12&version=NKJV)
+23.  [Exodus 18:19](#en-NKJV-2019 "Go to Exodus 18:19") : [Ex. 4:16; 20:19](/passage/?search=Exodus%204%3A16%2CExodus%2020%3A19&version=NKJV)
+24.  [Exodus 18:19](#en-NKJV-2019 "Go to Exodus 18:19") : [Num. 9:8; 27:5](/passage/?search=Numbers%209%3A8%2CNumbers%2027%3A5&version=NKJV)
+25.  [Exodus 18:20](#en-NKJV-2020 "Go to Exodus 18:20") : [Deut. 5:1](/passage/?search=Deuteronomy%205%3A1&version=NKJV)
+26.  [Exodus 18:20](#en-NKJV-2020 "Go to Exodus 18:20") : [Deut. 1:18](/passage/?search=Deuteronomy%201%3A18&version=NKJV)
+27.  [Exodus 18:21](#en-NKJV-2021 "Go to Exodus 18:21") : [Ex. 18:24, 25; Deut. 1:13, 15; 2 Chr. 19:5–10; Ps. 15:1–5; Acts 6:3](/passage/?search=Exodus%2018%3A24%2CExodus%2018%3A25%2CDeuteronomy%201%3A13%2CDeuteronomy%201%3A15%2C2%20Chronicles%2019%3A5-2%20Chronicles%2019%3A10%2CPsalm%2015%2CActs%206%3A3&version=NKJV)
+28.  [Exodus 18:21](#en-NKJV-2021 "Go to Exodus 18:21") : [Gen. 42:18; 2 Sam. 23:3](/passage/?search=Genesis%2042%3A18%2C2%20Samuel%2023%3A3&version=NKJV)
+29.  [Exodus 18:21](#en-NKJV-2021 "Go to Exodus 18:21") : [Ezek. 18:8](/passage/?search=Ezekiel%2018%3A8&version=NKJV)
+30.  [Exodus 18:21](#en-NKJV-2021 "Go to Exodus 18:21") : [Deut. 16:19](/passage/?search=Deuteronomy%2016%3A19&version=NKJV)
+31.  [Exodus 18:22](#en-NKJV-2022 "Go to Exodus 18:22") : [Lev. 24:11; Deut. 1:17](/passage/?search=Leviticus%2024%3A11%2CDeuteronomy%201%3A17&version=NKJV)
+32.  [Exodus 18:22](#en-NKJV-2022 "Go to Exodus 18:22") : [Num. 11:17](/passage/?search=Numbers%2011%3A17&version=NKJV)
+33.  [Exodus 18:23](#en-NKJV-2023 "Go to Exodus 18:23") : [Ex. 16:29](/passage/?search=Exodus%2016%3A29&version=NKJV)
+34.  [Exodus 18:25](#en-NKJV-2025 "Go to Exodus 18:25") : [Ex. 18:21; Deut. 1:15](/passage/?search=Exodus%2018%3A21%2CDeuteronomy%201%3A15&version=NKJV)
+35.  [Exodus 18:26](#en-NKJV-2026 "Go to Exodus 18:26") : [Job 29:16](/passage/?search=Job%2029%3A16&version=NKJV)
+36.  [Exodus 18:27](#en-NKJV-2027 "Go to Exodus 18:27") : [Num. 10:29, 30](/passage/?search=Numbers%2010%3A29%2CNumbers%2010%3A30&version=NKJV)

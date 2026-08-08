@@ -1,0 +1,57 @@
+### The Second Plague: Frogs
+
+8 And the Lord spoke to Moses, “Go to Pharaoh and say to him, ‘Thus says the Lord: “Let My people go, that they may serve Me. <p><sup>2</sup> But if you refuse to let _them_ go, behold, I will smite all your territory with frogs. <p><sup>3</sup> So the river shall bring forth frogs abundantly, which shall go up and come into your house, into your bedroom, on your bed, into the houses of your servants, on your people, into your ovens, and into your kneading bowls. <p><sup>4</sup> And the frogs shall come up on you, on your people, and on all your servants.” ’ ”<p><sup>5</sup> Then the Lord spoke to Moses, “Say to Aaron, ‘Stretch out your hand with your rod over the streams, over the rivers, and over the ponds, and cause frogs to come up on the land of Egypt.’ ” <p><sup>6</sup> So Aaron stretched out his hand over the waters of Egypt, and the frogs came up and covered the land of Egypt. <p><sup>7</sup> And the magicians did so with their enchantments, and brought up frogs on the land of Egypt.<p><sup>8</sup> Then Pharaoh called for Moses and Aaron, and said, “Entreat the Lord that He may take away the frogs from me and from my people; and I will let the people go, that they may sacrifice to the Lord.”<p><sup>9</sup> And Moses said to Pharaoh, “Accept the honor of saying when I shall intercede for you, for your servants, and for your people, to destroy the frogs from you and your houses, _that_ they may remain in the river only.”<p><sup>10</sup> So he said, “Tomorrow.” And he said, “_Let it be_ according to your word, that you may know that _there is_ no one like the Lord our God. <p><sup>11</sup> And the frogs shall depart from you, from your houses, from your servants, and from your people. They shall remain in the river only.”<p><sup>12</sup> Then Moses and Aaron went out from Pharaoh. And Moses cried out to the Lord concerning the frogs which He had brought against Pharaoh. <p><sup>13</sup> So the Lord did according to the word of Moses. And the frogs died out of the houses, out of the courtyards, and out of the fields. <p><sup>14</sup> They gathered them together in heaps, and the land stank. <p><sup>15</sup> But when Pharaoh saw that there was relief, he hardened his heart and did not heed them, as the Lord had said.
+
+### The Third Plague: Lice
+
+<p><sup>16</sup> So the Lord said to Moses, “Say to Aaron, ‘Stretch out your rod, and strike the dust of the land, so that it may become lice throughout all the land of Egypt.’ ” <p><sup>17</sup> And they did so. For Aaron stretched out his hand with his rod and struck the dust of the earth, and it became lice on man and beast. All the dust of the land became lice throughout all the land of Egypt.<p><sup>18</sup> Now the magicians so worked with their enchantments to bring forth lice, but they could not. So there were lice on man and beast. <p><sup>19</sup> Then the magicians said to Pharaoh, “This _is_ the finger of God.” But Pharaoh’s heart grew hard, and he did not heed them, just as the Lord had said.
+
+### The Fourth Plague: Flies
+
+<p><sup>20</sup> And the Lord said to Moses, “Rise early in the morning and stand before Pharaoh as he comes out to the water. Then say to him, ‘Thus says the Lord: “Let My people go, that they may serve Me. <p><sup>21</sup> Or else, if you will not let My people go, behold, I will send swarms _of flies_ on you and your servants, on your people and into your houses. The houses of the Egyptians shall be full of swarms _of flies,_ and also the ground on which they _stand._ <p><sup>22</sup> And in that day I will set apart the land of Goshen, in which My people dwell, that no swarms _of flies_ shall be there, in order that you may know that I _am_ the Lord in the midst of the land. <p><sup>23</sup> I will make a difference between My people and your people. Tomorrow this sign shall be.” ’ ” <p><sup>24</sup> And the Lord did so. Thick swarms _of flies_ came into the house of Pharaoh, _into_ his servants’ houses, and into all the land of Egypt. The land was corrupted because of the swarms _of flies._<p><sup>25</sup> Then Pharaoh called for Moses and Aaron, and said, “Go, sacrifice to your God in the land.”<p><sup>26</sup> And Moses said, “It is not right to do so, for we would be sacrificing the abomination of the Egyptians to the Lord our God. If we sacrifice the abomination of the Egyptians before their eyes, then will they not stone us? <p><sup>27</sup> We will go three days’ journey into the wilderness and sacrifice to the Lord our God as He will command us.”<p><sup>28</sup> So Pharaoh said, “I will let you go, that you may sacrifice to the Lord your God in the wilderness; only you shall not go very far away. Intercede for me.”<p><sup>29</sup> Then Moses said, “Indeed I am going out from you, and I will entreat the Lord, that the swarms _of flies_ may depart tomorrow from Pharaoh, from his servants, and from his people. But let Pharaoh not deal deceitfully anymore in not letting the people go to sacrifice to the Lord.”<p><sup>30</sup> So Moses went out from Pharaoh and entreated the Lord. <p><sup>31</sup> And the Lord did according to the word of Moses; He removed the swarms _of flies_ from Pharaoh, from his servants, and from his people. Not one remained. <p><sup>32</sup> But Pharaoh hardened his heart at this time also; neither would he let the people go.
+
+#### Footnotes
+
+1.  [Exodus 8:7](#en-NKJV-1718 "Go to Exodus 8:7") _secret arts_
+2.  [Exodus 8:8](#en-NKJV-1719 "Go to Exodus 8:8") _Pray to, Make supplication to_
+3.  [Exodus 8:16](#en-NKJV-1727 "Go to Exodus 8:16") _gnats_
+4.  [Exodus 8:18](#en-NKJV-1729 "Go to Exodus 8:18") _secret arts_
+5.  [Exodus 8:19](#en-NKJV-1730 "Go to Exodus 8:19") An act of God
+6.  [Exodus 8:23](#en-NKJV-1734 "Go to Exodus 8:23") Lit. _set a ransom,_ [Ex. 9:4](/passage/?search=Exod.9.4&version=NKJV); [11:7](/passage/?search=Exod.11.7&version=NKJV)
+7.  [Exodus 8:26](#en-NKJV-1737 "Go to Exodus 8:26") Put us to death by stoning
+
+#### Cross references
+
+1.  [Exodus 8:1](#en-NKJV-1712 "Go to Exodus 8:1") : [Ex. 3:12, 18; 4:23; 5:1, 3](/passage/?search=Exodus%203%3A12%2CExodus%203%3A18%2CExodus%204%3A23%2CExodus%205%3A1%2CExodus%205%3A3&version=NKJV)
+2.  [Exodus 8:2](#en-NKJV-1713 "Go to Exodus 8:2") : [Ex. 7:14; 9:2](/passage/?search=Exodus%207%3A14%2CExodus%209%3A2&version=NKJV)
+3.  [Exodus 8:2](#en-NKJV-1713 "Go to Exodus 8:2") : [Rev. 16:13](/passage/?search=Revelation%2016%3A13&version=NKJV)
+4.  [Exodus 8:3](#en-NKJV-1714 "Go to Exodus 8:3") : [Ps. 105:30](/passage/?search=Psalm%20105%3A30&version=NKJV)
+5.  [Exodus 8:5](#en-NKJV-1716 "Go to Exodus 8:5") : [Ex. 7:19](/passage/?search=Exodus%207%3A19&version=NKJV)
+6.  [Exodus 8:6](#en-NKJV-1717 "Go to Exodus 8:6") : [Ps. 78:45; 105:30](/passage/?search=Psalm%2078%3A45%2CPsalm%20105%3A30&version=NKJV)
+7.  [Exodus 8:7](#en-NKJV-1718 "Go to Exodus 8:7") : [Ex. 7:11, 22](/passage/?search=Exodus%207%3A11%2CExodus%207%3A22&version=NKJV)
+8.  [Exodus 8:8](#en-NKJV-1719 "Go to Exodus 8:8") : [Ex. 8:28; 9:28; 10:17; Num. 21:7; 1 Kin. 13:6](/passage/?search=Exodus%208%3A28%2CExodus%209%3A28%2CExodus%2010%3A17%2CNumbers%2021%3A7%2C1%20Kings%2013%3A6&version=NKJV)
+9.  [Exodus 8:8](#en-NKJV-1719 "Go to Exodus 8:8") : [Ex. 10:8, 24](/passage/?search=Exodus%2010%3A8%2CExodus%2010%3A24&version=NKJV)
+10.  [Exodus 8:10](#en-NKJV-1721 "Go to Exodus 8:10") : [Ex. 9:14; 15:11; Deut. 4:35, 39; 33:26; 2 Sam. 7:22; 1 Chr. 17:20; Ps. 86:8; Is. 46:9; \[Jer. 10:6, 7\]](/passage/?search=Exodus%209%3A14%2CExodus%2015%3A11%2CDeuteronomy%204%3A35%2CDeuteronomy%204%3A39%2CDeuteronomy%2033%3A26%2C2%20Samuel%207%3A22%2C1%20Chronicles%2017%3A20%2CPsalm%2086%3A8%2CIsaiah%2046%3A9%2CJeremiah%2010%3A6%2CJeremiah%2010%3A7&version=NKJV)
+11.  [Exodus 8:12](#en-NKJV-1723 "Go to Exodus 8:12") : [Ex. 8:30; 9:33; 10:18; 32:11; \[James 5:16–18\]](/passage/?search=Exodus%208%3A30%2CExodus%209%3A33%2CExodus%2010%3A18%2CExodus%2032%3A11%2CJames%205%3A16-James%205%3A18&version=NKJV)
+12.  [Exodus 8:15](#en-NKJV-1726 "Go to Exodus 8:15") : [Eccl. 8:11](/passage/?search=Ecclesiastes%208%3A11&version=NKJV)
+13.  [Exodus 8:15](#en-NKJV-1726 "Go to Exodus 8:15") : [Ex. 7:14, 22; 9:34; 1 Sam. 6:6](/passage/?search=Exodus%207%3A14%2CExodus%207%3A22%2CExodus%209%3A34%2C1%20Samuel%206%3A6&version=NKJV)
+14.  [Exodus 8:17](#en-NKJV-1728 "Go to Exodus 8:17") : [Ps. 105:31](/passage/?search=Psalm%20105%3A31&version=NKJV)
+15.  [Exodus 8:18](#en-NKJV-1729 "Go to Exodus 8:18") : [Ex. 7:11, 12; 8:7](/passage/?search=Exodus%207%3A11%2CExodus%207%3A12%2CExodus%208%3A7&version=NKJV)
+16.  [Exodus 8:18](#en-NKJV-1729 "Go to Exodus 8:18") : [Dan. 5:8; 2 Tim. 3:8, 9](/passage/?search=Daniel%205%3A8%2C2%20Timothy%203%3A8%2C2%20Timothy%203%3A9&version=NKJV)
+17.  [Exodus 8:19](#en-NKJV-1730 "Go to Exodus 8:19") : [Ex. 7:5; 10:7; 1 Sam. 6:3, 9; Ps. 8:3; Luke 11:20](/passage/?search=Exodus%207%3A5%2CExodus%2010%3A7%2C1%20Samuel%206%3A3%2C1%20Samuel%206%3A9%2CPsalm%208%3A3%2CLuke%2011%3A20&version=NKJV)
+18.  [Exodus 8:19](#en-NKJV-1730 "Go to Exodus 8:19") : [Ex. 8:15](/passage/?search=Exodus%208%3A15&version=NKJV)
+19.  [Exodus 8:20](#en-NKJV-1731 "Go to Exodus 8:20") : [Ex. 7:15; 9:13](/passage/?search=Exodus%207%3A15%2CExodus%209%3A13&version=NKJV)
+20.  [Exodus 8:20](#en-NKJV-1731 "Go to Exodus 8:20") : [Ex. 3:18; 4:23; 5:1, 3; 8:1](/passage/?search=Exodus%203%3A18%2CExodus%204%3A23%2CExodus%205%3A1%2CExodus%205%3A3%2CExodus%208%3A1&version=NKJV)
+21.  [Exodus 8:22](#en-NKJV-1733 "Go to Exodus 8:22") : [Ex. 9:4, 6, 26; 10:23; 11:6, 7; 12:13](/passage/?search=Exodus%209%3A4%2CExodus%209%3A6%2CExodus%209%3A26%2CExodus%2010%3A23%2CExodus%2011%3A6%2CExodus%2011%3A7%2CExodus%2012%3A13&version=NKJV)
+22.  [Exodus 8:22](#en-NKJV-1733 "Go to Exodus 8:22") : [Gen. 50:8](/passage/?search=Genesis%2050%3A8&version=NKJV)
+23.  [Exodus 8:22](#en-NKJV-1733 "Go to Exodus 8:22") : [Ex. 7:5, 17; 10:2; 14:4](/passage/?search=Exodus%207%3A5%2CExodus%207%3A17%2CExodus%2010%3A2%2CExodus%2014%3A4&version=NKJV)
+24.  [Exodus 8:22](#en-NKJV-1733 "Go to Exodus 8:22") : [Ex. 9:29](/passage/?search=Exodus%209%3A29&version=NKJV)
+25.  [Exodus 8:23](#en-NKJV-1734 "Go to Exodus 8:23") : [Ex. 4:8](/passage/?search=Exodus%204%3A8&version=NKJV)
+26.  [Exodus 8:24](#en-NKJV-1735 "Go to Exodus 8:24") : [Ps. 78:45; 105:31](/passage/?search=Psalm%2078%3A45%2CPsalm%20105%3A31&version=NKJV)
+27.  [Exodus 8:26](#en-NKJV-1737 "Go to Exodus 8:26") : [Gen. 43:32; 46:34; \[Deut. 7:25, 26; 12:31\]](/passage/?search=Genesis%2043%3A32%2CGenesis%2046%3A34%2CDeuteronomy%207%3A25%2CDeuteronomy%207%3A26%2CDeuteronomy%2012%3A31&version=NKJV)
+28.  [Exodus 8:27](#en-NKJV-1738 "Go to Exodus 8:27") : [Ex. 3:18; 5:3](/passage/?search=Exodus%203%3A18%2CExodus%205%3A3&version=NKJV)
+29.  [Exodus 8:27](#en-NKJV-1738 "Go to Exodus 8:27") : [Ex. 3:12](/passage/?search=Exodus%203%3A12&version=NKJV)
+30.  [Exodus 8:28](#en-NKJV-1739 "Go to Exodus 8:28") : [Ex. 8:8, 15, 29, 32; 9:28; 1 Kin. 13:6](/passage/?search=Exodus%208%3A8%2CExodus%208%3A15%2CExodus%208%3A29%2CExodus%208%3A32%2CExodus%209%3A28%2C1%20Kings%2013%3A6&version=NKJV)
+31.  [Exodus 8:29](#en-NKJV-1740 "Go to Exodus 8:29") : [Ex. 8:8, 15](/passage/?search=Exodus%208%3A8%2CExodus%208%3A15&version=NKJV)
+32.  [Exodus 8:30](#en-NKJV-1741 "Go to Exodus 8:30") : [Ex. 8:12](/passage/?search=Exodus%208%3A12&version=NKJV)
+33.  [Exodus 8:32](#en-NKJV-1743 "Go to Exodus 8:32") : [Ex. 4:21; 8:8, 15; Ps. 52:2](/passage/?search=Exodus%204%3A21%2CExodus%208%3A8%2CExodus%208%3A15%2CPsalm%2052%3A2&version=NKJV)

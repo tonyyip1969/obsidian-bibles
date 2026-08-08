@@ -1,0 +1,34 @@
+### Samuel’s First Prophecy
+
+3 Now the boy Samuel ministered to the Lord before Eli. And the word of the Lord was rare in those days; _there was_ no widespread revelation. <p><sup>2</sup> And it came to pass at that time, while Eli _was_ lying down in his place, and when his eyes had begun to grow so dim that he could not see, <p><sup>3</sup> and before the lamp of God went out in the tabernacle of the Lord where the ark of God _was,_ and while Samuel was lying down, <p><sup>4</sup> that the Lord called Samuel. And he answered, “Here I am!” <p><sup>5</sup> So he ran to Eli and said, “Here I am, for you called me.”And he said, “I did not call; lie down again.” And he went and lay down.<p><sup>6</sup> Then the Lord called yet again, “Samuel!”So Samuel arose and went to Eli, and said, “Here I am, for you called me.” He answered, “I did not call, my son; lie down again.” <p><sup>7</sup> (Now Samuel did not yet know the Lord, nor was the word of the Lord yet revealed to him.)<p><sup>8</sup> And the Lord called Samuel again the third time. So he arose and went to Eli, and said, “Here I am, for you did call me.”Then Eli perceived that the Lord had called the boy. <p><sup>9</sup> Therefore Eli said to Samuel, “Go, lie down; and it shall be, if He calls you, that you must say, ‘Speak, Lord, for Your servant hears.’ ” So Samuel went and lay down in his place.<p><sup>10</sup> Now the Lord came and stood and called as at other times, “Samuel! Samuel!”And Samuel answered, “Speak, for Your servant hears.”<p><sup>11</sup> Then the Lord said to Samuel: “Behold, I will do something in Israel at which both ears of everyone who hears it will tingle. <p><sup>12</sup> In that day I will perform against Eli all that I have spoken concerning his house, from beginning to end. <p><sup>13</sup> For I have told him that I will judge his house forever for the iniquity which he knows, because his sons made themselves vile, and he did not restrain them. <p><sup>14</sup> And therefore I have sworn to the house of Eli that the iniquity of Eli’s house shall not be atoned for by sacrifice or offering forever.”<p><sup>15</sup> So Samuel lay down until morning, and opened the doors of the house of the Lord. And Samuel was afraid to tell Eli the vision. <p><sup>16</sup> Then Eli called Samuel and said, “Samuel, my son!”He answered, “Here I am.”<p><sup>17</sup> And he said, “What _is_ the word that _the Lord_ spoke to you? Please do not hide _it_ from me. God do so to you, and more also, if you hide anything from me of all the things that He said to you.” <p><sup>18</sup> Then Samuel told him everything, and hid nothing from him. And he said, “It _is_ the Lord. Let Him do what seems good to Him.”<p><sup>19</sup> So Samuel grew, and the Lord was with him and let none of his words fall to the ground. <p><sup>20</sup> And all Israel from Dan to Beersheba knew that Samuel _had been_ established as a prophet of the Lord. <p><sup>21</sup> Then the Lord appeared again in Shiloh. For the Lord revealed Himself to Samuel in Shiloh by the word of the Lord.
+
+#### Footnotes
+
+1.  [1 Samuel 3:3](#en-NKJV-7280 "Go to 1 Samuel 3:3") _palace_ or _temple_
+2.  [1 Samuel 3:13](#en-NKJV-7290 "Go to 1 Samuel 3:13") Lit. _rebuke_
+3.  [1 Samuel 3:15](#en-NKJV-7292 "Go to 1 Samuel 3:15") So with MT, Tg., Vg.; LXX adds _and he arose in the morning_
+4.  [1 Samuel 3:19](#en-NKJV-7296 "Go to 1 Samuel 3:19") _fail_
+5.  [1 Samuel 3:20](#en-NKJV-7297 "Go to 1 Samuel 3:20") _confirmed_
+
+#### Cross references
+
+1.  [1 Samuel 3:1](#en-NKJV-7278 "Go to 1 Samuel 3:1") : [1 Sam. 2:11, 18](/passage/?search=1%20Samuel%202%3A11%2C1%20Samuel%202%3A18&version=NKJV)
+2.  [1 Samuel 3:1](#en-NKJV-7278 "Go to 1 Samuel 3:1") : [Ps. 74:9; Ezek. 7:26; Amos 8:11, 12](/passage/?search=Psalm%2074%3A9%2CEzekiel%207%3A26%2CAmos%208%3A11%2CAmos%208%3A12&version=NKJV)
+3.  [1 Samuel 3:2](#en-NKJV-7279 "Go to 1 Samuel 3:2") : [Gen. 27:1; 48:10; 1 Sam. 4:15](/passage/?search=Genesis%2027%3A1%2CGenesis%2048%3A10%2C1%20Samuel%204%3A15&version=NKJV)
+4.  [1 Samuel 3:3](#en-NKJV-7280 "Go to 1 Samuel 3:3") : [Ex. 27:20, 21](/passage/?search=Exodus%2027%3A20%2CExodus%2027%3A21&version=NKJV)
+5.  [1 Samuel 3:7](#en-NKJV-7284 "Go to 1 Samuel 3:7") : [1 Sam. 2:12; Acts 19:2; 1 Cor. 13:11](/passage/?search=1%20Samuel%202%3A12%2CActs%2019%3A2%2C1%20Corinthians%2013%3A11&version=NKJV)
+6.  [1 Samuel 3:9](#en-NKJV-7286 "Go to 1 Samuel 3:9") : [1 Kin. 2:17](/passage/?search=1%20Kings%202%3A17&version=NKJV)
+7.  [1 Samuel 3:11](#en-NKJV-7288 "Go to 1 Samuel 3:11") : [2 Kin. 21:12; Jer. 19:3](/passage/?search=2%20Kings%2021%3A12%2CJeremiah%2019%3A3&version=NKJV)
+8.  [1 Samuel 3:12](#en-NKJV-7289 "Go to 1 Samuel 3:12") : [1 Sam. 2:27–36; Ezek. 12:25; Luke 21:33](/passage/?search=1%20Samuel%202%3A27-1%20Samuel%202%3A36%2CEzekiel%2012%3A25%2CLuke%2021%3A33&version=NKJV)
+9.  [1 Samuel 3:13](#en-NKJV-7290 "Go to 1 Samuel 3:13") : [1 Sam. 2:29–31](/passage/?search=1%20Samuel%202%3A29-1%20Samuel%202%3A31&version=NKJV)
+10.  [1 Samuel 3:13](#en-NKJV-7290 "Go to 1 Samuel 3:13") : [1 Sam. 2:22; Ezek. 7:3; 18:30](/passage/?search=1%20Samuel%202%3A22%2CEzekiel%207%3A3%2CEzekiel%2018%3A30&version=NKJV)
+11.  [1 Samuel 3:13](#en-NKJV-7290 "Go to 1 Samuel 3:13") : [1 Sam. 2:12, 17, 22](/passage/?search=1%20Samuel%202%3A12%2C1%20Samuel%202%3A17%2C1%20Samuel%202%3A22&version=NKJV)
+12.  [1 Samuel 3:13](#en-NKJV-7290 "Go to 1 Samuel 3:13") : [1 Sam. 2:23, 25](/passage/?search=1%20Samuel%202%3A23%2C1%20Samuel%202%3A25&version=NKJV)
+13.  [1 Samuel 3:14](#en-NKJV-7291 "Go to 1 Samuel 3:14") : [Num. 15:30, 31; Is. 22:14; Heb. 10:4, 26–31](/passage/?search=Numbers%2015%3A30%2CNumbers%2015%3A31%2CIsaiah%2022%3A14%2CHebrews%2010%3A4%2CHebrews%2010%3A26-Hebrews%2010%3A31&version=NKJV)
+14.  [1 Samuel 3:17](#en-NKJV-7294 "Go to 1 Samuel 3:17") : [Ruth 1:17](/passage/?search=Ruth%201%3A17&version=NKJV)
+15.  [1 Samuel 3:18](#en-NKJV-7295 "Go to 1 Samuel 3:18") : [Gen. 24:50; Ex. 34:5–7; Lev. 10:3; Is. 39:8; Acts 5:39](/passage/?search=Genesis%2024%3A50%2CExodus%2034%3A5-Exodus%2034%3A7%2CLeviticus%2010%3A3%2CIsaiah%2039%3A8%2CActs%205%3A39&version=NKJV)
+16.  [1 Samuel 3:19](#en-NKJV-7296 "Go to 1 Samuel 3:19") : [1 Sam. 2:21](/passage/?search=1%20Samuel%202%3A21&version=NKJV)
+17.  [1 Samuel 3:19](#en-NKJV-7296 "Go to 1 Samuel 3:19") : [Gen. 21:22; 28:15; 39:2, 21, 23](/passage/?search=Genesis%2021%3A22%2CGenesis%2028%3A15%2CGenesis%2039%3A2%2CGenesis%2039%3A21%2CGenesis%2039%3A23&version=NKJV)
+18.  [1 Samuel 3:19](#en-NKJV-7296 "Go to 1 Samuel 3:19") : [1 Sam. 9:6](/passage/?search=1%20Samuel%209%3A6&version=NKJV)
+19.  [1 Samuel 3:20](#en-NKJV-7297 "Go to 1 Samuel 3:20") : [Judg. 20:1](/passage/?search=Judges%2020%3A1&version=NKJV)
+20.  [1 Samuel 3:21](#en-NKJV-7298 "Go to 1 Samuel 3:21") : [1 Sam. 3:1, 4](/passage/?search=1%20Samuel%203%3A1%2C1%20Samuel%203%3A4&version=NKJV)

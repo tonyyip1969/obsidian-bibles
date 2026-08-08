@@ -1,0 +1,75 @@
+### A New City, a New Temple
+
+40 In the twenty-fifth year of our captivity, at the beginning of the year, on the tenth _day_ of the month, in the fourteenth year after the city was captured, on the very same day the hand of the Lord was upon me; and He took me there. <p><sup>2</sup> In the visions of God He took me into the land of Israel and set me on a very high mountain; on it toward the south _was_ something like the structure of a city. <p><sup>3</sup> He took me there, and behold, _there was_ a man whose appearance _was_ like the appearance of bronze. He had a line of flax and a measuring rod in his hand, and he stood in the gateway.<p><sup>4</sup> And the man said to me, “Son of man, look with your eyes and hear with your ears, and fix your mind on everything I show you; for you _were_ brought here so that I might show _them_ to you. Declare to the house of Israel everything you see.” <p><sup>5</sup> Now there was a wall all around the outside of the temple. In the man’s hand was a measuring rod six cubits _long, each being a_ cubit and a handbreadth; and he measured the width of the wall structure, one rod; and the height, one rod.
+
+### The Eastern Gateway of the Temple
+
+<p><sup>6</sup> Then he went to the gateway which faced east; and he went up its stairs and measured the threshold of the gateway, _which was_ one rod wide, and the other threshold _was_ one rod wide. <p><sup>7</sup> Each gate chamber _was_ one rod long and one rod wide; between the gate chambers _was a space of_ five cubits; and the threshold of the gateway by the vestibule of the inside gate _was_ one rod. <p><sup>8</sup> He also measured the vestibule of the inside gate, one rod. <p><sup>9</sup> Then he measured the vestibule of the gateway, eight cubits; and the gateposts, two cubits. The vestibule of the gate _was_ on the inside. <p><sup>10</sup> In the eastern gateway _were_ three gate chambers on one side and three on the other; the three _were_ all the same size; also the gateposts were of the same size on this side and that side.<p><sup>11</sup> He measured the width of the entrance to the gateway, ten cubits; _and_ the length of the gate, thirteen cubits. <p><sup>12</sup> _There was_ a space in front of the gate chambers, one cubit _on this side_ and one cubit on that side; the gate chambers _were_ six cubits on this side and six cubits on that side. <p><sup>13</sup> Then he measured the gateway from the roof of _one_ gate chamber to the roof of the other; the width _was_ twenty-five cubits, as door faces door. <p><sup>14</sup> He measured the gateposts, sixty cubits high, and the court all around the gateway _extended_ to the gatepost. <p><sup>15</sup> _From_ the front of the entrance gate to the front of the vestibule of the inner gate _was_ fifty cubits. <p><sup>16</sup> _There were_ beveled window _frames_ in the gate chambers and in their intervening archways on the inside of the gateway all around, and likewise in the vestibules. _There were_ windows all around on the inside. And on each gatepost _were_ palm trees.
+
+### The Outer Court
+
+<p><sup>17</sup> Then he brought me into the outer court; and _there were_ chambers and a pavement made all around the court; thirty chambers faced the pavement. <p><sup>18</sup> The pavement was by the side of the gateways, corresponding to the length of the gateways; _this was_ the lower pavement. <p><sup>19</sup> Then he measured the width from the front of the lower gateway to the front of the inner court exterior, one hundred cubits toward the east and the north.
+
+### The Northern Gateway
+
+<p><sup>20</sup> On the outer court was also a gateway facing north, and he measured its length and its width. <p><sup>21</sup> Its gate chambers, three on this side and three on that side, its gateposts and its archways, had the same measurements as the first gate; its length _was_ fifty cubits and its width twenty-five cubits. <p><sup>22</sup> Its windows and those of its archways, and also its palm trees, _had_ the same measurements as the gateway facing east; it was ascended by seven steps, and its archway _was_ in front of it. <p><sup>23</sup> A gate of the inner court was opposite the northern gateway, just as the eastern _gateway;_ and he measured from gateway to gateway, one hundred cubits.
+
+### The Southern Gateway
+
+<p><sup>24</sup> After that he brought me toward the south, and there a gateway was facing south; and he measured its gateposts and archways according to these same measurements. <p><sup>25</sup> _There were_ windows in it and in its archways all around like those windows; its length _was_ fifty cubits and its width twenty-five cubits. <p><sup>26</sup> Seven steps led up to it, and its archway _was_ in front of them; and it had palm trees on its gateposts, one on this side and one on that side. <p><sup>27</sup> _There was_ also a gateway on the inner court, facing south; and he measured from gateway to gateway toward the south, one hundred cubits.
+
+### Gateways of the Inner Court
+
+<p><sup>28</sup> Then he brought me to the inner court through the southern gateway; he measured the southern gateway according to these same measurements. <p><sup>29</sup> Also its gate chambers, its gateposts, and its archways _were_ according to these same measurements; _there were_ windows in it and in its archways all around; _it was_ fifty cubits long and twenty-five cubits wide. <p><sup>30</sup> _There were_ archways all around, twenty-five cubits long and five cubits wide. <p><sup>31</sup> Its archways faced the outer court, palm trees _were_ on its gateposts, and going up to it _were_ eight steps.<p><sup>32</sup> And he brought me into the inner court facing east; he measured the gateway according to these same measurements. <p><sup>33</sup> Also its gate chambers, its gateposts, and its archways _were_ according to these same measurements; and _there were_ windows in it and in its archways all around; _it was_ fifty cubits long and twenty-five cubits wide. <p><sup>34</sup> Its archways faced the outer court, and palm trees _were_ on its gateposts on this side and on that side; and going up to it _were_ eight steps.<p><sup>35</sup> Then he brought me to the north gateway and measured _it_ according to these same measurements— <p><sup>36</sup> also its gate chambers, its gateposts, and its archways. It had windows all around; its length _was_ fifty cubits and its width twenty-five cubits. <p><sup>37</sup> Its gateposts faced the outer court, palm trees _were_ on its gateposts on this side and on that side, and going up to it _were_ eight steps.
+
+### Where Sacrifices Were Prepared
+
+<p><sup>38</sup> _There was_ a chamber and its entrance by the gateposts of the gateway, where they washed the burnt offering. <p><sup>39</sup> In the vestibule of the gateway _were_ two tables on this side and two tables on that side, on which to slay the burnt offering, the sin offering, and the trespass offering. <p><sup>40</sup> At the outer side of the _vestibule_, as one goes up to the entrance of the northern gateway, _were_ two tables; and on the other side of the vestibule of the gateway _were_ two tables. <p><sup>41</sup> Four tables _were_ on this side and four tables on that side, by the side of the gateway, eight tables on which they slaughtered _the sacrifices._ <p><sup>42</sup> _There were_ also four tables of hewn stone for the burnt offering, one cubit and a half long, one cubit and a half wide, and one cubit high; on these they laid the instruments with which they slaughtered the burnt offering and the sacrifice. <p><sup>43</sup> Inside _were_ hooks, a handbreadth wide, fastened all around; and the flesh of the sacrifices _was_ on the tables.
+
+### Chambers for Singers and Priests
+
+<p><sup>44</sup> Outside the inner gate _were_ the chambers for the singers in the inner court, one facing south at the side of the northern gateway, and the other facing north at the side of the southern gateway. <p><sup>45</sup> Then he said to me, “This chamber which faces south _is_ for the priests who have charge of the temple. <p><sup>46</sup> The chamber which faces north _is_ for the priests who have charge of the altar; these _are_ the sons of Zadok, from the sons of Levi, who come near the Lord to minister to Him.”
+
+### Dimensions of the Inner Court and Vestibule
+
+<p><sup>47</sup> And he measured the court, one hundred cubits long and one hundred cubits wide, foursquare. The altar _was_ in front of the temple. <p><sup>48</sup> Then he brought me to the vestibule of the temple and measured the doorposts of the vestibule, five cubits on this side and five cubits on that side; and the width of the gateway was three cubits on this side and three cubits on that side. <p><sup>49</sup> The length of the vestibule _was_ twenty cubits, and the width eleven cubits; and by the steps which led up to it _there were_ pillars by the doorposts, one on this side and another on that side.
+
+#### Footnotes
+
+1.  [Ezekiel 40:1](#en-NKJV-21479 "Go to Ezekiel 40:1") Lit. _struck_
+2.  [Ezekiel 40:4](#en-NKJV-21482 "Go to Ezekiel 40:4") Lit. _set your heart_
+3.  [Ezekiel 40:5](#en-NKJV-21483 "Go to Ezekiel 40:5") Lit. _house_
+4.  [Ezekiel 40:5](#en-NKJV-21483 "Go to Ezekiel 40:5") A royal cubit of about 21 inches
+5.  [Ezekiel 40:12](#en-NKJV-21490 "Go to Ezekiel 40:12") Lit. _border_
+6.  [Ezekiel 40:44](#en-NKJV-21522 "Go to Ezekiel 40:44") So with LXX; MT, Vg. _eastern_
+
+#### Cross references
+
+1.  [Ezekiel 40:1](#en-NKJV-21479 "Go to Ezekiel 40:1") : [2 Kin. 25:1–4; Jer. 39:2, 3; 52:4–7; Ezek. 33:21](/passage/?search=2%20Kings%2025%3A1-2%20Kings%2025%3A4%2CJeremiah%2039%3A2%2CJeremiah%2039%3A3%2CJeremiah%2052%3A4-Jeremiah%2052%3A7%2CEzekiel%2033%3A21&version=NKJV)
+2.  [Ezekiel 40:1](#en-NKJV-21479 "Go to Ezekiel 40:1") : [Ezek. 1:3; 3:14, 22; 37:1](/passage/?search=Ezekiel%201%3A3%2CEzekiel%203%3A14%2CEzekiel%203%3A22%2CEzekiel%2037%3A1&version=NKJV)
+3.  [Ezekiel 40:2](#en-NKJV-21480 "Go to Ezekiel 40:2") : [Ezek. 1:1; 3:14; 8:3; 37:1; Dan. 7:1, 7](/passage/?search=Ezekiel%201%3A1%2CEzekiel%203%3A14%2CEzekiel%208%3A3%2CEzekiel%2037%3A1%2CDaniel%207%3A1%2CDaniel%207%3A7&version=NKJV)
+4.  [Ezekiel 40:2](#en-NKJV-21480 "Go to Ezekiel 40:2") : [\[Is. 2:2, 3\]; Ezek. 17:23; 20:40; 37:22; \[Mic. 4:1\]; Rev. 21:10](/passage/?search=Isaiah%202%3A2%2CIsaiah%202%3A3%2CEzekiel%2017%3A23%2CEzekiel%2020%3A40%2CEzekiel%2037%3A22%2CMicah%204%3A1%2CRevelation%2021%3A10&version=NKJV)
+5.  [Ezekiel 40:3](#en-NKJV-21481 "Go to Ezekiel 40:3") : [Ezek. 1:7; Dan. 10:6; Rev. 1:15](/passage/?search=Ezekiel%201%3A7%2CDaniel%2010%3A6%2CRevelation%201%3A15&version=NKJV)
+6.  [Ezekiel 40:3](#en-NKJV-21481 "Go to Ezekiel 40:3") : [Ezek. 47:3; Zech. 2:1, 2](/passage/?search=Ezekiel%2047%3A3%2CZechariah%202%3A1%2CZechariah%202%3A2&version=NKJV)
+7.  [Ezekiel 40:3](#en-NKJV-21481 "Go to Ezekiel 40:3") : [Rev. 11:1; 21:15](/passage/?search=Revelation%2011%3A1%2CRevelation%2021%3A15&version=NKJV)
+8.  [Ezekiel 40:4](#en-NKJV-21482 "Go to Ezekiel 40:4") : [Ezek. 44:5](/passage/?search=Ezekiel%2044%3A5&version=NKJV)
+9.  [Ezekiel 40:4](#en-NKJV-21482 "Go to Ezekiel 40:4") : [Ezek. 43:10](/passage/?search=Ezekiel%2043%3A10&version=NKJV)
+10.  [Ezekiel 40:5](#en-NKJV-21483 "Go to Ezekiel 40:5") : [\[Is. 26:1\]; Ezek. 42:20](/passage/?search=Isaiah%2026%3A1%2CEzekiel%2042%3A20&version=NKJV)
+11.  [Ezekiel 40:6](#en-NKJV-21484 "Go to Ezekiel 40:6") : [Ezek. 43:1](/passage/?search=Ezekiel%2043%3A1&version=NKJV)
+12.  [Ezekiel 40:16](#en-NKJV-21494 "Go to Ezekiel 40:16") : [1 Kin. 6:4; Ezek. 41:16, 26](/passage/?search=1%20Kings%206%3A4%2CEzekiel%2041%3A16%2CEzekiel%2041%3A26&version=NKJV)
+13.  [Ezekiel 40:16](#en-NKJV-21494 "Go to Ezekiel 40:16") : [1 Kin. 6:29, 32, 35; 2 Chr. 3:5; Ezek. 40:22, 26, 31, 34, 37; 41:18–20, 25, 26](/passage/?search=1%20Kings%206%3A29%2C1%20Kings%206%3A32%2C1%20Kings%206%3A35%2C2%20Chronicles%203%3A5%2CEzekiel%2040%3A22%2CEzekiel%2040%3A26%2CEzekiel%2040%3A31%2CEzekiel%2040%3A34%2CEzekiel%2040%3A37%2CEzekiel%2041%3A18-Ezekiel%2041%3A20%2CEzekiel%2041%3A25%2CEzekiel%2041%3A26&version=NKJV)
+14.  [Ezekiel 40:17](#en-NKJV-21495 "Go to Ezekiel 40:17") : [Ezek. 10:5; 42:1; 46:21; Rev. 11:2](/passage/?search=Ezekiel%2010%3A5%2CEzekiel%2042%3A1%2CEzekiel%2046%3A21%2CRevelation%2011%3A2&version=NKJV)
+15.  [Ezekiel 40:17](#en-NKJV-21495 "Go to Ezekiel 40:17") : [1 Kin. 6:5; 2 Chr. 31:11; Ezek. 40:38](/passage/?search=1%20Kings%206%3A5%2C2%20Chronicles%2031%3A11%2CEzekiel%2040%3A38&version=NKJV)
+16.  [Ezekiel 40:17](#en-NKJV-21495 "Go to Ezekiel 40:17") : [Ezek. 45:5](/passage/?search=Ezekiel%2045%3A5&version=NKJV)
+17.  [Ezekiel 40:30](#en-NKJV-21508 "Go to Ezekiel 40:30") : [Ezek. 40:21, 25, 33, 36](/passage/?search=Ezekiel%2040%3A21%2CEzekiel%2040%3A25%2CEzekiel%2040%3A33%2CEzekiel%2040%3A36&version=NKJV)
+18.  [Ezekiel 40:38](#en-NKJV-21516 "Go to Ezekiel 40:38") : [2 Chr. 4:6](/passage/?search=2%20Chronicles%204%3A6&version=NKJV)
+19.  [Ezekiel 40:39](#en-NKJV-21517 "Go to Ezekiel 40:39") : [Lev. 4:2, 3](/passage/?search=Leviticus%204%3A2%2CLeviticus%204%3A3&version=NKJV)
+20.  [Ezekiel 40:39](#en-NKJV-21517 "Go to Ezekiel 40:39") : [Lev. 5:6; 6:6; 7:1](/passage/?search=Leviticus%205%3A6%2CLeviticus%206%3A6%2CLeviticus%207%3A1&version=NKJV)
+21.  [Ezekiel 40:44](#en-NKJV-21522 "Go to Ezekiel 40:44") : [1 Chr. 6:31, 32; 16:41–43; 25:1–7](/passage/?search=1%20Chronicles%206%3A31%2C1%20Chronicles%206%3A32%2C1%20Chronicles%2016%3A41-1%20Chronicles%2016%3A43%2C1%20Chronicles%2025%3A1-1%20Chronicles%2025%3A7&version=NKJV)
+22.  [Ezekiel 40:45](#en-NKJV-21523 "Go to Ezekiel 40:45") : [Lev. 8:35; Num. 3:27, 28, 32, 38; 18:5; 1 Chr. 9:23; 2 Chr. 13:11; Ps. 134:1](/passage/?search=Leviticus%208%3A35%2CNumbers%203%3A27%2CNumbers%203%3A28%2CNumbers%203%3A32%2CNumbers%203%3A38%2CNumbers%2018%3A5%2C1%20Chronicles%209%3A23%2C2%20Chronicles%2013%3A11%2CPsalm%20134%3A1&version=NKJV)
+23.  [Ezekiel 40:46](#en-NKJV-21524 "Go to Ezekiel 40:46") : [Lev. 6:12, 13; Num. 18:5; Ezek. 44:15](/passage/?search=Leviticus%206%3A12%2CLeviticus%206%3A13%2CNumbers%2018%3A5%2CEzekiel%2044%3A15&version=NKJV)
+24.  [Ezekiel 40:46](#en-NKJV-21524 "Go to Ezekiel 40:46") : [1 Kin. 2:35; Ezek. 43:19; 44:15, 16](/passage/?search=1%20Kings%202%3A35%2CEzekiel%2043%3A19%2CEzekiel%2044%3A15%2CEzekiel%2044%3A16&version=NKJV)
+25.  [Ezekiel 40:47](#en-NKJV-21525 "Go to Ezekiel 40:47") : [cf. 1 Kin. 7:14–22](/passage/?search=1%20Kings%207%3A14-1%20Kings%207%3A22&version=NKJV)
+26.  [Ezekiel 40:48](#en-NKJV-21526 "Go to Ezekiel 40:48") : [1 Kin. 6:3; 2 Chr. 3:4](/passage/?search=1%20Kings%206%3A3%2C2%20Chronicles%203%3A4&version=NKJV)
+27.  [Ezekiel 40:49](#en-NKJV-21527 "Go to Ezekiel 40:49") : [1 Kin. 6:3](/passage/?search=1%20Kings%206%3A3&version=NKJV)
+28.  [Ezekiel 40:49](#en-NKJV-21527 "Go to Ezekiel 40:49") : [1 Kin. 7:15–22; 2 Chr. 3:17; Jer. 52:17–23; \[Rev. 3:12\]](/passage/?search=1%20Kings%207%3A15-1%20Kings%207%3A22%2C2%20Chronicles%203%3A17%2CJeremiah%2052%3A17-Jeremiah%2052%3A23%2CRevelation%203%3A12&version=NKJV)

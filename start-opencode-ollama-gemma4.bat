@@ -1,0 +1,1 @@
+ollama launch opencode --model gemma4:cloud

@@ -1,0 +1,24 @@
+### Esther Agrees to Help the Jews
+
+4 When Mordecai learned all that had happened, he tore his clothes and put on sackcloth and ashes, and went out into the midst of the city. He cried out with a loud and bitter cry. <p><sup>2</sup> He went as far as the front of the king’s gate, for no one _might_ enter the king’s gate clothed with sackcloth. <p><sup>3</sup> And in every province where the king’s command and decree arrived, _there was_ great mourning among the Jews, with fasting, weeping, and wailing; and many lay in sackcloth and ashes.<p><sup>4</sup> So Esther’s maids and eunuchs came and told her, and the queen was deeply distressed. Then she sent garments to clothe Mordecai and take his sackcloth away from him, but he would not accept _them._ <p><sup>5</sup> Then Esther called Hathach, _one_ of the king’s eunuchs whom he had appointed to attend her, and she gave him a command concerning Mordecai, to learn what and why this _was._ <p><sup>6</sup> So Hathach went out to Mordecai in the city square that _was_ in front of the king’s gate. <p><sup>7</sup> And Mordecai told him all that had happened to him, and the sum of money that Haman had promised to pay into the king’s treasuries to destroy the Jews. <p><sup>8</sup> He also gave him a copy of the written decree for their destruction, which was given at Shushan, that he might show it to Esther and explain it to her, and that he might command her to go in to the king to make supplication to him and plead before him for her people. <p><sup>9</sup> So Hathach returned and told Esther the words of Mordecai.<p><sup>10</sup> Then Esther spoke to Hathach, and gave him a command for Mordecai: <p><sup>11</sup> “All the king’s servants and the people of the king’s provinces know that any man or woman who goes into the inner court to the king, who has not been called, _he has_ but one law: put _all_ to death, except the one to whom the king holds out the golden scepter, that he may live. Yet I myself have not been called to go in to the king these thirty days.” <p><sup>12</sup> So they told Mordecai Esther’s words.<p><sup>13</sup> And Mordecai told _them_ to answer Esther: “Do not think in your heart that you will escape in the king’s palace any more than all the other Jews. <p><sup>14</sup> For if you remain completely silent at this time, relief and deliverance will arise for the Jews from another place, but you and your father’s house will perish. Yet who knows whether you have come to the kingdom for _such_ a time as this?”<p><sup>15</sup> Then Esther told _them_ to reply to Mordecai: <p><sup>16</sup> “Go, gather all the Jews who are present in Shushan, and fast for me; neither eat nor drink for three days, night or day. My maids and I will fast likewise. And so I will go to the king, which _is_ against the law; and if I perish, I perish!”<p><sup>17</sup> So Mordecai went his way and did according to all that Esther commanded him.
+
+#### Footnotes
+
+1.  [Esther 4:1](#en-NKJV-12764 "Go to Esther 4:1") Lit. _Mordecai_
+2.  [Esther 4:8](#en-NKJV-12771 "Go to Esther 4:8") Or _Susa_
+3.  [Esther 4:16](#en-NKJV-12779 "Go to Esther 4:16") Or _Susa_
+4.  [Esther 4:17](#en-NKJV-12780 "Go to Esther 4:17") LXX adds a prayer of Mordecai here
+
+#### Cross references
+
+1.  [Esther 4:1](#en-NKJV-12764 "Go to Esther 4:1") : [2 Sam. 1:11; Esth. 3:8–10; Jon. 3:5, 6](/passage/?search=2%20Samuel%201%3A11%2CEsther%203%3A8-Esther%203%3A10%2CJonah%203%3A5%2CJonah%203%3A6&version=NKJV)
+2.  [Esther 4:1](#en-NKJV-12764 "Go to Esther 4:1") : [Josh. 7:6; Ezek. 27:30](/passage/?search=Joshua%207%3A6%2CEzekiel%2027%3A30&version=NKJV)
+3.  [Esther 4:1](#en-NKJV-12764 "Go to Esther 4:1") : [Gen. 27:34](/passage/?search=Genesis%2027%3A34&version=NKJV)
+4.  [Esther 4:7](#en-NKJV-12770 "Go to Esther 4:7") : [Esth. 3:9](/passage/?search=Esther%203%3A9&version=NKJV)
+5.  [Esther 4:8](#en-NKJV-12771 "Go to Esther 4:8") : [Esth. 3:14, 15](/passage/?search=Esther%203%3A14%2CEsther%203%3A15&version=NKJV)
+6.  [Esther 4:11](#en-NKJV-12774 "Go to Esther 4:11") : [Esth. 5:1, 6:4](/passage/?search=Esther%205%3A1%2CEsther%206%3A4&version=NKJV)
+7.  [Esther 4:11](#en-NKJV-12774 "Go to Esther 4:11") : [Dan. 2:9](/passage/?search=Daniel%202%3A9&version=NKJV)
+8.  [Esther 4:11](#en-NKJV-12774 "Go to Esther 4:11") : [Esth. 5:2, 8:4](/passage/?search=Esther%205%3A2%2CEsther%208%3A4&version=NKJV)
+9.  [Esther 4:11](#en-NKJV-12774 "Go to Esther 4:11") : [Esth. 2:14](/passage/?search=Esther%202%3A14&version=NKJV)
+10.  [Esther 4:16](#en-NKJV-12779 "Go to Esther 4:16") : [Esth. 5:1](/passage/?search=Esther%205%3A1&version=NKJV)
+11.  [Esther 4:16](#en-NKJV-12779 "Go to Esther 4:16") : [Gen. 43:14](/passage/?search=Genesis%2043%3A14&version=NKJV)

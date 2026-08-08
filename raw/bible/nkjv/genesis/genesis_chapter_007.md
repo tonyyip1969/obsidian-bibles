@@ -1,0 +1,38 @@
+### The Great Flood
+
+7 Then the Lord said to Noah, “Come into the ark, you and all your household, because I have seen _that_ you _are_ righteous before Me in this generation. <p><sup>2</sup> You shall take with you seven each of every clean animal, a male and his female; two each of animals that _are_ unclean, a male and his female; <p><sup>3</sup> also seven each of birds of the air, male and female, to keep the species alive on the face of all the earth. <p><sup>4</sup> For after seven more days I will cause it to rain on the earth forty days and forty nights, and I will destroy from the face of the earth all living things that I have made.” <p><sup>5</sup> And Noah did according to all that the Lord commanded him. <p><sup>6</sup> Noah _was_ six hundred years old when the floodwaters were on the earth.<p><sup>7</sup> So Noah, with his sons, his wife, and his sons’ wives, went into the ark because of the waters of the flood. <p><sup>8</sup> Of clean animals, of animals that _are_ unclean, of birds, and of everything that creeps on the earth, <p><sup>9</sup> two by two they went into the ark to Noah, male and female, as God had commanded Noah. <p><sup>10</sup> And it came to pass after seven days that the waters of the flood were on the earth. <p><sup>11</sup> In the six hundredth year of Noah’s life, in the second month, the seventeenth day of the month, on that day all the fountains of the great deep were broken up, and the windows of heaven were opened. <p><sup>12</sup> And the rain was on the earth forty days and forty nights.<p><sup>13</sup> On the very same day Noah and Noah’s sons, Shem, Ham, and Japheth, and Noah’s wife and the three wives of his sons with them, entered the ark— <p><sup>14</sup> they and every beast after its kind, all cattle after their kind, every creeping thing that creeps on the earth after its kind, and every bird after its kind, every bird of every sort. <p><sup>15</sup> And they went into the ark to Noah, two by two, of all flesh in which _is_ the breath of life. <p><sup>16</sup> So those that entered, male and female of all flesh, went in as God had commanded him; and the Lord shut him in.<p><sup>17</sup> Now the flood was on the earth forty days. The waters increased and lifted up the ark, and it rose high above the earth. <p><sup>18</sup> The waters prevailed and greatly increased on the earth, and the ark moved about on the surface of the waters. <p><sup>19</sup> And the waters prevailed exceedingly on the earth, and all the high hills under the whole heaven were covered. <p><sup>20</sup> The waters prevailed fifteen cubits upward, and the mountains were covered. <p><sup>21</sup> And all flesh died that moved on the earth: birds and cattle and beasts and every creeping thing that creeps on the earth, and every man. <p><sup>22</sup> All in whose nostrils _was_ the breath of the spirit of life, all that _was_ on the dry _land,_ died. <p><sup>23</sup> So He destroyed all living things which were on the face of the ground: both man and cattle, creeping thing and bird of the air. They were destroyed from the earth. Only Noah and those who _were_ with him in the ark remained _alive._ <p><sup>24</sup> And the waters prevailed on the earth one hundred and fifty days.
+
+#### Footnotes
+
+1.  [Genesis 7:3](#en-NKJV-163 "Go to Genesis 7:3") Lit. _seed_
+2.  [Genesis 7:4](#en-NKJV-164 "Go to Genesis 7:4") Lit. _blot out_
+3.  [Genesis 7:21](#en-NKJV-181 "Go to Genesis 7:21") _the land_
+4.  [Genesis 7:22](#en-NKJV-182 "Go to Genesis 7:22") LXX, Vg. omit _of the spirit_
+
+#### Cross references
+
+1.  [Genesis 7:1](#en-NKJV-161 "Go to Genesis 7:1") : [Luke 17:26, 27](/passage/?search=Luke%2017%3A26%2CLuke%2017%3A27&version=NKJV)
+2.  [Genesis 7:1](#en-NKJV-161 "Go to Genesis 7:1") : [Matt. 11:28](/passage/?search=Matthew%2011%3A28&version=NKJV)
+3.  [Genesis 7:1](#en-NKJV-161 "Go to Genesis 7:1") : [Matt. 24:38; Luke 17:26; Heb. 11:7; 1 Pet. 3:20; 2 Pet. 2:5](/passage/?search=Matthew%2024%3A38%2CLuke%2017%3A26%2CHebrews%2011%3A7%2C1%20Peter%203%3A20%2C2%20Peter%202%3A5&version=NKJV)
+4.  [Genesis 7:1](#en-NKJV-161 "Go to Genesis 7:1") : [Gen. 6:9; Ps. 33:18; Prov. 10:9; 2 Pet. 2:9](/passage/?search=Genesis%206%3A9%2CPsalm%2033%3A18%2CProverbs%2010%3A9%2C2%20Peter%202%3A9&version=NKJV)
+5.  [Genesis 7:2](#en-NKJV-162 "Go to Genesis 7:2") : [Lev. 11; Deut. 14:3–20](/passage/?search=Leviticus%2011%2CDeuteronomy%2014%3A3-Deuteronomy%2014%3A20&version=NKJV)
+6.  [Genesis 7:2](#en-NKJV-162 "Go to Genesis 7:2") : [Lev. 10:10; Ezek. 44:23](/passage/?search=Leviticus%2010%3A10%2CEzekiel%2044%3A23&version=NKJV)
+7.  [Genesis 7:4](#en-NKJV-164 "Go to Genesis 7:4") : [Gen. 7:10; Ex. 7:25](/passage/?search=Genesis%207%3A10%2CExodus%207%3A25&version=NKJV)
+8.  [Genesis 7:4](#en-NKJV-164 "Go to Genesis 7:4") : [Gen. 7:12, 17](/passage/?search=Genesis%207%3A12%2CGenesis%207%3A17&version=NKJV)
+9.  [Genesis 7:5](#en-NKJV-165 "Go to Genesis 7:5") : [Gen. 6:22](/passage/?search=Genesis%206%3A22&version=NKJV)
+10.  [Genesis 7:6](#en-NKJV-166 "Go to Genesis 7:6") : [Gen. 5:4, 32](/passage/?search=Genesis%205%3A4%2CGenesis%205%3A32&version=NKJV)
+11.  [Genesis 7:7](#en-NKJV-167 "Go to Genesis 7:7") : [Gen. 6:18; 7:1, 13; Matt. 24:38; Luke 17:27](/passage/?search=Genesis%206%3A18%2CGenesis%207%3A1%2CGenesis%207%3A13%2CMatthew%2024%3A38%2CLuke%2017%3A27&version=NKJV)
+12.  [Genesis 7:11](#en-NKJV-171 "Go to Genesis 7:11") : [Matt. 24:39; Luke 17:27; 2 Pet. 2:5; 3:6](/passage/?search=Matthew%2024%3A39%2CLuke%2017%3A27%2C2%20Peter%202%3A5%2C2%20Peter%203%3A6&version=NKJV)
+13.  [Genesis 7:11](#en-NKJV-171 "Go to Genesis 7:11") : [Gen. 8:2; Prov. 8:28; Is. 51:10; Ezek. 26:19](/passage/?search=Genesis%208%3A2%2CProverbs%208%3A28%2CIsaiah%2051%3A10%2CEzekiel%2026%3A19&version=NKJV)
+14.  [Genesis 7:11](#en-NKJV-171 "Go to Genesis 7:11") : [Gen. 8:2; Ps. 78:23](/passage/?search=Genesis%208%3A2%2CPsalm%2078%3A23&version=NKJV)
+15.  [Genesis 7:12](#en-NKJV-172 "Go to Genesis 7:12") : [Gen. 7:4, 17; 1 Sam. 12:18](/passage/?search=Genesis%207%3A4%2CGenesis%207%3A17%2C1%20Samuel%2012%3A18&version=NKJV)
+16.  [Genesis 7:14](#en-NKJV-174 "Go to Genesis 7:14") : [Gen. 6:19](/passage/?search=Genesis%206%3A19&version=NKJV)
+17.  [Genesis 7:14](#en-NKJV-174 "Go to Genesis 7:14") : [Gen. 1:21](/passage/?search=Genesis%201%3A21&version=NKJV)
+18.  [Genesis 7:15](#en-NKJV-175 "Go to Genesis 7:15") : [Gen. 6:19, 20; 7:9](/passage/?search=Genesis%206%3A19%2CGenesis%206%3A20%2CGenesis%207%3A9&version=NKJV)
+19.  [Genesis 7:16](#en-NKJV-176 "Go to Genesis 7:16") : [Gen. 7:2, 3](/passage/?search=Genesis%207%3A2%2CGenesis%207%3A3&version=NKJV)
+20.  [Genesis 7:17](#en-NKJV-177 "Go to Genesis 7:17") : [Gen. 7:4, 12; 8:6](/passage/?search=Genesis%207%3A4%2CGenesis%207%3A12%2CGenesis%208%3A6&version=NKJV)
+21.  [Genesis 7:18](#en-NKJV-178 "Go to Genesis 7:18") : [Ps. 104:26](/passage/?search=Psalm%20104%3A26&version=NKJV)
+22.  [Genesis 7:21](#en-NKJV-181 "Go to Genesis 7:21") : [Gen. 6:7, 13, 17; 7:4](/passage/?search=Genesis%206%3A7%2CGenesis%206%3A13%2CGenesis%206%3A17%2CGenesis%207%3A4&version=NKJV)
+23.  [Genesis 7:22](#en-NKJV-182 "Go to Genesis 7:22") : [Gen. 2:7](/passage/?search=Genesis%202%3A7&version=NKJV)
+24.  [Genesis 7:23](#en-NKJV-183 "Go to Genesis 7:23") : [Matt. 24:38, 39; Luke 17:26, 27; Heb. 11:7; 1 Pet. 3:20; 2 Pet. 2:5](/passage/?search=Matthew%2024%3A38%2CMatthew%2024%3A39%2CLuke%2017%3A26%2CLuke%2017%3A27%2CHebrews%2011%3A7%2C1%20Peter%203%3A20%2C2%20Peter%202%3A5&version=NKJV)
+25.  [Genesis 7:24](#en-NKJV-184 "Go to Genesis 7:24") : [Gen. 8:3, 4](/passage/?search=Genesis%208%3A3%2CGenesis%208%3A4&version=NKJV)

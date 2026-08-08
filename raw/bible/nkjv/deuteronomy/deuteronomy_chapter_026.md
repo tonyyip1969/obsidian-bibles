@@ -1,0 +1,45 @@
+### Offerings of Firstfruits and Tithes
+
+26 “And it shall be, when you come into the land which the Lord your God is giving you _as_ an inheritance, and you possess it and dwell in it, <p><sup>2</sup> that you shall take some of the first of all the produce of the ground, which you shall bring from your land that the Lord your God is giving you, and put _it_ in a basket and go to the place where the Lord your God chooses to make His name abide. <p><sup>3</sup> And you shall go to the one who is priest in those days, and say to him, ‘I declare today to the Lord your God that I have come to the country which the Lord swore to our fathers to give us.’<p><sup>4</sup> “Then the priest shall take the basket out of your hand and set it down before the altar of the Lord your God. <p><sup>5</sup> And you shall answer and say before the Lord your God: ‘My father _was_ a Syrian, about to perish, and he went down to Egypt and dwelt there, few in number; and there he became a nation, great, mighty, and populous. <p><sup>6</sup> But the Egyptians mistreated us, afflicted us, and laid hard bondage on us. <p><sup>7</sup> Then we cried out to the Lord God of our fathers, and the Lord heard our voice and looked on our affliction and our labor and our oppression. <p><sup>8</sup> So the Lord brought us out of Egypt with a mighty hand and with an outstretched arm, with great terror and with signs and wonders. <p><sup>9</sup> He has brought us to this place and has given us this land, “a land flowing with milk and honey”; <p><sup>10</sup> and now, behold, I have brought the firstfruits of the land which you, O Lord, have given me.’“Then you shall set it before the Lord your God, and worship before the Lord your God. <p><sup>11</sup> So you shall rejoice in every good _thing_ which the Lord your God has given to you and your house, you and the Levite and the stranger who _is_ among you.<p><sup>12</sup> “When you have finished laying aside all the tithe of your increase in the third year—the year of tithing—and have given _it_ to the Levite, the stranger, the fatherless, and the widow, so that they may eat within your gates and be filled, <p><sup>13</sup> then you shall say before the Lord your God: ‘I have removed the holy _tithe_ from _my_ house, and also have given them to the Levite, the stranger, the fatherless, and the widow, according to all Your commandments which You have commanded me; I have not transgressed Your commandments, nor have I forgotten _them._ <p><sup>14</sup> I have not eaten any of it when in mourning, nor have I removed _any_ of it for an unclean _use,_ nor given _any_ of it for the dead. I have obeyed the voice of the Lord my God, and have done according to all that You have commanded me. <p><sup>15</sup> Look down from Your holy habitation, from heaven, and bless Your people Israel and the land which You have given us, just as You swore to our fathers, “a land flowing with milk and honey.” ’
+
+### A Special People of God
+
+<p><sup>16</sup> “This day the Lord your God commands you to observe these statutes and judgments; therefore you shall be careful to observe them with all your heart and with all your soul. <p><sup>17</sup> Today you have proclaimed the Lord to be your God, and that you will walk in His ways and keep His statutes, His commandments, and His judgments, and that you will obey His voice. <p><sup>18</sup> Also today the Lord has proclaimed you to be His special people, just as He promised you, that _you_ should keep all His commandments, <p><sup>19</sup> and that He will set you high above all nations which He has made, in praise, in name, and in honor, and that you may be a holy people to the Lord your God, just as He has spoken.”
+
+#### Footnotes
+
+1.  [Deuteronomy 26:3](#en-NKJV-5570 "Go to Deuteronomy 26:3") LXX _my_
+2.  [Deuteronomy 26:5](#en-NKJV-5572 "Go to Deuteronomy 26:5") Or _Aramean_
+3.  [Deuteronomy 26:5](#en-NKJV-5572 "Go to Deuteronomy 26:5") As a resident alien
+4.  [Deuteronomy 26:13](#en-NKJV-5580 "Go to Deuteronomy 26:13") _hallowed things_
+5.  [Deuteronomy 26:14](#en-NKJV-5581 "Go to Deuteronomy 26:14") Lit. _in my mourning_
+6.  [Deuteronomy 26:14](#en-NKJV-5581 "Go to Deuteronomy 26:14") Or _while I was unclean_
+7.  [Deuteronomy 26:15](#en-NKJV-5582 "Go to Deuteronomy 26:15") _home_
+8.  [Deuteronomy 26:19](#en-NKJV-5586 "Go to Deuteronomy 26:19") _consecrated_
+
+#### Cross references
+
+1.  [Deuteronomy 26:2](#en-NKJV-5569 "Go to Deuteronomy 26:2") : [Ex. 22:29; 23:16, 19; Num. 18:13; Deut. 16:10; Prov. 3:9](/passage/?search=Exodus%2022%3A29%2CExodus%2023%3A16%2CExodus%2023%3A19%2CNumbers%2018%3A13%2CDeuteronomy%2016%3A10%2CProverbs%203%3A9&version=NKJV)
+2.  [Deuteronomy 26:2](#en-NKJV-5569 "Go to Deuteronomy 26:2") : [Deut. 12:5](/passage/?search=Deuteronomy%2012%3A5&version=NKJV)
+3.  [Deuteronomy 26:5](#en-NKJV-5572 "Go to Deuteronomy 26:5") : [Gen. 25:20; Hos. 12:12](/passage/?search=Genesis%2025%3A20%2CHosea%2012%3A12&version=NKJV)
+4.  [Deuteronomy 26:5](#en-NKJV-5572 "Go to Deuteronomy 26:5") : [Gen. 43:1, 2; 45:7, 11](/passage/?search=Genesis%2043%3A1%2CGenesis%2043%3A2%2CGenesis%2045%3A7%2CGenesis%2045%3A11&version=NKJV)
+5.  [Deuteronomy 26:5](#en-NKJV-5572 "Go to Deuteronomy 26:5") : [Gen. 46:1, 6; Acts 7:15](/passage/?search=Genesis%2046%3A1%2CGenesis%2046%3A6%2CActs%207%3A15&version=NKJV)
+6.  [Deuteronomy 26:5](#en-NKJV-5572 "Go to Deuteronomy 26:5") : [Gen. 46:27; Deut. 10:22](/passage/?search=Genesis%2046%3A27%2CDeuteronomy%2010%3A22&version=NKJV)
+7.  [Deuteronomy 26:5](#en-NKJV-5572 "Go to Deuteronomy 26:5") : [Deut. 1:10](/passage/?search=Deuteronomy%201%3A10&version=NKJV)
+8.  [Deuteronomy 26:6](#en-NKJV-5573 "Go to Deuteronomy 26:6") : [Ex. 1:8–11, 14](/passage/?search=Exodus%201%3A8-Exodus%201%3A11%2CExodus%201%3A14&version=NKJV)
+9.  [Deuteronomy 26:7](#en-NKJV-5574 "Go to Deuteronomy 26:7") : [Ex. 2:23–25; 3:9; 4:31](/passage/?search=Exodus%202%3A23-Exodus%202%3A25%2CExodus%203%3A9%2CExodus%204%3A31&version=NKJV)
+10.  [Deuteronomy 26:8](#en-NKJV-5575 "Go to Deuteronomy 26:8") : [Ex. 12:37, 51; 13:3, 14, 16; Deut. 5:15](/passage/?search=Exodus%2012%3A37%2CExodus%2012%3A51%2CExodus%2013%3A3%2CExodus%2013%3A14%2CExodus%2013%3A16%2CDeuteronomy%205%3A15&version=NKJV)
+11.  [Deuteronomy 26:8](#en-NKJV-5575 "Go to Deuteronomy 26:8") : [Deut. 4:34; 34:11, 12](/passage/?search=Deuteronomy%204%3A34%2CDeuteronomy%2034%3A11%2CDeuteronomy%2034%3A12&version=NKJV)
+12.  [Deuteronomy 26:9](#en-NKJV-5576 "Go to Deuteronomy 26:9") : [Ex. 3:8, 17](/passage/?search=Exodus%203%3A8%2CExodus%203%3A17&version=NKJV)
+13.  [Deuteronomy 26:11](#en-NKJV-5578 "Go to Deuteronomy 26:11") : [Deut. 12:7; 16:11; Eccl. 3:12, 13; 5:18–20](/passage/?search=Deuteronomy%2012%3A7%2CDeuteronomy%2016%3A11%2CEcclesiastes%203%3A12%2CEcclesiastes%203%3A13%2CEcclesiastes%205%3A18-Ecclesiastes%205%3A20&version=NKJV)
+14.  [Deuteronomy 26:12](#en-NKJV-5579 "Go to Deuteronomy 26:12") : [Lev. 27:30; Num. 18:24](/passage/?search=Leviticus%2027%3A30%2CNumbers%2018%3A24&version=NKJV)
+15.  [Deuteronomy 26:12](#en-NKJV-5579 "Go to Deuteronomy 26:12") : [Deut. 14:28, 29](/passage/?search=Deuteronomy%2014%3A28%2CDeuteronomy%2014%3A29&version=NKJV)
+16.  [Deuteronomy 26:13](#en-NKJV-5580 "Go to Deuteronomy 26:13") : [Ps. 119:141, 153, 176](/passage/?search=Psalm%20119%3A141%2CPsalm%20119%3A153%2CPsalm%20119%3A176&version=NKJV)
+17.  [Deuteronomy 26:14](#en-NKJV-5581 "Go to Deuteronomy 26:14") : [Lev. 7:20; Jer. 16:7; Hos. 9:4](/passage/?search=Leviticus%207%3A20%2CJeremiah%2016%3A7%2CHosea%209%3A4&version=NKJV)
+18.  [Deuteronomy 26:15](#en-NKJV-5582 "Go to Deuteronomy 26:15") : [Ps. 80:14; Is. 63:15; Zech. 2:13](/passage/?search=Psalm%2080%3A14%2CIsaiah%2063%3A15%2CZechariah%202%3A13&version=NKJV)
+19.  [Deuteronomy 26:15](#en-NKJV-5582 "Go to Deuteronomy 26:15") : [Ex. 3:8](/passage/?search=Exodus%203%3A8&version=NKJV)
+20.  [Deuteronomy 26:17](#en-NKJV-5584 "Go to Deuteronomy 26:17") : [Ex. 20:19](/passage/?search=Exodus%2020%3A19&version=NKJV)
+21.  [Deuteronomy 26:17](#en-NKJV-5584 "Go to Deuteronomy 26:17") : [Deut. 15:5](/passage/?search=Deuteronomy%2015%3A5&version=NKJV)
+22.  [Deuteronomy 26:18](#en-NKJV-5585 "Go to Deuteronomy 26:18") : [Ex. 6:7; 19:5; Deut. 7:6; 14:2; 28:9; \[Titus 2:14; 1 Pet. 2:9\]](/passage/?search=Exodus%206%3A7%2CExodus%2019%3A5%2CDeuteronomy%207%3A6%2CDeuteronomy%2014%3A2%2CDeuteronomy%2028%3A9%2CTitus%202%3A14%2C1%20Peter%202%3A9&version=NKJV)
+23.  [Deuteronomy 26:19](#en-NKJV-5586 "Go to Deuteronomy 26:19") : [Deut. 4:7, 8; 28:1](/passage/?search=Deuteronomy%204%3A7%2CDeuteronomy%204%3A8%2CDeuteronomy%2028%3A1&version=NKJV)
+24.  [Deuteronomy 26:19](#en-NKJV-5586 "Go to Deuteronomy 26:19") : [Ex. 19:6; Deut. 7:6; 28:9; Is. 62:12; \[1 Pet. 2:9\]](/passage/?search=Exodus%2019%3A6%2CDeuteronomy%207%3A6%2CDeuteronomy%2028%3A9%2CIsaiah%2062%3A12%2C1%20Peter%202%3A9&version=NKJV)

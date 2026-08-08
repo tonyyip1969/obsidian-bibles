@@ -1,0 +1,58 @@
+### The Fall of Jerusalem Reviewed
+
+52 Zedekiah _was_ twenty-one years old when he became king, and he reigned eleven years in Jerusalem. His mother’s name _was_ Hamutal the daughter of Jeremiah of Libnah. <p><sup>2</sup> He also did evil in the sight of the Lord, according to all that Jehoiakim had done. <p><sup>3</sup> For because of the anger of the Lord _this_ happened in Jerusalem and Judah, till He finally cast them out from His presence. Then Zedekiah rebelled against the king of Babylon.<p><sup>4</sup> Now it came to pass in the ninth year of his reign, in the tenth month, on the tenth _day_ of the month, _that_ Nebuchadnezzar king of Babylon and all his army came against Jerusalem and encamped against it; and _they_ built a siege wall against it all around. <p><sup>5</sup> So the city was besieged until the eleventh year of King Zedekiah. <p><sup>6</sup> By the fourth month, on the ninth day of the month, the famine had become so severe in the city that there was no food for the people of the land. <p><sup>7</sup> Then the city _wall_ was broken through, and all the men of war fled and went out of the city at night by way of the gate between the two walls, which _was_ by the king’s garden, even though the Chaldeans _were_ near the city all around. And they went by way of the plain.<p><sup>8</sup> But the army of the Chaldeans pursued the king, and they overtook Zedekiah in the plains of Jericho. All his army was scattered from him. <p><sup>9</sup> So they took the king and brought him up to the king of Babylon at Riblah in the land of Hamath, and he pronounced judgment on him. <p><sup>10</sup> Then the king of Babylon killed the sons of Zedekiah before his eyes. And he killed all the princes of Judah in Riblah. <p><sup>11</sup> He also put out the eyes of Zedekiah; and the king of Babylon bound him in bronze fetters, took him to Babylon, and put him in prison till the day of his death.
+
+### The Temple and City Plundered and Burned
+
+<p><sup>12</sup> Now in the fifth month, on the tenth _day_ of the month (which _was_ the nineteenth year of King Nebuchadnezzar king of Babylon), Nebuzaradan, the captain of the guard, _who_ served the king of Babylon, came to Jerusalem. <p><sup>13</sup> He burned the house of the Lord and the king’s house; all the houses of Jerusalem, that is, all the houses of the great, he burned with fire. <p><sup>14</sup> And all the army of the Chaldeans who _were_ with the captain of the guard broke down all the walls of Jerusalem all around. <p><sup>15</sup> Then Nebuzaradan the captain of the guard carried away captive _some_ of the poor people, the rest of the people who remained in the city, the defectors who had deserted to the king of Babylon, and the rest of the craftsmen. <p><sup>16</sup> But Nebuzaradan the captain of the guard left _some_ of the poor of the land as vinedressers and farmers.<p><sup>17</sup> The bronze pillars that _were_ in the house of the Lord, and the carts and the bronze Sea that _were_ in the house of the Lord, the Chaldeans broke in pieces, and carried all their bronze to Babylon. <p><sup>18</sup> They also took away the pots, the shovels, the trimmers, the bowls, the spoons, and all the bronze utensils with which the _priests_ ministered. <p><sup>19</sup> The basins, the firepans, the bowls, the pots, the lampstands, the spoons, and the cups, whatever _was_ solid gold and whatever _was_ solid silver, the captain of the guard took away. <p><sup>20</sup> The two pillars, one Sea, the twelve bronze bulls which _were_ under _it, and_ the carts, which King Solomon had made for the house of the Lord—the bronze of all these articles was beyond measure. <p><sup>21</sup> Now _concerning_ the pillars: the height of one pillar _was_ eighteen cubits, a measuring line of twelve cubits could measure its circumference, and its thickness _was_ four fingers; _it was_ hollow. <p><sup>22</sup> A capital of bronze _was_ on it; and the height of one capital _was_ five cubits, with a network and pomegranates all around the capital, all of bronze. The second pillar, with pomegranates was the same. <p><sup>23</sup> There were ninety-six pomegranates on the sides; all the pomegranates, all around on the network, _were_ one hundred.
+
+### The People Taken Captive to Babylonia
+
+<p><sup>24</sup> The captain of the guard took Seraiah the chief priest, Zephaniah the second priest, and the three doorkeepers. <p><sup>25</sup> He also took out of the city an officer who had charge of the men of war, seven men of the king’s close associates who were found in the city, the principal scribe of the army who mustered the people of the land, and sixty men of the people of the land who were found in the midst of the city. <p><sup>26</sup> And Nebuzaradan the captain of the guard took these and brought them to the king of Babylon at Riblah. <p><sup>27</sup> Then the king of Babylon struck them and put them to death at Riblah in the land of Hamath. Thus Judah was carried away captive from its own land.<p><sup>28</sup> These _are_ the people whom Nebuchadnezzar carried away captive: in the seventh year, three thousand and twenty-three Jews; <p><sup>29</sup> in the eighteenth year of Nebuchadnezzar he carried away captive from Jerusalem eight hundred and thirty-two persons; <p><sup>30</sup> in the twenty-third year of Nebuchadnezzar, Nebuzaradan the captain of the guard carried away captive of the Jews seven hundred and forty-five persons. All the persons _were_ four thousand six hundred.
+
+### Jehoiachin Released from Prison
+
+<p><sup>31</sup> Now it came to pass in the thirty-seventh year of the captivity of Jehoiachin king of Judah, in the twelfth month, on the twenty-fifth _day_ of the month, _that_ Evil-Merodach king of Babylon, in the _first_ year of his reign, lifted up the head of Jehoiachin king of Judah and brought him out of prison. <p><sup>32</sup> And he spoke kindly to him and gave him a more prominent seat than those of the kings who _were_ with him in Babylon. <p><sup>33</sup> So Jehoiachin changed from his prison garments, and he ate bread regularly before the _king_ all the days of his life. <p><sup>34</sup> And as for his provisions, there was a regular ration given him by the king of Babylon, a portion for each day until the day of his death, all the days of his life.
+
+#### Footnotes
+
+1.  [Jeremiah 52:7](#en-NKJV-20284 "Go to Jeremiah 52:7") Or _Arabah;_ the Jordan Valley
+2.  [Jeremiah 52:11](#en-NKJV-20288 "Go to Jeremiah 52:11") _shackles_
+3.  [Jeremiah 52:18](#en-NKJV-20295 "Go to Jeremiah 52:18") _basins_
+4.  [Jeremiah 52:21](#en-NKJV-20298 "Go to Jeremiah 52:21") 18 inches each
+5.  [Jeremiah 52:21](#en-NKJV-20298 "Go to Jeremiah 52:21") 3 inches
+6.  [Jeremiah 52:25](#en-NKJV-20302 "Go to Jeremiah 52:25") Lit. _eunuch_
+7.  [Jeremiah 52:31](#en-NKJV-20308 "Go to Jeremiah 52:31") Or _Awil-Marduk;_ lit. _The Man of Marduk_
+8.  [Jeremiah 52:31](#en-NKJV-20308 "Go to Jeremiah 52:31") Showed favor to
+9.  [Jeremiah 52:33](#en-NKJV-20310 "Go to Jeremiah 52:33") Lit. _he_
+
+#### Cross references
+
+1.  [Jeremiah 52:1](#en-NKJV-20278 "Go to Jeremiah 52:1") : [2 Kin. 24:18—25:26; 2 Chr. 36:11–20; Jer. 39:1–10](/passage/?search=2%20Kings%2024%3A18-2%20Kings%2025%3A26%2C2%20Chronicles%2036%3A11-2%20Chronicles%2036%3A20%2CJeremiah%2039%3A1-Jeremiah%2039%3A10&version=NKJV)
+2.  [Jeremiah 52:1](#en-NKJV-20278 "Go to Jeremiah 52:1") : [2 Kin. 24:18; 2 Chr. 36:11](/passage/?search=2%20Kings%2024%3A18%2C2%20Chronicles%2036%3A11&version=NKJV)
+3.  [Jeremiah 52:1](#en-NKJV-20278 "Go to Jeremiah 52:1") : [Josh. 10:29; 2 Kin. 8:22; Is. 37:8](/passage/?search=Joshua%2010%3A29%2C2%20Kings%208%3A22%2CIsaiah%2037%3A8&version=NKJV)
+4.  [Jeremiah 52:3](#en-NKJV-20280 "Go to Jeremiah 52:3") : [2 Chr. 36:13](/passage/?search=2%20Chronicles%2036%3A13&version=NKJV)
+5.  [Jeremiah 52:4](#en-NKJV-20281 "Go to Jeremiah 52:4") : [2 Kin. 25:1; Jer. 39:1; Ezek. 24:1, 2; Zech. 8:19](/passage/?search=2%20Kings%2025%3A1%2CJeremiah%2039%3A1%2CEzekiel%2024%3A1%2CEzekiel%2024%3A2%2CZechariah%208%3A19&version=NKJV)
+6.  [Jeremiah 52:9](#en-NKJV-20286 "Go to Jeremiah 52:9") : [2 Kin. 25:6; Jer. 32:4; 39:5](/passage/?search=2%20Kings%2025%3A6%2CJeremiah%2032%3A4%2CJeremiah%2039%3A5&version=NKJV)
+7.  [Jeremiah 52:10](#en-NKJV-20287 "Go to Jeremiah 52:10") : [Ezek. 12:13](/passage/?search=Ezekiel%2012%3A13&version=NKJV)
+8.  [Jeremiah 52:11](#en-NKJV-20288 "Go to Jeremiah 52:11") : [Ezek. 12:13](/passage/?search=Ezekiel%2012%3A13&version=NKJV)
+9.  [Jeremiah 52:12](#en-NKJV-20289 "Go to Jeremiah 52:12") : [2 Kin. 25:8–21](/passage/?search=2%20Kings%2025%3A8-2%20Kings%2025%3A21&version=NKJV)
+10.  [Jeremiah 52:12](#en-NKJV-20289 "Go to Jeremiah 52:12") : [Jer. 52:29](/passage/?search=Jeremiah%2052%3A29&version=NKJV)
+11.  [Jeremiah 52:12](#en-NKJV-20289 "Go to Jeremiah 52:12") : [Jer. 39:9](/passage/?search=Jeremiah%2039%3A9&version=NKJV)
+12.  [Jeremiah 52:15](#en-NKJV-20292 "Go to Jeremiah 52:15") : [Jer. 39:9](/passage/?search=Jeremiah%2039%3A9&version=NKJV)
+13.  [Jeremiah 52:17](#en-NKJV-20294 "Go to Jeremiah 52:17") : [Jer. 27:19](/passage/?search=Jeremiah%2027%3A19&version=NKJV)
+14.  [Jeremiah 52:17](#en-NKJV-20294 "Go to Jeremiah 52:17") : [1 Kin. 7:15, 23, 27, 50](/passage/?search=1%20Kings%207%3A15%2C1%20Kings%207%3A23%2C1%20Kings%207%3A27%2C1%20Kings%207%3A50&version=NKJV)
+15.  [Jeremiah 52:18](#en-NKJV-20295 "Go to Jeremiah 52:18") : [Ex. 27:3; 1 Kin. 7:40, 45; 2 Kin. 25:14](/passage/?search=Exodus%2027%3A3%2C1%20Kings%207%3A40%2C1%20Kings%207%3A45%2C2%20Kings%2025%3A14&version=NKJV)
+16.  [Jeremiah 52:20](#en-NKJV-20297 "Go to Jeremiah 52:20") : [1 Kin. 7:47; 2 Kin. 25:16](/passage/?search=1%20Kings%207%3A47%2C2%20Kings%2025%3A16&version=NKJV)
+17.  [Jeremiah 52:21](#en-NKJV-20298 "Go to Jeremiah 52:21") : [1 Kin. 7:15; 2 Kin. 25:17; 2 Chr. 3:15](/passage/?search=1%20Kings%207%3A15%2C2%20Kings%2025%3A17%2C2%20Chronicles%203%3A15&version=NKJV)
+18.  [Jeremiah 52:23](#en-NKJV-20300 "Go to Jeremiah 52:23") : [1 Kin. 7:20](/passage/?search=1%20Kings%207%3A20&version=NKJV)
+19.  [Jeremiah 52:24](#en-NKJV-20301 "Go to Jeremiah 52:24") : [2 Kin. 25:18; 1 Chr. 6:14; Ezra 7:1](/passage/?search=2%20Kings%2025%3A18%2C1%20Chronicles%206%3A14%2CEzra%207%3A1&version=NKJV)
+20.  [Jeremiah 52:24](#en-NKJV-20301 "Go to Jeremiah 52:24") : [Jer. 21:1; 29:25](/passage/?search=Jeremiah%2021%3A1%2CJeremiah%2029%3A25&version=NKJV)
+21.  [Jeremiah 52:28](#en-NKJV-20305 "Go to Jeremiah 52:28") : [2 Kin. 24:2](/passage/?search=2%20Kings%2024%3A2&version=NKJV)
+22.  [Jeremiah 52:28](#en-NKJV-20305 "Go to Jeremiah 52:28") : [2 Kin. 24:12](/passage/?search=2%20Kings%2024%3A12&version=NKJV)
+23.  [Jeremiah 52:28](#en-NKJV-20305 "Go to Jeremiah 52:28") : [2 Kin. 24:14](/passage/?search=2%20Kings%2024%3A14&version=NKJV)
+24.  [Jeremiah 52:29](#en-NKJV-20306 "Go to Jeremiah 52:29") : [2 Kin. 25:11; Jer. 39:9](/passage/?search=2%20Kings%2025%3A11%2CJeremiah%2039%3A9&version=NKJV)
+25.  [Jeremiah 52:31](#en-NKJV-20308 "Go to Jeremiah 52:31") : [2 Kin. 25:27–30](/passage/?search=2%20Kings%2025%3A27-2%20Kings%2025%3A30&version=NKJV)
+26.  [Jeremiah 52:31](#en-NKJV-20308 "Go to Jeremiah 52:31") : [2 Kin. 25:27–30](/passage/?search=2%20Kings%2025%3A27-2%20Kings%2025%3A30&version=NKJV)
+27.  [Jeremiah 52:31](#en-NKJV-20308 "Go to Jeremiah 52:31") : [Gen. 40:13, 20; Ps. 3:3; 27:6](/passage/?search=Genesis%2040%3A13%2CGenesis%2040%3A20%2CPsalm%203%3A3%2CPsalm%2027%3A6&version=NKJV)
+28.  [Jeremiah 52:33](#en-NKJV-20310 "Go to Jeremiah 52:33") : [2 Sam. 9:7, 13; 1 Kin. 2:7](/passage/?search=2%20Samuel%209%3A7%2C2%20Samuel%209%3A13%2C1%20Kings%202%3A7&version=NKJV)
